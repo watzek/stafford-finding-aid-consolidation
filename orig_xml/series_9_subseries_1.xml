@@ -1,0 +1,829 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv46139" mainagencycode="orpl" identifier="80444/xv46139">OLPb122STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+					Series 9, Sub-Series 1: Pacifism Publications <date encodinganalog="date" normal="1930/1947">1939-1968</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives
+					Series 9, Sub-Series 1: Pacifism Publications </titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb122STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf">Stafford, William,
+					1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 9, Sub-Series
+				1: Pacifism Publications </unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1939/1968">1939-1968</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">1 cubic foot</extent>
+        <extent encodinganalog="300$a">2 boxes</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes books and serials relating to pacifism
+				collected by Stafford, most during World War II. The Index to the entire Stafford
+				Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Books, pamphlets, and serial publications.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in chronological order.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+				collection.</p>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.1</container>
+          <unittitle encodinganalog="245$a">
+            <title>Politics: A Monthly Review</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944/1945">1944-1945</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">4 issues</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Edited by Dwight MacDonald. Includes article “The Iliad or the Poem of Force”
+						by Simone Weil.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.2a</container>
+          <unittitle encodinganalog="245$a">
+            <title>Los Prietos Manana</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942/1944">1942-1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Newsletters produced at the Los Prietos CPS camp including a mix of photocopies and origninals for: September 1942, October 1942, December 1942, January 1943, March/April 1943, August 1943, and April 1944.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.2b</container>
+          <unittitle encodinganalog="245$a">
+            <title>The Nugget</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944/1945">1944-1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Newsletters produced at the Belden CPS camp including a mix of photocopies and origninals for: November 1944, February 1945 [Stafford is listed as member of the newspaper staff], March 1945.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.3</container>
+          <unittitle encodinganalog="245$a">
+            <title>They Faced the Wartide in Europe</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1956">1956</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 issue</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>NY: Plowshare Press. No. 51.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.4</container>
+          <unittitle encodinganalog="245$a">
+            <title>Wartime Facts and Postwar Problems A Study and
+						Discussion Manual</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1943">1943</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 issue</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Edited by Evans Clark. NY: Twentieth Century Fund.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.5</container>
+          <unittitle encodinganalog="245$a">
+            <title>War Resisters League News</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="195303/195306">March
+						1953-June 1953</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 issues</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.6</container>
+          <unittitle encodinganalog="245$a">
+            <title>The War Resister</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1946/1968 ">1946-1968
+					</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">11 issues</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.7</container>
+          <unittitle encodinganalog="245$a">
+            <title>War Resistance</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1962/1968">1962-1968</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">4 issues</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.8a</container>
+          <unittitle encodinganalog="245$a">
+            <title>Fellowship</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944/1948">1944-1948</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes: 10:11, 14:3, 14:5, 14:8-14:10.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.8b</container>
+          <unittitle encodinganalog="245$a">
+            <title>Fellowship</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1949/1950">1949-1950</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.8c</container>
+          <unittitle encodinganalog="245$a">
+            <title>Fellowship</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1952/1963">1952-1963</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.9</container>
+          <unittitle encodinganalog="245$a">
+            <title>The Mikado in CPS</title> by Kermit Sheets</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Published by the Illiterati at Waldport Oregon.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.10</container>
+          <unittitle encodinganalog="245$a">
+            <title>Guide to Conscientious Objection</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Second Printing 1966. Distributed by Students for a Democratic Society.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.11</container>
+          <unittitle encodinganalog="245$a">
+            <title>Scuttle Butt</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19420912">September 12, 1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>v.1, n.1 issue of a newsletter for a Merchant Marine cadet school at Coyote Point, San Mateo, California.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.12</container>
+          <unittitle encodinganalog="245$a">
+            <title>Reconciliation</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="194407">July 1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>v1, n.5 of a newsletter published by the Fellowship of Reconciliation.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.13</container>
+          <unittitle encodinganalog="245$a">
+            <title>Resistance in Norwary</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="194504">April 1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>A pamphlet by Diderich Lund published by the War Resisters League, April 1945.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.14</container>
+          <unittitle encodinganalog="245$a">
+            <title>The Conscientious Objector</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="194208">October 1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>v.4, no.10 issue of a newspaper published in New York.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.15</container>
+          <unittitle encodinganalog="245$a">
+            <title>The Progressive: La Follette's Magazine</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19441215">December 15, 1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>v.3, n.12 issue of a newsletter published by the National Service Board for Religious Objectors.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.16</container>
+          <unittitle encodinganalog="245$a">
+            <title>The Reporter</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19440605">June 5, 1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>v.8, no.23 issue of a newspaper published in Madison, Wisconsin. Stamped as propers of the Los Prietos CPS camp.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">1.17</container>
+          <unittitle encodinganalog="245$a">
+            <title>Hitler</title> by Joachim C. Fest</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1974">1974</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>photocopy of pages from the introdutory chapter.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.1</container>
+          <unittitle encodinganalog="245$a">Goetz, Delia, and Varian Fry. <title>The
+						Good Neighbors; the Story of the Two Americas</title></unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1939">1939</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[New York]: The Foreign policy association, 1939. 96 p. ill. 20 cm. Headline
+						Books no. 17.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.2</container>
+          <unittitle encodinganalog="245$a">Calhoun, Donald W. <title>Conscription and the Four
+						Freedoms</title></unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1940">1940</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>New York: Plowshare Press, 1940-1945? 10 p.; 22 cm. Anvil Booklets no. 1.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.3</container>
+          <unittitle encodinganalog="245$a">Taylor, Paul Schuster, <title>Adrift on the Land</title> [New
+						York]: Public Affairs Committee, 1940. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1940">1940</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>31, [1] p. ill., map, 22 cm. Public Affairs pamphlet no. 42. "First edition,
+						April, 1940."</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.4</container>
+          <unittitle encodinganalog="245$a">Bisson, T. A. (Thomas Arthur), <title>Shadow over
+						Asia; the Rise of Militant Japan</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1941">1941</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[New York]: Foreign Policy Association, 1941. 96 p. illus. (incl. maps)
+						diagrs. 20 cm. Headline Books no. 29.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.5</container>
+          <unittitle encodinganalog="245$a">Hughan, Jessie Wallace, <title>Pacifism and Invasion</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942">1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>New York, N.Y., War Resisters League, 1942. 27 p. 21 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.6</container>
+          <unittitle encodinganalog="245$a">
+            <title>The Churches and a Just and Durable Peace: A
+						Handbook for the Use of Classes and Discussion Groups</title>.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942">1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p> The Christian Century Press, 1942. Has stamp from Los Prietos Camp on front
+						cover and signed by William Stafford.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.7</container>
+          <unittitle encodinganalog="245$a">Myers, James, <title>Churches in Social Action: Why
+						and How</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942">1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>New York: Federal Council of the Churches of Christ in America. Rev. ed.
+						1942. 39 p., 20 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.8</container>
+          <unittitle encodinganalog="245$a">Freeman, Harrop Arthur, and Paullin, Theodore,
+						<title>Coercion of States in Federal Unions</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1943">1943</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Philadelphia, Pa.: The Pacifist Research Bureau 1943 4 p. l., 68 p. 22 cm.:
+						Pacifist Research Bureau. Coercion: a Study in the Use of Force. Series II,;
+						no. 3, January, 1943. Signed by Bill Stafford on the cover.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.9</container>
+          <unittitle encodinganalog="245$a">
+            <title>Russia (1923 U.S.S.R.)</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1943">1943</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Posol'stvo. United States. Soviet war documents: addresses, notes, orders of
+						the day, statements. Washington, D.C., Embassy of the Union of Soviet
+						Socialist Republics, 1943. 199 p., 22 cm. Information bulletin. Special
+						supplement. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.10</container>
+          <unittitle encodinganalog="245$a">Riggs, Valerie Hadden, <title>The Gist: a Peace
+						Digest, ed. Fellowship of Reconciliation (U.S.) National Council for
+						Prevention of War</title>.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944">1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[Cambridge, Mass.: Printed by the Powell Printing Company], 1944. 130 p.,
+						diagrs. 19 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.11</container>
+          <unittitle encodinganalog="245$a">Mayer, Milton Sanford, <title>Conscience and the
+						Commonwealth: an Address</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944">1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>New York: Plowshare Press, 1944. 32 p. ; 22 cm.: Anvil Booklets no. 2. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.12</container>
+          <unittitle encodinganalog="245$a">American Friends Service Committee. <title>An
+						Introduction to Friends Civilian Public Service; the Motivation, Policies
+						and Structure of Friends Civilian Public Service</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Philadelphia, Pa.: Education Office, Civilian public service, American
+						Friends Service Committee, 1945. 96 p. illus., diagrs. 23 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.13</container>
+          <unittitle encodinganalog="245$a">American Friends Service Committee. <title>The
+						Experience of the American Friends Service Committee in Civilian Public
+						Service under the Selective Training &amp; Service Act of 1940, 1941-1945</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[Philadelphia?]: The Committee, 1945. 51 p.; 23 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.14</container>
+          <unittitle encodinganalog="245$a">Boek, Walter. <title>Youth in the Rural Community</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Washington: American Country Life Association, Youth Section, American
+						Institute of Cooperation, 1945: 30 p. illus. 23 cm. "Fifth in a series of
+						community bulletins. References used in preparation of bulletin. Additional
+						sources of information [by] Walter Boek [and others] assisted by E.L.
+						Kirkpatrick. Published cooperatively by American Institute of Cooperation,
+						American Vocational Association, Inc., Extension Service, United States
+						Department of Agriculture and Department of Rural Education, National
+						Education Association.”</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.15</container>
+          <unittitle encodinganalog="245$a">Community Service News, Morgan, Arthur Ernest,
+						<title>A Business of My Own</title>.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p> On cover: “Possibilities in Small Community Occupations and Industries.
+						Sept. 1945.”</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.16</container>
+          <unittitle encodinganalog="245$a">Macmurray, John, <title>A Crisis of Culture: the
+						U.S.S.R. and the West</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1947">1947</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>London, National Peace Council, 1947, 12 p. 22 cm. Peace Aims pamphlet 42.
+					</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.17</container>
+          <unittitle encodinganalog="245$a">Nathan, Leonard, ed., <title>The
+						Formalist</title>.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1949">1949</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Oakland, CA. Vol. 1, no. 1; summer 1949.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.18</container>
+          <unittitle encodinganalog="245$a">American Friends Service Committee. <title>The United
+						States and the Soviet Union: Some Quaker Proposals for Peace. A Report
+						Prepared for the American Friends Service Committee</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1949">1949</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>New Haven: Yale University Press, 1949. 39 p., 24 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.19</container>
+          <unittitle encodinganalog="245$a">Melish Defense Committee, <title>The Melish Case:
+						Challenge to the Church</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950">1950</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[Brooklyn?]: The Committee, 1950. 63 p., 24 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.20</container>
+          <unittitle encodinganalog="245$a">Maser, Clifford, <title>After Seven Years: World War
+						Two Refugees in Germany and Austria Today</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1953">1953</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[Philadelphia]: American Friends Service Committee. Rev. ed. 1953. 39 p., 23
+						cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.21</container>
+          <unittitle encodinganalog="245$a">American Friends Service Committee, <title>Speak
+						Truth to Power, a Quaker Search for an Alternative to Violence. A Study of
+						International Conflict</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1955">1955</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[Philadelphia]: American Friends Service Committee, 1955. 71 p. 23 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.22</container>
+          <unittitle encodinganalog="245$a">American Friends Service Committee, <title>Choices: a
+						Pamphlet about Conscription, the Counselor and the Conscientious Objector</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1959">1959</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[Philadelphia]: American Friends Service Committee, 1959. [7] p., 22 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.23</container>
+          <unittitle encodinganalog="245$a">Millis, Walter, <title>A World without War: Followed
+						by a Discussion</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1961">1961</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Santa Barbara, CA, Center for the Study of Democratic Institutions, 1961. 71
+						p., 22 cm.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.24</container>
+          <unittitle encodinganalog="245$a">Pope John XXIII, 1958-1963 (Joannes XXIII)
+						<title>Pacem in Terris: Peace on Earth; Encyclical Letter of Pope John XXIII</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>[New York]: America Press, 1963. 88 p., 19 cm. Oregon Peace Action Groups
+						Coordinating Committee, Bulletin Board of Oregon Peace Groups. Portland, OR:
+						Oregon Peace Action Groups Coordinating Committee, 1964. Monthly Periodical.
+						Vol. 1, no. 3 (Oct. 1964). 22 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.25</container>
+          <unittitle encodinganalog="245$a">
+            <title>A Call to American Christians of Draft Age</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Libertarian Press, Newark, NJ; Libertarian Press [Peace-Makers, NY].
+						[n.d.].</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.26</container>
+          <unittitle encodinganalog="245$a">Vedanta Society of Southern California
+						information pamphlet [n.d.]</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.27</container>
+          <unittitle encodinganalog="245$a">V.M. Molotov, <title>Speeches and Statement</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>San Francisco: Embassy of the Union of Soviet Socialist Republics, Washington
+						D.C., May 24, 1945.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.28</container>
+          <unittitle encodinganalog="245$a">Haigh, Jerry and Julian Griggs. <title>Let's Talk
+						about Russia.</title></unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1946">1946</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Elgin, IL: Brethren Service Committee, September, 1946.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.29</container>
+          <unittitle encodinganalog="245$a">Friends Peace Committee (Philadelphia), <title>The
+						Draft Law and Your Choices</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Philadelphia: Friends Peace Committee (Quakers), 1967 [10] p., ill. 22 x 10
+						cm. Tools of Peace series; revised March 1961. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.30</container>
+          <unittitle encodinganalog="245$a">
+            <title>War Resisters International</title>. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1963">1963</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Westminster Press [1963?].</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.31</container>
+          <unittitle encodinganalog="245$a">Fellowship of Reconciliation (U.S.), </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1960">1960</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>The Fellowship of Reconciliation: What It Is; What It Does. [Nyack, NY: The
+						Fellowship of Reconciliation, 1960s. [8] p., 23 x 9 cm. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">2.32</container>
+          <unittitle encodinganalog="245$a">
+            <title>Summer work and study projects 1964</title>.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>American Friends Service Committee, 1964. </p>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

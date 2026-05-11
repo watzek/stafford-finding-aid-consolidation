@@ -1,0 +1,2768 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv72360" mainagencycode="orpl" identifier="80444/xv72360">OLPb129STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+					Series 2, Sub-Series 2: Promotional Materials and Conference Programs <date encodinganalog="date" normal="1959/1993">1959-1993</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives
+					Series 2, Sub-Series 2: Promotional Materials and Conference
+					Programs</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb129STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf" normal="1914/1993">Stafford, William, 1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 2, Sub-Series
+				2: Promotional Materials and Conference Programs</unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1959/1993">1959-1993</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">1.5 cubic feet</extent>
+        <extent encodinganalog="300$a">3 boxes</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes printed leaflets, handbills, posters, and
+				brochures documenting Stafford's engagements as a reader and workshop instructor.
+				The Index to the entire Stafford Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Printed leaflets, handbills, posters, and brochures.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in boxes by format and in chronological order within boxes. </p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+				collection.</p>
+      <c01 level="recordgrp">
+        <did>
+          <unitid encodinganalog="099"/>
+          <container type="Box" label="Box">1</container>
+          <unittitle encodinganalog="245$a">Oversized Items</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1958/2001">1958-2001</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Posters, fliers, and large displays for William Stafford poetry readings,
+						workshops, lectures, and special events.</p>
+        </scopecontent>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.1</container>
+            <unittitle encodinganalog="245$a">Mount Angel College: Mount Angel
+							Oregon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19580629">June 29,
+							1958</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                50 x 38 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.2</container>
+            <unittitle encodinganalog="245$a">San Francisco State College: The Poetry
+							Center</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19590723">July 23,
+							1959</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.3</container>
+            <unittitle encodinganalog="245$a">Oregon State University: Art
+							Gallery</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640226">February
+							26, 1964</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                41 x 25 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.4</container>
+            <unittitle encodinganalog="245$a">University of Arizona: PMM Auditorium </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19680221">February
+							21, 1968</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                35 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.5</container>
+            <unittitle encodinganalog="245$a">University of California,
+							Irvine</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19690508">May 8,
+							1969</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                44 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.6</container>
+            <unittitle encodinganalog="245$a">Gustavus Adolphus College MN: M.C.S.
+							Student Union</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197004">April,
+							1970</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.7</container>
+            <unittitle encodinganalog="245$a">Roger Williams College: Bristol, RI. </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710218">February
+							18, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Creative writing series.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.8</container>
+            <unittitle encodinganalog="245$a">University of Tennessee at Martin: Spring
+							Poetry Festival</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710416">April
+							16, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.9</container>
+            <unittitle encodinganalog="245$a">Utah State University: Business Building
+							Auditorium</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710430">April
+							30, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.10</container>
+            <unittitle encodinganalog="245$a">Portland State University:
+							Cabaret</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19711105">November
+							5, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 43 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.11</container>
+            <unittitle encodinganalog="245$a">Pacific Lutheran University: University
+							center</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19711206">December
+							6, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                44 x 21 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.12</container>
+            <unittitle encodinganalog="245$a">Portland State University: Bach Mai
+							Hospital Fund</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19730408">April 8,
+							1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                58 x 44 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.13</container>
+            <unittitle encodinganalog="245$a">Eastern Oregon College: Eastern Oregon
+							Literary Contest Awards</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1973">1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                34 x 24 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.14</container>
+            <unittitle encodinganalog="245$a">University of California, Santa Cruz:
+							Crown College dinning hall</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19740508">May 8,
+							1974</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.15</container>
+            <unittitle encodinganalog="245$a">First Methodist Church: Poets for
+							Peace</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974">1974</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                30 x 23 cm
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.16</container>
+            <unittitle encodinganalog="245$a">Santa Barbara City College, CA</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19750220">February
+							20, 1975</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                42 x 27 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.17</container>
+            <unittitle encodinganalog="245$a">University of Hawaii: Kuykendall
+							Auditorium</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19750429">April
+							29, 1975</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.18</container>
+            <unittitle encodinganalog="245$a">KAID- TV (Channel 4); Boise Gallery of
+							Art</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19751119/19751120">November 19-20, 1975</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                41 x 21 cm [Folded]
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>TV program announcement for "Scales of Presence: Man's Place in the Four
+							Environments- The Farm" and Boise poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.19</container>
+            <unittitle encodinganalog="245$a">University of California, Santa Cruz:
+							Crown College dinning hall</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19770225">February, 25, 1977</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                21 x 36 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.20</container>
+            <unittitle encodinganalog="245$a">Oregon State University: A Gathering of
+							Northwest Poets and interested public</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19780217">February
+							17, 1978</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                22 x 29 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.21</container>
+            <unittitle encodinganalog="245$a">Boise Gallery of Art; Boise State
+							University: Student Union</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19781101/19781102">November 1-2, 1978</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 27 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.22</container>
+            <unittitle encodinganalog="245$a">University of Alaska: Midnight Sun Writers
+							Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19790610/19790615">June 10-15, 1979</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm. [Folded]
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading, lecture, workshop.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.23</container>
+            <unittitle encodinganalog="245$a">The Poetry Center: Cathedral of St. James,
+							Illinois </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19790511">May 11,
+							1979</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.24</container>
+            <unittitle encodinganalog="245$a">New Mexico State University: Corbett
+							Center</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19800320">March
+							20, 1980</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                47 x 32 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.25</container>
+            <unittitle encodinganalog="245$a">The Future of Literature: Second Annual
+							Rochester Book Fair, NY</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19800424/19800426">April 24-26, 1980</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                41 x 61 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.25.1</container>
+            <unittitle encodinganalog="245$a">Governors Awards for the Arts</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="198202">February 1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                59 x 46 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster [Signed by W.S. and others].</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.26</container>
+            <unittitle encodinganalog="245$a">Evergreen State College: Olympia,
+							Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19820514">May 14,
+							1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                59 x 45 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.27</container>
+            <unittitle encodinganalog="245$a">War and Peace; Poets address our urgent
+							situation: A Hiroshima / Nagasaki Memorial Convocation: Portland Art
+							Museum</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19820807">August
+							7, 1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                37 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.28</container>
+            <unittitle encodinganalog="245$a">Facing It - The Human Condition in the
+							Nuclear Age: Portland, Oregon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19821204">December
+							4, 1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 43 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Panel member</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.29</container>
+            <unittitle encodinganalog="245$a">Facing It - The Human Condition in the
+							Nuclear Age: Portland, Oregon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19821204">December
+							4, 1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm. [Folded}
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Panel member</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.30</container>
+            <unittitle encodinganalog="245$a">Texas A&amp;M University: University
+							Library</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19830202">February
+							2, 1983</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.31</container>
+            <unittitle encodinganalog="245$a">The Writer Reads: South Dakota Arts
+							Council</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19830416/19830426">April 18-26, 1983</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                57 x 44 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading tour.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.32</container>
+            <unittitle encodinganalog="245$a">Poets for Peace: Port Townsend
+							Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19830724">July 24,
+							1983</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                26 x 36 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.33</container>
+            <unittitle encodinganalog="245$a">Three Western Poets Reading Their Works:
+							Boise Gallery of Art</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19830901">September 1, 1983</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.33.1</container>
+            <unittitle encodinganalog="245$a">Wordworks I: Baton Rouge, Louisiana</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19840220/19840224">February 20-24, 1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                59 x 30 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading and workshop.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.34</container>
+            <unittitle encodinganalog="245$a">Becky Thatcher Readings: Ohio Valley
+							Literary Group</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19840408">April 8,
+							1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.35</container>
+            <unittitle encodinganalog="245$a">Southern Oregon State College: Stevenson
+							Union</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19841101">November
+							1, 1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.36</container>
+            <unittitle encodinganalog="245$a">State University of New York at Buffalo:
+							1984 Oscar Silverman Reading</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19841108">November
+							8, 1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                36 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.37</container>
+            <unittitle encodinganalog="245$a">Columbia Basin College,
+							Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19841116/19841117">November 16-17, 1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                22 x 14 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading and workshop.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.38</container>
+            <unittitle encodinganalog="245$a">Columbia Basin College,
+							Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19841116/19841117">November 16-17, 1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                33 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading and workshop.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.39</container>
+            <unittitle encodinganalog="245$a">Central Washington University: Hertz
+							Auditorium</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19850211">February
+							11, 1985</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Lecture.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.40</container>
+            <unittitle encodinganalog="245$a">The Utah Tour</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19850425/1985">April 25-May 3, 1985</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                51 x 31 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Utah Arts Council sponsored poetry reading and workshop tour.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.41</container>
+            <unittitle encodinganalog="245$a">Writers at the Hult II: Soreng Theater,
+							Eugene OR.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19850929">September 29, 1985</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.42</container>
+            <unittitle encodinganalog="245$a">Poetry Festival; Poetry in the Nuclear
+							Age: Shelburne Hotel, Seattle, Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19860429">April
+							29, 1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.42.1</container>
+            <unittitle encodinganalog="245$a">International Poetry Forum at Twenty: Carnegie Music Hall.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19861019">October 19, 1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                61 x 51 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.43</container>
+            <unittitle encodinganalog="245$a">Across the River: Northwest Poets and
+							Writers Series</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19880605">June 5,
+							1988</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                46 x 31 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Washington State Arts Commission and Oregon Arts Commission sponsored
+							poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.43.1</container>
+            <unittitle encodinganalog="245$a">Writers at Home in Oregon Libraries</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                47 x 31 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Reading series.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.44</container>
+            <unittitle encodinganalog="245$a">Plains Poetry Reading Series: Plains Art
+							Museum, ND</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19881101">November
+							1, 1988</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                58 x 43 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.45</container>
+            <unittitle encodinganalog="245$a">Lewis and Clark College: The Open
+							Bookcase</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19900124">January
+							24, 1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 22 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Author meet.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.46</container>
+            <unittitle encodinganalog="245$a">Austin Peay State University: Visiting
+							Writer Series</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19900419">April
+							19, 1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.47</container>
+            <unittitle encodinganalog="245$a">Virginia Highlands Festival: Creative
+							writing day and 4 day poetry workshop</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19900731/19900803">July 31- August 3, 1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading and workshop.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.47.1</container>
+            <unittitle encodinganalog="245$a">Beloit College: Beloit, Wisconsin</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19901129">November 29, 1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.48</container>
+            <unittitle encodinganalog="245$a">University of Tennessee
+							Knoxville</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19921013">October
+							13, 1992</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                41 x 31 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Discussion and poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.48.1</container>
+            <unittitle encodinganalog="245$a">Mountain Writers Series</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930129">January 29, 1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                29 x 45 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.49</container>
+            <unittitle encodinganalog="245$a">Ohio University: Spring Literary
+							Festival</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930505/19930507">May 5-7, 1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                61 x 46 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading and lecture.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.50</container>
+            <unittitle encodinganalog="245$a">21st Annual Portland Poetry Festival: A
+							Tribute to William Stafford</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930811/199308">August 11-15, 1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                44 x29 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Sponsored by the Literary Arts Council and Portland State University,
+							poets and writers conduct reading and workshops on the poetry of William
+							Stafford. Including reading by William Stafford.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.51</container>
+            <unittitle encodinganalog="245$a">University of Nebraska: Five Voices One
+							Place - The Great Plains</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="20010406/20010407">April 6-7, 2001</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                61 x 46 cm. [Folded]
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Symposium on writers prominent in the Great Plains, featuring works by
+							William Stafford.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.52</container>
+            <unittitle encodinganalog="245$a">For my Friends: Broadsides by Contemporary American Poets</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="200208">August 2002</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                28 x 43 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Exhibit at Lewis &amp; Clark College</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.53</container>
+            <unittitle encodinganalog="245$a">William Stafford &amp; the Inner Life of Writing</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="20050411">April 11, 2005</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Lecture by Robert Stewart at Washington College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.54</container>
+            <unittitle encodinganalog="245$a">In Celebration of William Stafford 1914-1993</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="20060226">January 26, 2006</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Event poster.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.55</container>
+            <unittitle encodinganalog="245$a">A Book of Readings In Recent American Poetry: 30 Essays</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                56 x 44 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.56</container>
+            <unittitle encodinganalog="245$a">The Animal That Drank Up Sound</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                38 x 60 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.57</container>
+            <unittitle encodinganalog="245$a">What Kansas Means to Me: Twentieth-Century Writers on the Sunflower State</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                56 x 38 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.58</container>
+            <unittitle encodinganalog="245$a">The Glory of the Ordinary: Rider College, New Jersey</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                58 x 43 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Reading series.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.59</container>
+            <unittitle encodinganalog="245$a">The Poetry Center: Illinois Arts Council</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 28 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.60</container>
+            <unittitle encodinganalog="245$a">In Memoriam: William Stafford</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                45 x 30 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Broadside exhibit statement.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.61</container>
+            <unittitle encodinganalog="245$a">Distinguished Lecture Series</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                43 x 33 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poetry reading.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.62</container>
+            <unittitle encodinganalog="245$a">Harvest: Contemporary Mormon Poems</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                61 x 44 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">1.63</container>
+            <unittitle encodinganalog="245$a">Under Open Sky: Poets on William Cullen Bryant</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                26 x 33 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional poster by Stone House Press.</p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <unitid encodinganalog="099"/>
+          <container type="Box" label="Box">2</container>
+          <unittitle encodinganalog="245$a">Promotional Materials for Stafford Readings,
+						Workshops, Lectures, and Special Events</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1961/1993">1961-1993</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Small flyers, pamphlets, programs, and announcements.</p>
+        </scopecontent>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.1</container>
+            <unittitle encodinganalog="245$a">William Stafford Engagement
+							Schedules</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.1.5</container>
+            <unittitle encodinganalog="245$a">The Poetry Center Program and Correspondence</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">1960</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.2</container>
+            <unittitle encodinganalog="245$a">WFMT Chicago Fine Arts</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196105">May
+							1961</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.3</container>
+            <unittitle encodinganalog="245$a">The Poetry Center: San Francisco State
+							College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19621106/19621107">November 6-7, 1962</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.4</container>
+            <unittitle encodinganalog="245$a">National Book Award</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963031963">March
+							12, 1963</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.5</container>
+            <unittitle encodinganalog="245$a">R's Poetica 6: Eastern Oregon
+							College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19630413">April
+							13, 1963</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.6</container>
+            <unittitle encodinganalog="245$a">54th Annual Dinner of the Poetry Society
+							of America</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640123">January
+							23, 1964</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.7</container>
+            <unittitle encodinganalog="245$a">Poetry Magazine: 10th Annual Poetry
+							Day</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19641113">November
+							13, 1964</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.8</container>
+            <unittitle encodinganalog="245$a">Eastern Oregon College: First Festival of
+							Fine Arts</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19660423">April
+							23, 1966</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.8.1</container>
+            <unittitle encodinganalog="245$a">Eastern Oregon College Commencement Program</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19660403">July 3, 1966</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.9</container>
+            <unittitle encodinganalog="245$a">Festival of Contemporary Art</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19661124/19661126">November 24-26, 1966</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.10</container>
+            <unittitle encodinganalog="245$a">Idea Theatre: Voices of the
+							Northwest</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19671216/19671217">December 16-17, 1967</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.11</container>
+            <unittitle encodinganalog="245$a">University of Oregon: Graduation
+							Convocation</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19680308">March 8,
+							1968</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.12</container>
+            <unittitle encodinganalog="245$a">Festival of Arts: University of
+							Alaska</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19690321">March
+							21, 1969</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.12.1</container>
+            <unittitle encodinganalog="245$a">Writer's Conference: College of Marin; Kentfield, CA Includes photos, schedule, notes</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19691010">October 10, 1969</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.13</container>
+            <unittitle encodinganalog="245$a">Mirza Ghalib; A Centennial
+							Tribute</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19700119">January
+							19, 1970</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.14</container>
+            <unittitle encodinganalog="245$a">Poetry and National Conscience: 3rd Annual
+							Maryland Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19700408">April 8,
+							1970</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.15</container>
+            <unittitle encodinganalog="245$a">Rockland Community College; New
+							York</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19701118">November
+							18, 1970</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.16</container>
+            <unittitle encodinganalog="245$a">American Association of University
+							Women</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710424">April
+							24, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.17</container>
+            <unittitle encodinganalog="245$a">Jewish Community College: 9th Annual
+							American Poetry Series</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710426">April
+							26, 1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.18</container>
+            <unittitle encodinganalog="245$a">Writers Conference '71: Southwestern
+							University; Texas</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710628">June 28,
+							1971</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.19</container>
+            <unittitle encodinganalog="245$a">Man and Land: Humanities Perspectives;
+							Linfield College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19720113/19720115">January 13-15, 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.20</container>
+            <unittitle encodinganalog="245$a">International Poetry Forum</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19720412">April
+							12, 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.21</container>
+            <unittitle encodinganalog="245$a">The Writer and the Real World: Linn-Benton
+							Community College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19730319/19730325">March 19-25, 1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.21.1</container>
+            <unittitle encodinganalog="245$a">"Writers of the West" at Utah State University; Logan, UT</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19730611">June 11, 1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.22</container>
+            <unittitle encodinganalog="245$a">Washington State University: Dedication
+							Emmett L. Avery Hall</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19730517">May 17,
+							1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.23</container>
+            <unittitle encodinganalog="245$a">The World Language: NCTE Northwest
+							Regional Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1973">1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.24</container>
+            <unittitle encodinganalog="245$a">The Writer and the Real World: Linn-Benton
+							Community College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19740320/19740323">March 20-23, 1974</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.25</container>
+            <unittitle encodinganalog="245$a">Oregon Division of Continuing Education:
+							Summer Session</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197406">June
+							1974</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.25.1</container>
+            <unittitle encodinganalog="245$a">George Elliston Poetry Foundation: William Stafford Lecture Series; University of Cincinnati</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974">
+							1974</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.26</container>
+            <unittitle encodinganalog="245$a">Jackson Hole Writers
+							Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1975">1975</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.27</container>
+            <unittitle encodinganalog="245$a">International Poetry Forum</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19760407">April 7,
+							1976</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.28</container>
+            <unittitle encodinganalog="245$a">7th Christians Writers
+							Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19800318">March
+							18, 1980</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.28.1</container>
+            <unittitle encodinganalog="245$a">Poets and Writers, Inc. Tenth Birthday Party</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19801022">October 22, 1980</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.28.2</container>
+            <unittitle encodinganalog="245$a">A Tribute to John and Ruth Howard</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19810522">May 22, 1981</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.29</container>
+            <unittitle encodinganalog="245$a">County College of Morris </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19820310">March
+							10, 1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.30</container>
+            <unittitle encodinganalog="245$a">Bumbershoot: Seattle,
+							Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19820522">May 22,
+							1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.31</container>
+            <unittitle encodinganalog="245$a">War and Peace; Poets address our urgent
+							situation: A Hiroshima / Nagasaki Memorial Convocation: Portland Art
+							Museum</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19820807">August
+							7, 1982</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.32</container>
+            <unittitle encodinganalog="245$a">Abilene Christian University</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19840210">February
+							10, 1984</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.33</container>
+            <unittitle encodinganalog="245$a">Rattlesnake Mountain Writers
+							Workshop</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19850921">September 21, 1985</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.34</container>
+            <unittitle encodinganalog="245$a">Midwest Poets Series: Rockhurst
+							College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19851028">October
+							28, 1985</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.34.1</container>
+            <unittitle encodinganalog="245$a">Reading at the Cattaraugus County Campus: Jamestown Community College (2 programs)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19861013">October
+							13, 1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.35</container>
+            <unittitle encodinganalog="245$a">Maurice English Poetry Award</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19861020">October
+							20, 1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.36</container>
+            <unittitle encodinganalog="245$a">Butler Community College:
+							Kansas</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19861107">November
+							7, 1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.37</container>
+            <unittitle encodinganalog="245$a">Folklore and Kansas History: Creative
+							writing Workshop</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19861107">Nov 7,
+							1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.38</container>
+            <unittitle encodinganalog="245$a">Richard Hugo: A Symposium</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19861113/19861114">November 13-14, 1986</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.39</container>
+            <unittitle encodinganalog="245$a">Monmouth Institute on Creative
+							Writing</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19870730">July 30,
+							1987</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.40</container>
+            <unittitle encodinganalog="245$a">Geraldine Dodge Poetry Festival: Waterloo,
+							New Jersey</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="198810">October
+							1988</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.41</container>
+            <unittitle encodinganalog="245$a">The Poetry Center: School of Art Institute
+							Chicago</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19881202">December
+							2, 1988</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.42</container>
+            <unittitle encodinganalog="245$a">Oregon Coast Council for the Arts: 6th
+							Winter Poets reading Series</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.43</container>
+            <unittitle encodinganalog="245$a">Verbal Events Spring Poetry Festival:
+							University of Wisconsin-Whitewater</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19890503/19890505">May 3-5, 1989</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.44</container>
+            <unittitle encodinganalog="245$a">All About Art: Sister Art Council; </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19890513">May 13,
+							1989</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.45</container>
+            <unittitle encodinganalog="245$a">The Marshall Festival II: Southwest State
+							University; Minnesota</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="198905">May
+							1989</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.46</container>
+            <unittitle encodinganalog="245$a">WFMT Radio: Chicago</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19891013">October
+							13, 1989</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.47</container>
+            <unittitle encodinganalog="245$a">Paumanok Poetry Festival</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19900603">June 3,
+							1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.48</container>
+            <unittitle encodinganalog="245$a">Port Townsend Writer Conference:
+							Washington</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19900720">July 20,
+							1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.49</container>
+            <unittitle encodinganalog="245$a">Cheltenham Festival of
+							Literature</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19901013/19901021">October 13-21, 1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.49.1</container>
+            <unittitle encodinganalog="245$a">Poets and Writers, Inc. Twentieth Anniversary Gala</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19901206">December 6, 1990</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.50</container>
+            <unittitle encodinganalog="245$a">An Evening with William Stafford: Lane
+							Arts Council; Eugene, Oregon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19911029">October
+							29, 1991</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.51</container>
+            <unittitle encodinganalog="245$a">Walker Arts Center: Writers
+							Reading</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19920426">April
+							26, 1992</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.51.1</container>
+            <unittitle encodinganalog="245$a">Marylhurst Conference Lecture Notes</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19920507">May 7, 1992</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.52</container>
+            <unittitle encodinganalog="245$a">Presidential Inaugural Committee: William
+							Clinton Inauguration Invitation</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930120">January
+							20, 1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.53</container>
+            <unittitle encodinganalog="245$a">Spring Literary Festival: Ohio
+							University</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930505">May 5,
+							1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.54</container>
+            <unittitle encodinganalog="245$a">The Great Mother and New Father: 19th
+							Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930612/19930620">June 12-20, 1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.55</container>
+            <unittitle encodinganalog="245$a">21st Annual Portland Poetry Festival: A
+							Tribute to William Stafford</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19930814">August
+							14, 1993</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.56</container>
+            <unittitle encodinganalog="245$a">Growing up in the Northwest: Gladstone
+							Public Library; Oregon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.57</container>
+            <unittitle encodinganalog="245$a">Liberal Memorial Library:
+							Kansas</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.58</container>
+            <unittitle encodinganalog="245$a">Heartland: Poets of the
+							Midwest</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional material.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.59</container>
+            <unittitle encodinganalog="245$a">"The Staffords"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Video order form.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.60</container>
+            <unittitle encodinganalog="245$a">The Long Sigh the Wind Makes</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional material.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.61</container>
+            <unittitle encodinganalog="245$a">Northwest Review</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>William Stafford promotional flyer.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.62</container>
+            <unittitle encodinganalog="245$a">Artists in the Schools, &amp; Other Places
+							by the Road</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional material.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.63</container>
+            <unittitle encodinganalog="245$a">W.S. Birthday Celebration: Annie Bloom's
+							Books</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Promotional material.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.64</container>
+            <unittitle encodinganalog="245$a">A Literary Friendship</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Video order form.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">2.65</container>
+            <unittitle encodinganalog="245$a">A Literary Friendship</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Portland Art Museum promotional flyer.</p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <unitid encodinganalog="099"/>
+          <container type="Box" label="Box">3</container>
+          <unittitle encodinganalog="245$a">USIS, Near, and Middle East Tours</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1972/1973">1972-1973</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Schedules, correspondence, journals, publications, and ephemera relating to
+						William Stafford's USIS, Near, and Middle East tours.</p>
+        </scopecontent>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.1</container>
+            <unittitle encodinganalog="245$a">USIS Near and Middle East: Itinerary and
+							Journal Copies</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.2</container>
+            <unittitle encodinganalog="245$a">USIS: Schedules</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197209/197210">Sept-Oct 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Official schedules and revisions used by W.S. during his 1972 USIS
+							tour.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.3</container>
+            <unittitle encodinganalog="245$a">William Stafford USIS Letters</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197209/197210">Sept-Oct 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Letters from W.S. to Dorothy Stafford during his USIS tour.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.4</container>
+            <unittitle encodinganalog="245$a">USIS Egypt: Louis Awad - A Poet From
+							America</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19720915">September 15, 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A short essay on W.S. USIS Egypt visit by Louis Awad. Includes copy of
+							W.S. Poem "Upon a Bridge in Cairo". Essay published in Cairo newspaper;
+							"Al Ahram".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.5</container>
+            <unittitle encodinganalog="245$a">USIS Pakistan</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Magazines and miscellaneous materials featuring W.S. USIS Pakistan
+							visit.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.6</container>
+            <unittitle encodinganalog="245$a">USIS India</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Miscellaneous programs and materials from W.S. USIS India visit.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.7</container>
+            <unittitle encodinganalog="245$a">USIS India: Faqir Mohammed -
+							Plaque</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19720810">August
+							10, 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                22 x 30 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handmade plaque given to W.S. during his USIS visit to India by Faqir
+							Mohammed. Inscription reads; "Welcomes thee, India-of-Indira, God Bless
+							W.E. Stafford-of-USA". Wood plaque with inlayed bone and wood picturing
+							elephants and trees.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.8</container>
+            <unittitle encodinganalog="245$a">USIS India: Faqir Mohammed - Double
+							Acrostical Poem</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197209/197210">Sept-Oct 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c">
+                32 x 24 cm.
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Framed Double Acrostical Poem by Faqir Mohammed in honor of W.S. Poem
+							features the collected acrostical letters which spell out "William Edgar
+							Stafford". Included are a draft of the poem by Faqir Mohammed and
+							additional works of Mohammed presented to W.S.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.9</container>
+            <unittitle encodinganalog="245$a">USIS India: Faqir Mohammed - Silver
+							Jubilee Souvenir</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19721008">October
+							8, 1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Compiled works of Faqir Mohammed in scrapbook form presented to W.S.
+							during his USIS visit to India. Includes sections "Indira Gandhi: 20th
+							Century's Greatest Statesman", and "The Dissertation for the Silver
+							Jubilee Commemoration of Indian Independence". </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.10</container>
+            <unittitle encodinganalog="245$a">USIS India: D. Parameswaran - Rain, Water,
+							and Sunshine</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1973">1973</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handmade book of poems and a letter by D. Parameswaran and given to W.S.
+							following his USIS visit to India. Includes correspondence between John
+							Parker, D. Parameswaran, and William Stafford.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.11</container>
+            <unittitle encodinganalog="245$a">USIS Nepal</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Miscellaneous materials, maps, and notes from W.S. USIS Nepal visit.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.12</container>
+            <unittitle encodinganalog="245$a">USIS Bangladesh</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Miscellaneous materials from W.S. USIS Bangladesh visit.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.13</container>
+            <unittitle encodinganalog="245$a">USIS Iran: Interview with William Stafford
+							by Adnan Gharifi</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197211">November
+							1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview titled "Poem, Your Poetry, American Poetry" Talk between Adnan
+							Gharifi and William Stafford, the American poet. For Tamasha magazine.
+							Translated by Andrabik Mirzabeg.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.14</container>
+            <unittitle encodinganalog="245$a">USIS Iran: Interview with William Stafford
+							by Adnan Gharifi</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Newspaper clippings, magazines articles, and other miscellaneous news
+							articles covering W.S. USIS Iran visit.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.15</container>
+            <unittitle encodinganalog="245$a">USIS Newspaper Clippings</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>U.S. newspaper clippings featuring articles on W.S. USIS 1972 tour.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.16</container>
+            <unittitle encodinganalog="245$a">USIS Miscellaneous Materials</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Miscellaneous materials including papers, postcards, and maps from W.S.
+							USIS 1972 tour.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">3.17</container>
+            <unittitle encodinganalog="245$a">USIS Photographs</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Photographs of W.S. during his 1972 USIS tour. Includes: Dr. Mansour
+							Ekhtiar and W.S., Tehran 1972; Mr. Nader Naderpour and W.S., Tehran
+							1972; Mr. Adnon Ghoreifi and W.S., Tehran 1975; William Stafford press
+							photo n.d. </p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <unitid encodinganalog="099"/>
+          <container type="Box" label="Box">2</container>
+          <unittitle encodinganalog="245$a">Miscellaneous Professional Engagement Materials </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1967/1993">1967-1993</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Schedules, contact lists, Misc Notes.</p>
+        </scopecontent>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.1</container>
+            <unittitle encodinganalog="245$a">NCTE: Commission on Literature</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196703">March 1967</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.2</container>
+            <unittitle encodinganalog="245$a">Misc. Programs and Announcements (Not Attended by W.S.)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.3</container>
+            <unittitle encodinganalog="245$a">Stafford's File of Materials Relating to Social Action Activities</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.4</container>
+            <unittitle encodinganalog="245$a">Address Books Collected by William Stafford (3 total)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.5</container>
+            <unittitle encodinganalog="245$a">Contact Lists Collected by William Stafford</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.6</container>
+            <unittitle encodinganalog="245$a">Business Cards Collected by William Stafford (2 boxes)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="Folder" label="Folder">4.7</container>
+            <unittitle encodinganalog="245$a">"Names from our European Circuit" Contact List</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="199109">September 1991</unitdate>
+            <physdesc>
+              <dimensions encodinganalog="300$c"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

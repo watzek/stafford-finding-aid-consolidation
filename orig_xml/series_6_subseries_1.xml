@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <eadheader countryencoding="iso3166-1" dateencoding="iso8601" langencoding="iso639-2b" repositoryencoding="iso15511" relatedencoding="dc" scriptencoding="iso15924">
+    <eadid countrycode="US" url="http://archiveswest.orbiscascade.org/ark:/80444/xv11172" identifier="80444/xv11172" mainagencycode="orpl" encodinganalog="identifier">OLPb117STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives, Series 6, Sub-Series 1: Syllabi and Handouts 1950-1978<date calendar="Gregorian" era="ce" normal="1950/1993" type="inclusive"/></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives Series 6, Sub-Series 1: Syllabi and Handouts</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College, Special Collections and Archives</publisher>
+        <date encodinganalog="date" calendar="gregorian" era="ce" normal="2012">© 2012</date>
+        <address>
+          <addressline>615 S. Palatine Hill Rd.</addressline>
+          <addressline>Portland, Oregon 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>http://specialcollections.lclark.edu</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>This finding aid was produced using ArchivesSpace on <date>2025-10-28</date>.</creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" relatedencoding="marc21" type="inventory">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+      </repository>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 6, Sub-Series 1: Syllabi and Handouts</unittitle>
+      <origination>
+        <persname authfilenumber="n50023886" rules="rda" source="lcnaf" encodinganalog="100">Stafford, William, 1914-1993</persname>
+      </origination>
+      <unitid countrycode="US" repositorycode="orpl" encodinganalog="099">OLPb117STA</unitid>
+      <physdesc>
+        <extent encodinganalog="300$a">2 boxes</extent>
+        <extent encodinganalog="300$a">1 cubic foot</extent>
+      </physdesc>
+      <unitdate calendar="Gregorian" era="ce" normal="1950/1993" type="inclusive" encodinganalog="245$f">1950-1993</unitdate>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most prolific and important American poets of the last half of the twentieth century. This subseries of the collection includes syllabi and handouts that Stafford created for English courses and writing workshops he taught. The Index to the entire Stafford Archives can be found at: <extref href="https://archiveswest.orbiscascade.org/ark:80444/xv83782" linktype="simple">https://archiveswest.orbiscascade.org/ark:80444/xv83782</extref></abstract>
+      <physloc>Special Collections</physloc>
+      <langmaterial>
+        <language langcode="eng" encodinganalog="546">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450_">
+      <p>William Stafford (1914-1993) was one of the most prolific and important American poets of the last half of the twentieth century. Among his many credentials, Stafford served as consultant in poetry at the Library of Congress, and received the National Book Award for his poetry collection <title>Traveling through the Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of poetry that still resonate with both scholars and general readers. Stafford's perspectives on peace, the environment, and education serve as some of the most articulate and engaging dialogues by a modern American writer about three of the most important issues of the second half of the twentieth century with lasting impacts on future generations. Howard Zinn, one America's most iconic modern historians, was keenly aware of Stafford's insight into modern American culture. Zinn claimed, "William Stafford's prose and poetry, wise and eloquent, speak directly to the violence of our time, and to our hope for a different world" (from cover of <title>Every War Has Two Losers</title>).</p>
+      <p> The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford family in 2008, contain the private papers, publications, photographs, recordings, and teaching materials of the poet William Stafford. The Lewis &amp; Clark College Special Collections actively add to this collection by acquiring unique Stafford related materials. </p>
+      <p> Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily writings form a complete record of the poet's mostly early morning meditations, including poem drafts, dream records, aphorisms, and other visits to the unconscious, recorded on separate sheets of yellow or white paper or when traveling, often in spiral-bound reporters' steno pads. The archive also includes typescripts of poems submitted for publication and for use in readings. Stafford listed where he submitted each poem, and whether it was accepted for publication on the typescript. Each of his published collections, large and small, is represented by its gathering of documentary copies (typescripts), called by Stafford a "put-together." Unpublished poems, poems published in journals, and reading copies of published poems were also gathered, in a virtually complete record from 1937 to 1993, totaling about 7,000 items. The collection also includes copies of all known Stafford books and translations. Stafford saved correspondence received, with an indication of the date of reply, and sometimes a copy of the reply, from the early 1960s to August 1993. Estimated at 100,000 sheets, the collected correspondence contains some full exchanges of correspondence initiated by WS. One such exchange is the correspondence with Marvin Bell on their sequence <title>Segues</title>. In addition to many photographs of and relating to William Stafford, the archive includes an estimated 20,000 photographs and negatives taken and developed by Stafford of fellow poets, family, friends, and Lewis &amp; Clark College faculty. The archive provides documentation of Stafford's teaching career, including more than one thousand index cards, some dating from research at Iowa, others from later. These were much used in preparing for classes, workshops, and lectures. The files also contain scattered notes for workshops and lectures. The archive also includes course syllabi, and faculty documents relating to Stafford's teaching years at Lewis &amp; Clark College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Syllabi and handouts.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged chronologically.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek Library Archives &amp; Special Collections requires written permission of the Head of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <controlaccess>
+        <persname authfilenumber="n50023886" rules="rda" source="lcnaf" encodinganalog="600">Stafford, William, 1914-1993</persname>
+        <persname rules="aacr2" source="ingest" encodinganalog="600">Stafford, Dorothy</persname>
+        <persname authfilenumber="n83190196" source="lcnaf" encodinganalog="600">Stafford, Kim Robert</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname authfilenumber="n85374144" rules="lcnaf" source="lcnaf" encodinganalog="610">Lewis &amp; Clark College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname authfilenumber="n79007369" source="lcsh" encodinganalog="651">Kansas</geogname>
+        <geogname authfilenumber="n79021953" source="lcsh" encodinganalog="651">Oregon</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject source="lcsh" encodinganalog="650">Poets, American--20th century</subject>
+        <subject authfilenumber="sh85004387" source="lcsh" encodinganalog="650">American poetry--20th century</subject>
+        <subject source="lcsh" encodinganalog="650">Poetry--Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650">Poetry--Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945--Conscientious objectors--United States.</subject>
+        <subject source="lcsh" encodinganalog="650">Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650">Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="in-depth">
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Manchester College; English as a Communication Skill</unittitle>
+          <unitdate normal="1950/1959" type="inclusive" encodinganalog="245$f">1950s</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.1</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Exercise book Part 4, expected to be used by William Stafford while teaching at the North Manchester College.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Manchester College; Communication 105</unittitle>
+          <unitdate normal="1955/1955" type="inclusive" encodinganalog="245$f">1955</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.2</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>A manual by Fred Conkling for educators at the English Department at Manchester College; Indiana. Includes layed in copy of William Stafford daily writing with refence to book.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Modern Literature and Modern Novel</unittitle>
+          <unitdate normal="1946/1953" type="inclusive" encodinganalog="245$f">1946-1953</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.3</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus, exams, notes, and miscellaneous teaching materials for Modern Literature class. Includes materials for classes on the modern novel 1946-1953, and Drama 1951.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Humanities; General Education 53</unittitle>
+          <unitdate normal="1954/1955" type="inclusive" encodinganalog="245$f">1954-1955</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.4</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus, exams, notes, and other teaching materials used by William Stafford.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Humanities; General Education 54</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">June 1955</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.5</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus, exams, notes, and other teaching materials used by William Stafford. Includes sections on Arts, Music, and Literature.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Survey of English Literature</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">June 1955</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.6</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus, exams, and miscellaneous materials collected by William Stafford.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Greek Drama; English 101, and GE 3</unittitle>
+          <unitdate normal="1955/1962" type="inclusive" encodinganalog="245$f">1955-1962</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.7</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes syllabus, exams, and notes for lectures and classes taught on Greek Drama from 1955-1962.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Humanities; 3, 53</unittitle>
+          <unitdate normal="1957/1967" type="inclusive" encodinganalog="245$f">1957-1967</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.8</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus and exam materials; Fall 1957-58 syllabus [5 copies]; Jan. 1959 final exam; Dec. 1959 exam; March 1960 exam; Jan. 1962 final exam; Dec. 1967 exam; Harvard University 1959-1960 Humanities 5 exam.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">20th Century Literature; English and American Poetry</unittitle>
+          <unitdate normal="1958/1960" type="inclusive" encodinganalog="245$f">1958-1960</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.9</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Journal notes, and teaching materials used by William Stafford for early part of the semester 1960 class on 20th Century literature devoted to English and American poetry.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Survey of English Literature</unittitle>
+          <unitdate normal="1959/1962" type="inclusive" encodinganalog="245$f">1959-1962</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.10</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus, exams, and notes for Humanities 3 Survey of English Literature course.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Survey of English Literature</unittitle>
+          <unitdate normal="1962/1963" type="inclusive" encodinganalog="245$f">1962-1963</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.11</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Revised 1962 collection of materials used for Humanities 3 course. Includes syllabus, exams, notes, and other teaching materials.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">English 102; Voltaire</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">December 1964</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.12</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Syllabus and class notes relating to Humanities English class on the literature of Voltaire.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Creative Writing; Summer Session</unittitle>
+          <unitdate normal="1965/1965" type="inclusive" encodinganalog="245$f">1965</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.13</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Class role, syllabus, handouts, and other teaching materials for the Creative Writing Summer Session course. Includes student works and correspondence related to the course.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Miscellaneous Teaching Materials</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">undated</unitdate>
+          <container type="box">1</container>
+          <container type="folder">1.14</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes; "Assumptions about Literature Classes", and "Typical Culture-Molecule"</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Rosemary Douglas Lombard; Humanities B, Class Notes</unittitle>
+          <unitdate normal="1958/1958" type="inclusive" encodinganalog="245$f">1958</unitdate>
+          <container type="box">2</container>
+          <container type="folder">2.1</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Personal notes and assignments donated to Lewis and Clark college by former William Stafford student Rosemary Douglas Lombard.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Northwest Manuscript Conference</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">April 22, 1960</unitdate>
+          <container type="box">2</container>
+          <container type="folder">2.2</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Discussion and presentation materials prepared by William Stafford for use at the 1960 Lewis and Clark Northwest Manuscript Conference.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Poets and their Craft; Lake Wilderness Lodge</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">Aug. 9-11, 1968</unitdate>
+          <container type="box">2</container>
+          <container type="folder">2.3</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>20 Page mimeographed sheets consisting of William Stafford poems.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Easy Writer; Student Works</unittitle>
+          <unitdate normal="1973/1973" type="inclusive" encodinganalog="245$f">1973</unitdate>
+          <container type="box">2</container>
+          <container type="folder">2.4</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Collected works of students enrolled in freshman seminar "Easy Writer" under the supervision of William Stafford. . Published by Lewis and Clark College 1973. Includes poem "Meeting the Class Called Easy Writer" by William Stafford.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Northland College; Man in Nature LA 111</unittitle>
+          <unitdate normal="1978/1978" type="inclusive" encodinganalog="245$f">1978</unitdate>
+          <container type="box">2</container>
+          <container type="folder">2.5</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Folio of literature used by the Northland College English Department. Includes ten poems by William Stafford. "Traveling Through the Dark", The Well Rising", "Jack London", "The Concealment: Ishi, the Last Wild Indian", "Walking the Wilderness", "A Walk in the Country", "So Long", "These Days", "and "Earth Dwellers".</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <unittitle encodinganalog="245$a">Bibliographies</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">undated</unitdate>
+          <container type="box">2</container>
+          <container type="folder">2.6</container>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Bibliographies used or created by William Stafford for use with English students. Includes "A Concise Bibliography for Students of English" Stanford University Press 1940, with notes by William Stafford; and a Typed manuscript "English 200" bibliography with notes by William Stafford.</p>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

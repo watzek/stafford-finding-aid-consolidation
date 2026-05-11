@@ -1,0 +1,781 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv18041" mainagencycode="orpl" identifier="80444/xv18041">OLPb100STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives, Series 4, Sub-Series 3: Stafford Family Photographs <date encodinganalog="date" normal="1880/1993">1880-1993</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives,
+					Series 4, Sub-Series 3: Stafford Family Photographs</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb100STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf">Stafford, William,
+					1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 4, Sub-Series 3: Stafford Family Photographs</unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1880/1993">1880-1993</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">3 boxes</extent>
+        <extent encodinganalog="300$a">1.5 cubic feet</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes Stafford's collection of family photographs, 
+				including tintypes of his ancestors, images of his immediate family, and images taken while traveling. The Index to the entire Stafford
+				Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Includes tintypes of Stafford's ancestors, paper prints of his immediate family, and images taken while traveling.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in mixed chronological order and by subject order.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+				collection.</p>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.1</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Early Stafford Family Photo Album</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1940">1940</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Leather bound 31cm album containing various photographs and notes. Included are many photographs from Los Prietos, Manchester College, and Santa Barbara. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.2</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Tintypes and Early Family Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1880/1899">1880-1899</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Early photographs of the Stafford family.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.3</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Early Family Photo Album</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1900">1900</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Unbound 18cm album of various Stafford family photographs.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.4</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Early Family Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1920/1929">1920-1929</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous early Stafford family photographs.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.5</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Early Stafford Family Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1940/1970">1940-1970</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>1: c1940 - Bob and William Stafford family at El Dorado; 2: c1940 - Nancy Stafford at El Dorado; 3: c1940 - Bob, Rob, Nancy and Kris Stafford; 4: c1950 - W.S., Dorothy, Bret, and Kim; 5: c1951 - W.S., Kim, and Bret in Iowa City; 6: c1954 - William, Dorothy, Bret, Kim, and Kit at Junction City KS.; 7: c1952 - Kim and Bret with Harrison and Lottie Frantz; 8: c1960 - Bret, Kim, and Kit; 9: 1956 - Stafford Family around the fireplace at San Jose.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.6</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Ruby Mayer Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1913">1913</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.7</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Aunt Madge</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1920">1920</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.8</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Earl Ingersoll Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1930">1930</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.9</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Bob Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1930">1930</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.10</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Dorothy and Betty Haskings</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944">1944</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.11</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Helen Frantz</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950">1950</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.12</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Bret Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of Bret Stafford</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.13</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Barbara Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of Barbara Stafford</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.14</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kit Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of Kit Stafford</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.15</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kim Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of Kim Stafford</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.16</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kim Stafford Family</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>1: c1960 - Beverly, Rosemary, and Kim; 2: c1960 - Kim, and Beverly Stafford "Wedding Photo"; 3: Rosemary Stafford; 4: Beverly Stafford.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.17</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kim and Barbara Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.18</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Beverly and Rosemary</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.19</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kim and Rosemary</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.20</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kim, Bret, and Kit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="196907">July 1969</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.21</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Barbara, Kit, and Dorothy</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.22</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Family and Friends</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1957">1957</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Connie Pauly, Bill, D., Kim, Barbara, Becky Pauly, Bret, Deborah Pauly, and Michele. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.23</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Bret, Deborah Pauly, Kim, and Becky Pauly</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1959">1950-1959</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.24</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Kim, Beverly, Bret, and Dorothy</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.25</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Family and Friends</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1960/1969">1960-1969</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Bill, Kenny J., Bob D., Kim, Kit, Steve J., Poret, and Van Dubrey.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.26</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Dorothy Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of Dorothy Stafford.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.27</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Lief</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of Lief, the Stafford family dog.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.28</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S., Kit, and Friends</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>W.S. Kit, Katherine McNamara, Jo Going, and others at cabin. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">1.29</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Stafford Family and Friends</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of the Stafford family and friends. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.1</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. and Family in Scotland</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1980/1989">1980-1989</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>W.S., Kit, Dorothy, Barbara, Kim, and Bret.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.2</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Crusader Cruise</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="198906">June 1989</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>A series of photographs taken from the Stafford family Crusader cruise f the San Juan Islands. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.3</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Group Family Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1960/1990">1960-1990</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.4</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Family Negatives</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photo negatives from Family events.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.5</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Mike Markee W.S. Study</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="199808">August 1998</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photos of William Stafford study</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.6</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. with Lewis and Clark Faculty</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1960">1960</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>W.S. with Ted Braun, and Jack Hart.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.7</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Group Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1960/1969">1960-1969</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous  photos of W.S. with various personal and academic groups.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.8</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Group Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1979">1970-1979</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous  photos of W.S. with various personal and academic groups.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.9</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Group Photos</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1980/1993">1980-1993</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous  photos of W.S. with various personal and academic groups.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.10</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Nature Photographs</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.11</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Still Life Photographs</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.12</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Buildings and Places Photography</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">2.13</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. Misc Photos with Text</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs with superimposed texts or poems.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.1</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. with Group at Yaddo</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="195606">June 1956</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.1.1</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Arizona-Utah-Minnesota Circuit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="196810">October 1968</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes notes, labeled photos, list of names</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.1.2</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Ohio Circuit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="196902">February 1969</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes photo of indivs. Robert Christmas, Kenneth Childs, Bruce W. Jorgensen</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.1.3</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">California Circuit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="196903">March 1969</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes two photos from OCTE Spring '69</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.1.4</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Trip to Europe (negatives)</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="196905">May 1969</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>1. May 23-June 2—Sweden, Norway, Denmark, Germany; 2. June '69—Germany, Austria, Switzerland; 3. June '69—Switzerland, France; 4. June '69—Louvre to "Wuthering Heights;" 5. July '69—Scotland, Keswick</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.1.5</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Wisconsin-Minnesota Poetry Circuit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="197003">March 1970</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes labeled photos + contact sheet, W.S. itinerary, correspondence w/ circuit organizers</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.2</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. at Misc Events</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1960/1990">1960-1990</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>1: c1960 - W.S. at the Library of Congress; 2: c1970 - At Jackson, Wyoming; 3: June 1971 - Southwestern University, Georgetown, TX; 4: Oct 1971 - LSU Union; 5: c1980 - W.S. reading outside [possibly in Ottawa, Ill.; 6: June 12th 1982 - Disarmament rally, New York City; 7: Jan 1987 - South Puget Sound Community College, Olympia, WA.; 8: c1988 - Fort Wordan, Port Townsend, WA.; 9: c1988 - Founding Fishtrap; 10: 1988 - Hiroshima Day; 11: 1988 - Monmouth; 12: Aug 1990 - Advanced Poetry Symposium, Menucha, OR.; 13: May 1992 - American Booksellers Association, Anaheim, CA.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.3</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Haystack</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1989">1970-1989</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs from Haystack summer conferences at Cannon Beach, OR.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.4</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Centrum</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="198707">July 1987</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs from the July 1987 Centrum  Port Townsend WA. writers’ conference.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.5</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Centrum</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1993">1970-1993</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs from the Centrum  Port Townsend WA. writers’ conference.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.6</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Group at Lewis and Clark College</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1980/1989">1980-1989</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Photos by Ray Young Bear</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.7</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Atlantic Center for the Arts</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="198511">November 1985</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>W.S. and group at the Atlantic Center for the Arts, New Smyrna Beach, FL.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.8</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Library of Congress </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="198703">March 1987</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of W.S. and others at the Library of Congress.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.9</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">W.S. at Asilomar</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>
+          </p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.10</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Oregon Institute of Literary Arts</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="199107">July 1991</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of W.S. and others at the Oregon Institute of Literary Arts [OILA]</p>
+        </scopecontent>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box-folder">3.11</container>
+          <unittitle encodinganalog="245$a" type="file" label="File">Students</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="Undated">Undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Miscellaneous photographs of William Stafford's students. </p>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

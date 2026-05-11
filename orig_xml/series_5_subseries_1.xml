@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv42868" mainagencycode="orpl" identifier="80444/xv42868">OLPb111STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+					Series 5, Sub-Series 1: Video Footage of William Stafford <date encodinganalog="date" normal="1966/2011">1966-2011</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives
+					Series 5, Sub-Series 1: Video Footage of William Stafford</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb111STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf" normal="1914/1993">Stafford, William, 1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 5, Sub-Series
+				1: Video Footage of William Stafford</unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1966/2011">1966-2011</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">4 cubic feet</extent>
+        <extent encodinganalog="300$a">3 boxes</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes includes film reels, VHS recordings, BETA
+				recordings, and digital footage of Stafford reading his poetry. The Index to the
+				entire Stafford Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Includes film reels, VHS recordings, BETA recordings, and digital footage of Stafford
+				reading his poetry.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in chronological order. </p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.1</container>
+          <unittitle encodinganalog="245$a">Research notes on Stafford video footage held
+						in other libraries</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2011">2011</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a"/>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.2</container>
+          <unittitle encodinganalog="245$a">William Stafford Reading at Eastern Oregon
+						College</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.3</container>
+          <unittitle encodinganalog="245$a">William Stafford and Richard Hugo. Rogue
+						Community College</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1975">1975</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 VHS tapes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.4</container>
+          <unittitle encodinganalog="245$a">“William Stafford: An Oregon Message,” film by
+						Richard Blakesee, Tom Chamberlin, and Susan Shadburne. Oregon Arts
+						Foundation</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 VHS tapes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.5</container>
+          <unittitle encodinganalog="245$a">William Stafford reads thirty poems, three
+						interviews. Recorded during the filming of “An Oregon Message.”</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 DVDs</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.6</container>
+          <unittitle encodinganalog="245$a">“Richard Hugo, Lower Columbia College
+						Reading,” Longview, Washington. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="198201">January
+						1982</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.7</container>
+          <unittitle encodinganalog="245$a">“William Stafford, Lower Columbia College
+						Reading,” Longview, Washington. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="198301">January
+						1983</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.8</container>
+          <unittitle encodinganalog="245$a">“The Snookum’s Tongue: Conversations in the
+						Literary Arts.” Tim Barnes interviewing William Stafford. Produced by Ilka
+						Kuznik, Kuznik-Barnes Productions</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19830516">May 16,
+						1983</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.9</container>
+          <unittitle encodinganalog="245$a">“William Stafford at James Madison
+						University,” Harrisonburg, Virginia</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19870401">April 1,
+						1987</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.10</container>
+          <unittitle encodinganalog="245$a">“R’s Poetica #19.” Eastern Oregon College, La
+						Grande, OR</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19870401">April 7,
+						1987</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.11</container>
+          <unittitle encodinganalog="245$a">“The Power of the Word, with Bill Moyers: The
+						Simple Acts of Life.” Interviews Robert Bly, Galway Kinnell, Sharron Olds,
+						Octavio Paz, and William Stafford. PBS program </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.12</container>
+          <unittitle encodinganalog="245$a">William Stafford: What the River Says.” A
+						Portrait by Vincent Wixon and Michael Markee. Included viewer’s guide. 29
+						min. Contemporary American Poets Series. Includes TTTD productions sale
+						pamphlet, “The Poetry of William Stafford.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">4 VHS tapes in 2 editions</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.13</container>
+          <unittitle encodinganalog="245$a">“William Stafford Forest Service Staff
+						Development.” Lee Stetson, host. Cispus Environmental Learning Center, near
+						Randle, WA. WS’s topic is “Where Do Things [Writing] Come From?” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19900606">June 6,
+						1990</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.14</container>
+          <unittitle encodinganalog="245$a">“William Stafford Poetry Reading, Tom McBride,
+						at Beloit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="December 1990">December 1990</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.15</container>
+          <unittitle encodinganalog="245$a">“The Heart of Aging.” William Stafford reads
+						and discusses fifteen poems from Stories That Could Be True. Produced and
+						directed by Ron Ellis, dept of English, UW-Whitewater</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 VHS tapes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.16</container>
+          <unittitle encodinganalog="245$a">Senior Community Video Project. Recording of a
+						panel discussion on aging. WS comments and lists what rights seniors should
+						think carefully about before giving away; and “Do Not Go Gentle, #3 Media
+						and Aging.” WS talks at 22:16. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS and one mini DV tape </extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.17</container>
+          <unittitle encodinganalog="245$a">“Stafford 2, Rough cut 4.” 38:38</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.1</container>
+          <unittitle encodinganalog="245$a">Raw tapes for “A Literary Friendship,” by
+						Haydn Reiss</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1992">1992</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">15 VHS tapes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>March 24, 1992. “David’s House,” TAPE #1; April 24, 1992. “David’s House,”
+						TAPE #2; Unknown date. “David’s House,” TAPE #3; Unknown date. “Stafford
+						Interview,” TAPE #7; Unknown date. “Stafford at Book Center,” TAPES #8, 8-A;
+						Unknown date. “Bly-Stafford,” TAPES #12-14, 16; Unknown date. “Bly-Stafford
+						walk in woods by Stafford’s house/beauty shots woods,” TAPE #17; Unknown
+						date. “Bly-Stafford,” TAPES #18-20, 22.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.2</container>
+          <unittitle encodinganalog="245$a">“The Life of the Poem.” Video by Mike Markee
+						and Vincent Wixon. 29 min. Includes viewer’s guide. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1992">1992</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.3</container>
+          <unittitle encodinganalog="245$a">“About Books.” Dick Lukes interviews WS at
+						Salem Public Library about how he began writing, when he was first
+						published, and his latest book My Name Is William Tell. Portland, OR. Shown
+						(on ch. 25, Salem?) 9/13/93 and 9/20/93. Also “About Books #96 – William
+						Stafford (In Memoriam). Shown on ch. 25, Salem, during the week of 8/28/94. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19930327">March 27,
+						1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.4</container>
+          <unittitle encodinganalog="245$a">“William Stafford and Robert Bly: A Literary
+						Friendship,” film by Haydn Reiss. 58 min. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1994">1994</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">3 VHS tapes in 2 editions</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.5</container>
+          <unittitle encodinganalog="245$a">“The Darkness Around Us, an evening of poems
+						by William Stafford,” read by Robert Bly, Gioia Timpanelli and Thomas
+						Svoboda at Agnes Flanagan Chapel, Lewis &amp; Clark College, Portland, OR. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19940120">January 20,
+						1994</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape and 1 printed program</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.6</container>
+          <unittitle encodinganalog="245$a">“Remembering William Stafford, with special
+						guest Dorothy Stafford,” live at the Café Carpe, Ft. Atkinson, WI. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19960726">July 26,
+						1996</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.7</container>
+          <unittitle encodinganalog="245$a">“The Dream of Now.” Performance at Oregon
+						Shakespeare Festival, Ashland, OR, by Cavani String Quartet. Todd Barton,
+						composer.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19960812">August 12,
+						1996</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.8</container>
+          <unittitle encodinganalog="245$a">“The Methow River Poems.” A video by Mike
+						Markee, TTTD productions. Read by Garrison Keillor, Naomi Shihab Nye, and
+						William Stafford, music by Todd Barton.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1997">1997</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 VHS tapes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.9</container>
+          <unittitle encodinganalog="245$a">“There Is A Thread,” Oregon Donor Program.
+						13:20. Joe Marks, Film and Video Production, 3728 SW 55th Drive, Portland,
+						OR</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1999">1999</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 VHS tapes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.10</container>
+          <unittitle encodinganalog="245$a">“William Stafford Archive Gathering.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20020309">March 9,
+						2002</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.11</container>
+          <unittitle encodinganalog="245$a">“William Stafford Archive Gathering #2 Mike
+						Markee.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20020309">March 9,
+						2002</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.12</container>
+          <unittitle encodinganalog="245$a">“Stafford Gathering #2 at Lewis &amp; Clark
+						College: Tape 1.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20021012">October 12,
+						2002</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.13</container>
+          <unittitle encodinganalog="245$a">“Stafford Gathering #2 at Lewis &amp; Clark
+						College: Tape 2.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20021012">October 12,
+						2002</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.14</container>
+          <unittitle encodinganalog="245$a">“William Stafford: Life and Poems,” A
+						collection of three video works: “What the River Says” (by Mike Markee and
+						Vince Wixon, 1989), “The Life of the Poem” (by Mike Markee and Vince Wixon,
+						1992), and “The Methow River Poems” (by Mike Markee, 1997). TTTD
+						Productions</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2004">2004</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.15</container>
+          <unittitle encodinganalog="245$a">Videotape of lecture “William Stafford and the
+						Inner Life of Writing,” Washington College, Robert Stewart.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20050411">April 11,
+						2005</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 VHS tape</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.16</container>
+          <unittitle encodinganalog="245$a">“In Our Midst.” Fred Marchant, Suffolk
+						University, Boston</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2005">2005</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.17</container>
+          <unittitle encodinganalog="245$a">Fred Marchant, Suffolk University,
+						Boston</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20080415">April 15,
+						2008</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.18</container>
+          <unittitle encodinganalog="245$a">“How the Ink Feels: A celebratory final
+						exhibition of poetry broadsides assembled by the Friends of William
+						Stafford, June 5, 2008-July 13, 2008.”</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2008">2008</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 DVDs</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.19</container>
+          <unittitle encodinganalog="245$a">Two Stories by Kim Stafford: “Journey to My
+						Father,” and “William Stafford Changes a Few Words.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20090707">July 7,
+						2009</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.20</container>
+          <unittitle encodinganalog="245$a">“An Oregon Message: The Poetry of William
+						Stafford, with Anne Gerety and Tom Hill.” Includes three interviews (45-min)
+						and 30 poems read by Mr. Stafford. Film by Richard Blakeslee, Tom
+						Chamberlin, and Susan Shadburne. Project director, Gary Young, Oregon Arts
+						Foundation. with interviews from December, 1975 </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 DVDs</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.21</container>
+          <unittitle encodinganalog="245$a">“Stafford Birthday Celebration Poetry
+						Reading.”</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2009">2009</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>DVD does not play</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.22</container>
+          <unittitle encodinganalog="245$a">“Every War Has Two Losers,” a film by Haydn
+						Reiss. Commentaries by Peter Coyote, Linda Hunt, Alice Walker, Naomi Shihab
+						Nye, Coleman Barks, W.S. Merwin, Maxine Hong Kingston, Robert Bly, John
+						Gorka, Michael Meade</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2009">2009</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.23</container>
+          <unittitle encodinganalog="245$a">“Art in a Time of War.” Michael Werner,
+						University of Oregon, School of Journalism</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2010">2010</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 DVD</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.24</container>
+          <unittitle encodinganalog="245$a">“William and Kim Stafford reading together on
+						3/4” video tape,” reading and talking about their poetry. Marketed by T.L.
+						Elliott, Cascade Photographics. Individual recordings of the two marketed
+						separately. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="undated">undated</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a"/>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Flier present, videos not purchased.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.1</container>
+          <unittitle encodinganalog="245$a">“Onstage At Quartz Mountain,” Oklahoma Summer
+						Arts Institute</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1978">1978</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">16mm film</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.2</container>
+          <unittitle encodinganalog="245$a">“What Good Is Poetry?” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1979">1979</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">16mm film</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.3</container>
+          <unittitle encodinganalog="245$a">“The First American Poetry Disc, Volume II:
+						Contemporary American Poetry,” selected and edited by Sander Zulauf, County
+						College of Morris, NJ</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 laserdisc</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.4</container>
+          <unittitle encodinganalog="245$a">“The Writer and His World: William Stafford.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="undated">undated</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">16mm film</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

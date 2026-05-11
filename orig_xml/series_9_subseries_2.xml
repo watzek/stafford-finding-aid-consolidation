@@ -1,0 +1,526 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv66592" mainagencycode="orpl" identifier="80444/xv66592">OLPb123STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+					Series 9, Sub-Series 2: Civilian Public Service Subject Files <date encodinganalog="date" normal="1942/2006">1942-2006</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives
+					Series 9, Sub-Series 2: Civilian Public Service Subject Files </titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb123STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf">Stafford, William,
+					1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 9, Sub-Series
+				2: Civilian Public Service Subject Files </unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1942/2006">1942-2006</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">.5 cubic feet</extent>
+        <extent encodinganalog="300$a">1 box</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes subject files related to Pacifism
+				assembled by the William Stafford archivist. The Index to the entire Stafford
+				Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Includes subject files assembled by the William Stafford archivist including
+				correspondence, copies, and documents.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Grouped by subject.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+				collection.</p>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.1</container>
+          <unittitle encodinganalog="245$a">Julian Schrock, “The Yamada Case.”</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942">1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Copy of comment on Yamada case from August 1942 Mono Log (Coleville camp),
+						and copy of letter by Charlie Davis about the case, July 5, 1942.
+						Correspondence between Schrock and Paul Merchant (2005).</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.2</container>
+          <unittitle encodinganalog="245$a">Jeff Kovac, "Confrontation at the
+						Locks"</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2005/2006">2005-2006</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Correspondence between Paul Merchant and Jeff Kovac about Cascade Locks camp
+						and Charlie Davis. Also incudes articles by Kovac.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.3</container>
+          <unittitle encodinganalog="245$a">Correspondence between Paul Merchant and
+						Julian Schrock and Bob &amp; Vi Metzler</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2004/2005">2004-2005</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.4</container>
+          <unittitle encodinganalog="245$a">Paul Merchant and Gladden Schrock</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2005">2005</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Correspondence and text of Schrock’s play “Taps.”</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.5</container>
+          <unittitle encodinganalog="245$a">Essays and reviews by Jeff Gundy </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2004">2004</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Photocopy of “Without Heroes, without Villains: Identity and Community in
+						Down in My Heart,” from Tom Andrews, On William Stafford: The Worth of Local
+						Things; Three copies of “Peaceable Poet: William Stafford’s Witness,”
+						(review of Kim Stafford’s Early Morning and Every War Has Two Losers
+						published in Christian Century, April 6, 2004); Advance copy of “Almost One
+						of the Boys: Marginality, Community and Nonviolence in William Stafford,”
+						chapter 4 of the forthcoming Walkers in the Fog: Mennonite Writing. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.6</container>
+          <unittitle encodinganalog="245$a">Essays and reviews by Philip
+						Metres</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2004">2004</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Primer for Non-Native Speakers (poem chapbook), Kent &amp; London: Kent State
+						University Press, 2004; Copy of “William Stafford’s Down in My Heart: The
+						Poetics of Pacifism and the Limits of Lyric”; Correspondence with Stafford
+						archives.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.7</container>
+          <unittitle encodinganalog="245$a">Materials from Tom Polk Miller and daughter
+						Abigail</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Explanatory materials relating to Miller &amp; Eshelman’s The Waldport
+						Project; Photocopies for WS items from Illiterati; Essay by Abigail on CPS
+						poems by WS (“CO’s Work on Mountain Road”), William Everson (“War Elegy
+						IV”), and Kermit Shets (“You and I” from The Mikado in CPS).</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.8</container>
+          <unittitle encodinganalog="245$a">William Eshelman and Pat Rom</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1998/2004">1998-2004</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>General correspondence, 1998 onwards, including material for the exhibit at
+						Oregon Historical Society to accompany the 1998 launch of the Down in My
+						Heart reprint.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.9</container>
+          <unittitle encodinganalog="245$a">James L. Henry Collection notes</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Documents and manuscript notes from a visit to the Bancroft Library,
+						Berkeley.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.10</container>
+          <unittitle encodinganalog="245$a">CPS exhibit</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Correspondence and catalog from The Waldport/San Francisco Exhibit,
+						University of San Francisco, Feb/Mar 2005. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">3.11</container>
+          <unittitle encodinganalog="245$a">General CPS and San Francisco Renaissance
+						Materials</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Copy of cover of Magnolia camp newsletter, “Peace Pathways,” with WS
+						signature; WS journal entry on “The Beats,” with Glen Coffield commentary;
+						copy of poem by Jim Harmon (Waldport); recent news reports of pacifist
+						activity by Los Prietos camper Chuck Worley (“George” in DIMH); copies of
+						printed Waldport reminiscences by William Eshelman and Adrian Wilson; copies
+						of Portland State University PSU Magazine, containing excerpts from Katie
+						Barber’s Waldport transcriptions; copies of web materials on San Francisco
+						Renaissance and Conscientious Objection.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">4</container>
+          <unittitle encodinganalog="245$a">
+            <title>Refusing War Affirming Peace: A History
+							of Civilian Public Service Camp No. 21 at Cascade Locks</title> by
+						Jeffrey Kovac</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2008/2009">2008-2009</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Drafts and a copy of the book published by Oregon State University Press,
+						2009. Also includes notes about the research conducted by Kovac in the
+						Special Collections at Lewis &amp; Clark College.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">5</container>
+          <unittitle encodinganalog="245$a">CPS Camp 56 at Waldport Oregon</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2010/2013">2010-2013</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Notes about the research conducted by Steve McQuiddy in the Special
+						Collections at Lewis &amp; Clark College.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.1</container>
+          <unittitle encodinganalog="245$a">"A Million Moves Begin at the Beach" by Matt
+						Love</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2008">Winter
+						2008</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>An article about the Waldport, Oregon CPS camp from <title>Northwest
+							Coast</title> Magazine.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.2</container>
+          <unittitle encodinganalog="245$a">Directory of Assignees to CPS Camp 56
+						Waldport, Oregon</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">undated</unitdate>
+        </did>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.3</container>
+          <unittitle encodinganalog="245$a">"CPS: An Experiment in Personal Discipline" by
+						Richard C. Mills</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1943">1943</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Photocopy of article from the <unittitle>Camp Walhalla News</unittitle>
+						(Walhalla, Michigan).</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.4</container>
+          <unittitle encodinganalog="245$a">
+            <title>Some of the Words We
+						Said</title>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945">1945</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Photocopy of an unpublished collection of Stafford poems (original housed in
+						Stafford Archives A4.1) with correspondence of the gift of the collection of
+						the family of Tom Polk Miller.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.5</container>
+          <unittitle encodinganalog="245$a">"Conscientious Objection to War: Heroes to
+						Human Shields" by Alfred J. Sciarrino and Kenneth L. Deutsch</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2004">2004</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>An article from the <title>B.Y.U Journal of Public Law</title> v. XVIII.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.6</container>
+          <unittitle encodinganalog="245$a">Flyer for an informational program for
+						conscientious objectors featuring William Stafford as speaker</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Program created by the American Friends Service Committee, Portland, Oregon.
+						Folder also includes a photocopy of a flyer titled "That Men Live: Statement
+						of Purpose of the Fellowship of Reconciliation." </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.7</container>
+          <unittitle encodinganalog="245$a">"Two Narratives by Tom Polk Miller: Wars End,
+						Portland and Civilian Island"</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945/1985">1945-1985</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>photocopies of typed drafts</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.8</container>
+          <unittitle encodinganalog="245$a">
+            <title>Men Agaianst the State</title> by
+						George Reeves</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1945/1985">1945-1985</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>photocopy of pamphlet (original shelved with rare books "PACIFISM"
+						collection)</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.9</container>
+          <unittitle encodinganalog="245$a">Kemper Nomland obituary</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2009">2009</unitdate>
+        </did>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.10</container>
+          <unittitle encodinganalog="245$a">Acirema Stories by Kermit Sheets</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1943">1943</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Photocopy (original housed in the Kermit Sheets Collection). Folder also
+						includes a photo of Kermit Sheets and Paul Merchant taken in 2005.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.11</container>
+          <unittitle encodinganalog="245$a">"The History of Zines: Civilian Public Service
+						Newsletters" by Donny Smith</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2003">2003</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>From the publication <title>Xerography Debt</title> #11..</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.11</container>
+          <unittitle encodinganalog="245$a">"The History of Zines: Civilian Public Service
+						Newsletters" by Donny Smith</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2003">2003</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>From the publication <title>Xerography Debt</title> #11.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.12</container>
+          <unittitle encodinganalog="245$a">CPS materials gathered by John
+						Ellison</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2006">2006</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>File includes correspondence between John Ellison and the Stafford archives
+						and materials sent to the archives by Ellison including: <title>The CO
+							Project Newsletter</title> (March/April 2006); a biographical sketch of
+						Clayton James from HistoryLink.org; a photograph of a Clayton James'
+						sculpture of William Everson; two photographs of men from CPS Camp 56,
+						including Everson and Coffield; and a copy of an essay titled "An
+						Introduction to CPS 56, Waldport, Oregon, 1942-45" by N.S. Hayner dated
+						1947.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.13</container>
+          <unittitle encodinganalog="245$a">letter from Melvin Luersen to Paul Comly French</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19420906">Sept. 16, 1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Photocopied letter about forestry work at the Santa Barbara/Los Prietos CPS Camp no. 36. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box-folder">6.14</container>
+          <unittitle encodinganalog="245$a">"My Stand for Consicentious Objection" by Lew Ayres</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942">ca. 1942</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>A copy of Lew Ayres statement to his draft board. </p>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

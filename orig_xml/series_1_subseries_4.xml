@@ -1,0 +1,4115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv96258" mainagencycode="orpl" identifier="80444/xv96258">OLPb104STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+                    Series 1, Sub-Series 4: Prose Drafts <date encodinganalog="date" normal="1937-2000">1937-2000</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives,
+                    Series 1, Sub-Series 4: Prose Drafts</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+                    and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+                    Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb104STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf">Stafford, William,
+                    1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford, Archives Series 1, Sub-Series
+                4: Prose Drafts</unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1937/2000">1937-2000</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">7 cubic feet</extent>
+        <extent encodinganalog="300$a">11 boxes</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+                prolific and important American poets of the last half of the twentieth century.
+                This subseries includes handwritten and typed drafts of Stafford's prose. The Index
+                to the entire Stafford Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+                poets of the last half of the twentieth century. Among his many credentials,
+                Stafford served as consultant in poetry at the Library of Congress, and received the
+                National Book Award for his poetry collection <title>Traveling through the
+                    Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+                poetry that still resonate with both scholars and general readers. Stafford’s
+                perspectives on peace, the environment, and education serve as some of the most
+                articulate and engaging dialogues by a modern American writer about three of the
+                most important issues of the second half of the twentieth century with lasting
+                impacts on future generations. Howard Zinn, one America’s most iconic modern
+                historians, was keenly aware of Stafford’s insight into modern American culture.
+                Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+                directly to the violence of our time, and to our hope for a different world” (from
+                cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+                family in 2008, contain the private papers, publications, photographs, recordings,
+                and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+                Special Collections actively add to this collection by acquiring unique Stafford
+                related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+                writings form a complete record of the poet’s mostly early morning meditations,
+                including poem drafts, dream records, aphorisms, and other visits to the
+                unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+                often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+                of poems submitted for publication and for use in readings. Stafford listed where he
+                submitted each poem, and whether it was accepted for publication on the typescript.
+                Each of his published collections, large and small, is represented by its gathering
+                of documentary copies (typescripts), called by Stafford a “put-together.”
+                Unpublished poems, poems published in journals, and reading copies of published
+                poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+                about 7,000 items. The collection also includes copies of all known Stafford books
+                and translations. Stafford saved correspondence received, with an indication of the
+                date of reply, and sometimes a copy of the reply, from the early 1960s to August
+                1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+                exchanges of correspondence initiated by WS. One such exchange is the correspondence
+                with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+                photographs of and relating to William Stafford, the archive includes an estimated
+                20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+                family, friends, and Lewis &amp; Clark College faculty. The archive provides
+                documentation of Stafford's teaching career, including more than one thousand index
+                cards, some dating from research at Iowa, others from later. These were much used in
+                preparing for classes, workshops, and lectures. The files also contain scattered
+                notes for workshops and lectures. The archive also includes course syllabi, and
+                faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+                College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Includes handwritten and typed drafts of: interviews and questionnaires; book
+                reviews; stories; public presentations; and essays.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in boxes by prose type (interviews and questionnaires; book reviews;
+                stories; public presentations; and essays), and chronologically within type.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+                Library Archives &amp; Special Collections requires written permission of the Head
+                of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+                Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+                Researchers desiring materials about related topics, persons, or places should
+                search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+                    1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+                    Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+                    Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+                    College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+                    century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+                    objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+                collection.</p>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">1a</container>
+          <unittitle encodinganalog="245$a">Interviews</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1962/1988">1962-1988</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.1</container>
+            <unittitle encodinganalog="245$a">Some Topics for Discussion: Being a Poet
+                            Nowadays</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1962">1962</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Questionnaire from Paul ?Fillinger </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.2</container>
+            <unittitle encodinganalog="245$a">The Farm On the Great Plains,
+                                <title>Poet's Choice</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1962">1962</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Correspondence with Paul Engle</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.3</container>
+            <unittitle encodinganalog="245$a">Traveling Through the Dark, <title>Reading
+                                Modern Poetry</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Correspondence with Warren Carrier</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.4</container>
+            <unittitle encodinganalog="245$a">Comments on Some Poems, <title>Critical
+                                Quarterly</title> for Tony Dyson, </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Portions reproduced for <title>Answers are Inside the
+                            Mountains</title></p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.5</container>
+            <unittitle encodinganalog="245$a">A Writer's Views on Writing</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Stafford to Daphne Horine for KATE bulletin </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.6</container>
+            <unittitle encodinganalog="245$a">Question-and-answer sheet</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>To Dale Pfleiger </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.7</container>
+            <unittitle encodinganalog="245$a">William Stafford television interview
+                            questions</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.8</container>
+            <unittitle encodinganalog="245$a">Remarks by Stafford for KOAP TV
+                            program</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.9</container>
+            <unittitle encodinganalog="245$a">Writer: Northwest, KOAP </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.10</container>
+            <unittitle encodinganalog="245$a">For "Writer's World" program, KOAP, </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Further remarks by Stafford to Clark Santee for KOAP TV</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.11</container>
+            <unittitle encodinganalog="245$a">An Interview with William Stafford,
+                                <title>Crazy Horse</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.12</container>
+            <unittitle encodinganalog="245$a">Discussions During the Spring Poetry
+                            Festival, <title>Tennessee Poetry Journal</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.13</container>
+            <unittitle encodinganalog="245$a">A Conversation with William Stafford,
+                                <title>Contributor's Copy</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Dick Case</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.13.1</container>
+            <unittitle encodinganalog="245$a">William Stafford Interview</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Cynthia Loftness</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.13.2</container>
+            <unittitle encodinganalog="245$a">Interview with William Stafford,
+                                <title>Tamasha Magazine</title> (Iran)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with William Stafford by Adnan Gharifi for <title>Tamasha
+                                Magazine</title> (Iran) during W.S. USIS 1972 tour. Translated by
+                            Andranik Mirzabegi.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.14</container>
+            <unittitle encodinganalog="245$a">The Third Time the World Happens,
+                                <title>NW Review</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1973">1973</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Richard Hugo</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.15</container>
+            <unittitle encodinganalog="245$a">He Renders to God, <title>101 Coast
+                                Magazine of the Arts</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974">1974</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Mike Archbold</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.16</container>
+            <unittitle encodinganalog="245$a">Comment, <title>I Almost Keep Seeing a
+                                Black Star</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974">1974</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Karen Sollid</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.17</container>
+            <unittitle encodinganalog="245$a">Tales From the Inkwell: William Stafford
+                            on Writing, <title>Encore</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Anita Helle</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.17b</container>
+            <unittitle encodinganalog="245$a">"Of Earthen Beasts and Other Muses,"
+                                <title>Alchemy</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Cathy Lenox</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.18</container>
+            <unittitle encodinganalog="245$a">William Stafford on War and Peace,
+                                <title>Spectrum</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1978">1978</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Stephen Sander</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.18b</container>
+            <unittitle encodinganalog="245$a">Where Poems Begin, <title>Christian
+                                Science Monitor</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1978">1978</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Henrietta Buckmaster</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.19</container>
+            <unittitle encodinganalog="245$a">Diving For Dreams, Writing #2 </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1979">1979</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Charles Brashers and Sam Turner</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.20</container>
+            <unittitle encodinganalog="245$a">Oregon's Poet Laureate, <title>Willamette
+                                Week</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1979">1979</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Amy Godine</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.21</container>
+            <unittitle encodinganalog="245$a">William Stafford: An Interview by Nancy
+                            Bunge, with revised text Jan/Feb 2004</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1981">1981</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>for <title>The American Poetry Review</title> (1981) and <title>Kansas
+                                Quarterly</title> (1994)</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.22</container>
+            <unittitle encodinganalog="245$a">When Writers Get Together: Some Issues,
+                            Reminders, Questions, <title>Literature and Belief</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1982">1982</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Forum address by Stafford for Brigham Young University and the Rocky
+                            Mountain Writers’ Conference </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.23</container>
+            <unittitle encodinganalog="245$a">Question and Answer Session with William
+                            Stafford, <title>Literature and Belief</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Transcript of question and answer session between audience and Stafford
+                            following forum address </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.24</container>
+            <unittitle encodinganalog="245$a">William Stafford Interview, <title>Pacific
+                                Review</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1982">1982</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Gregg Lambert </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.25</container>
+            <unittitle encodinganalog="245$a">
+              <title>Roving Across Fields</title>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1983">1983</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Conversation between Thom Tammaro and other poets </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.26</container>
+            <unittitle encodinganalog="245$a">An Interview with William Stafford:
+                            Monmouth, Oregon </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1983">1983</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview recorded at Grey Elliot’s poetry class </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.27</container>
+            <unittitle encodinganalog="245$a">Interview with William Stafford </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Kevin Lollar </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.28</container>
+            <unittitle encodinganalog="245$a">An Interview with William Stafford, The
+                                <title>Cottonwood Review</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Steven Hind</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.29</container>
+            <unittitle encodinganalog="245$a">Performing and Poetry, <title>Literature
+                                and Performance</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Gail Miller </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.30</container>
+            <unittitle encodinganalog="245$a">William Stafford on Urdu and Spanish,
+                                <title>Poet News</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Mary Zappa </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.31</container>
+            <unittitle encodinganalog="245$a">He Seeks Presence of "Hovering Greatness,"
+                                <title>Wittenburg Today</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Imogene Bolls</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.31.1</container>
+            <unittitle encodinganalog="245$a">William Stafford: Ambitions to Wake
+                            Up</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Gene Von Troyer</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.32</container>
+            <unittitle encodinganalog="245$a">
+              <title>Vision and
+                            Revision</title>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985">1985</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Prototype of Jane Shore’s poem revisions for Vision and Revision, sent to
+                            Stafford by Richard LeMon</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.33</container>
+            <unittitle encodinganalog="245$a">Willingly Local: A Conversation about
+                            Regionalism and Northwest Poetry, <title>Studia Neophilogica</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985">1985</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Lars Nordstrom </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.33.1</container>
+            <unittitle encodinganalog="245$a">
+              <title>Cimarron Review</title>: Oklahoma
+                            State University</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985">1985</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Michael J. Bugeja</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.34</container>
+            <unittitle encodinganalog="245$a">Letters on voice, <title>Poet
+                            News</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Questions from Mary Zeppa </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.35</container>
+            <unittitle encodinganalog="245$a">Making Things Happen: Marvin Bell and
+                            William Stafford, <title>Oregon English Journal</title> (1987, pub.
+                            1999)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987/1999">1987-1999</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.36</container>
+            <unittitle encodinganalog="245$a">Craft interview </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with William Packard </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.37</container>
+            <unittitle encodinganalog="245$a">William Stafford in <title>At the Field’s
+                                End</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Nicholas O’Connor </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.38</container>
+            <unittitle encodinganalog="245$a">Account of a dream, to Diane Hill and
+                            Karen Kenyon at <title>Sunshower</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1.39</container>
+            <unittitle encodinganalog="245$a">An Interview with William Stafford,
+                                <title>Maryland Poetry Review</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Anthony McGurrin and Michael Fallon </p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">1b</container>
+          <unittitle encodinganalog="245$a">Interviews</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1988/2001">1988-2001</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.40</container>
+            <unittitle encodinganalog="245$a">Lucky Talk, to Paul Janeczko</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poem commentary by Stafford for Paul Janeczko’s anthology, <title>This
+                                Delicious Day</title></p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.41</container>
+            <unittitle encodinganalog="245$a">From "A Conversation with William
+                            Stafford" </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Jeff Gundy for <title>Modern American Poetry</title></p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.42</container>
+            <unittitle encodinganalog="245$a">Shelter From the Permanent Gale,
+                                <title>The Literary Center Quarterly</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with George Myers, Jr. </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.43</container>
+            <unittitle encodinganalog="245$a">William Stafford: A Conversation,
+                                <title>Tampa Review</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Conversation with Stafford, Richard Mathews, Dorothy Stafford and Kathryn
+                            Van Spanckeren </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.44</container>
+            <unittitle encodinganalog="245$a">Comments on "Traveling Through the Dark,"
+                                <title>Oregon English Journal</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Vincent Wixon and Michael Markee </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.45</container>
+            <unittitle encodinganalog="245$a">William Stafford: An Interview by Claire
+                            Cooperstein, <title>Poets and Writers Magazine</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1990">1990</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview by Claire Cooperstein </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.46</container>
+            <unittitle encodinganalog="245$a">Round Three, <title>Poets and Writers
+                                Magazine</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Stafford’s response to Stephen Minot’s criticism</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.47</container>
+            <unittitle encodinganalog="245$a">Poetry Happens Whenever the Language Gets
+                            Lucky</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Thomas Kennedy </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.48</container>
+            <unittitle encodinganalog="245$a">Comment on "One Time", The Place My Words
+                            Are Looking For </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.49</container>
+            <unittitle encodinganalog="245$a">A Priest of the Imagination,
+                                <title>Friends Journal</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with David Elliot </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.49b</container>
+            <unittitle encodinganalog="245$a">untitled, <title>Writer's Digest</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1992">1992</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Questionnarie sent to Bruce Woods</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.50</container>
+            <unittitle encodinganalog="245$a">William Stafford, <title>What!
+                                Contemporary Writing and Ideas</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Kevin Connolly </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.51</container>
+            <unittitle encodinganalog="245$a">
+              <title>PN Magazine</title>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with June Owens </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.52</container>
+            <unittitle encodinganalog="245$a">William Stafford: An Interview by Thomas
+                            E. Kennedy</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>for <title>The American Poetry Review </title></p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.53</container>
+            <unittitle encodinganalog="245$a">William Stafford: The Art of Poetry LXVII,
+                                <title>The Paris Review</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with William Young</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.54</container>
+            <unittitle encodinganalog="245$a">
+              <title>BABEL</title> questionnaire </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.55</container>
+            <unittitle encodinganalog="245$a">Letters, and An Interview with William
+                            Stafford, Bakunin </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Mitchell Smith </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.56</container>
+            <unittitle encodinganalog="245$a">Remembering William Stafford,
+                                <title>Kansas Quarterly</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1994">1994</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.57</container>
+            <unittitle encodinganalog="245$a">Fishing Your Life, Bonuses, and the
+                            Helicopter Arts, Connections </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="2001">2001</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Interview with Gala Muench</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">1b.58</container>
+            <unittitle encodinganalog="245$a">Listings of Stafford interviews compiled
+                            by Paul Merchant and Vince Wixon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="2000">ca.
+                            2000</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">2</container>
+          <unittitle encodinganalog="245$a">Book Reviews</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1948/1963">1948-1963</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.1</container>
+            <unittitle encodinganalog="245$a">Review of "The Landscape Has Voices,"
+                            Scott Greer in <title>The Bridge</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19481012">October
+                            12, 1948</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.2</container>
+            <unittitle encodinganalog="245$a">
+              <title>Fellowship</title>: "Pacifist
+                            Hero": review of <title>Spring Is Not Gentle</title>, Ronald
+                            Kirkbridge</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="195002">February
+                            1950</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.3</container>
+            <unittitle encodinganalog="245$a">
+              <title>Fellowship</title>: Mennonite CPS
+                            Story: review of <title>Service for Peace</title>, Melvin
+                            Gingerich</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="195005">May
+                            1950</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.4</container>
+            <unittitle encodinganalog="245$a">
+              <title>Fellowship</title>: "A Sure Faith":
+                            review of <title>Winter Solstice and Other Poems</title>, Winifred
+                            Rawlins</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="195309">September
+                            1953</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.5</container>
+            <unittitle encodinganalog="245$a">
+              <title>Fellowship</title>: A Hateful
+                            Thing: review of <title>Who Speaks for Man?</title>, Norman
+                            Cousins</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="195310">October
+                            1953</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.6</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>:"Several Tongues":
+                            reviews of <title>Union Street</title> by Charles Causely; <title>Of the
+                                Festivity</title> by William Dickey; <title>First and Second
+                                Love</title> by Eleanor Farjeon; <title>The Collected Poems</title>
+                            of E.J. Pratt; <title>The Stone and the Shell</title> by Sara Henderson
+                            Hay; <title>The World's One Clock</title> by Louise Townsend Nicholl;
+                                <title>Zen Telegrams</title> by Paul Reps.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196001">January
+                            1960</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.7</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Breath in Cold
+                            Air": reviews of <title>Back to Life</title>, ed. Robert Conquest;
+                                <title>Anerca</title>, ed. Edmund Carpenter; <title>Facing
+                                North</title>, Terence Heywood and Edward Lowbury</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196012">December
+                            1960</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.8</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Confrontations":
+                            reviews of <title>Beasts in Clothes</title>, Harold Witt; <title>The
+                                Linen Bands</title>, Raymond Roseliep; <title>The Outdoor
+                                Labyrinth</title>, Myron H. Broomell; <title>Companions to Your
+                                Doom</title>, Richard Emil Braun; <title>Changes</title>, Michael
+                            Benedikt</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196203">March
+                            1962</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.9</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Two Good Hands":
+                            review of <title>In Praise of Adam</title> by Reuel Denney</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196212">December
+                            1962</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.10</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Touching Sacred
+                            Objects": reviews of <title>Collected Poems</title>, Winifred Townley
+                            Scott; <title>Collected Verse Plays</title>, Richard Eberhart; <title>16
+                                Once Published</title>, Louis Zukofsky</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196305">May
+                            1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.11</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "The Service of
+                            Friendliness": review of <title>The Norfolk Poems</title> of Hayden
+                            Carruth</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196308">August
+                            1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.12</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "In the Sandburg
+                            Tradition": review of <title>Honey and Salt</title>, Carl
+                            Sandburg</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196309">September
+                            1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">2.13</container>
+            <unittitle encodinganalog="245$a">
+              <title>Writers' Digest</title>: "A Scholar
+                            with Savvy": review of <title>The Poet and the Poem </title>by Judson
+                            Jerome</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963">1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">3</container>
+          <unittitle encodinganalog="245$a">Book Reviews</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1964/1967">1964-1967</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.1</container>
+            <unittitle encodinganalog="245$a">Unpublished review of <title>The Psalm of
+                                Christ</title> by Chad Walsh</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640202">1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.2</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Poetic
+                            Homage to a Welsh Bard," review of <title>A Garland for Dylan
+                                Thomas</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640315">February
+                            2, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.3</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                            E.E. Cummings <title>The Magic Maker</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640315">March
+                            15, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.4</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: Review of
+                                <title>Robert Frost in Russia</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640412">April
+                            12, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.5</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Terminations,
+                            Revelations": reviews of <title>At the End of the Open Road</title>,
+                            Louis Simpson; <title>Between Matter and Principle</title>, Alan
+                            Stephens; <title>My Bones Being Wiser</title>, Vassar Miller; <title>The
+                                African Boy</title>, E.N. Sargent; <title>Interpreter's
+                                House</title>, William Dickey</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196405">May
+                            1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.6</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: Review of
+                                <title>Selected Letters of Robert Frost</title>, ed. Lawrance
+                            Thompson </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640906">September 6, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.7</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: Review of
+                                <title>The Acts of Creation</title>, Arthur Koestler</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19641008">October
+                            8, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.8</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: reviews of
+                                <title>The Dialogues of Archibald MacLeish and Mark Van
+                                Doren</title>, ed. Warren V. Bush; and Selected Poems, Stephen
+                            Spender </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19641101">November
+                            1, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.9</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>For the Union Dead</title>, Robert Lowell </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19641115">November
+                            15, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.10</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Dylan Thomas's Choice, an Anthology of
+                            Poetry</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19641220">December
+                            20, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.11</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Indirections of
+                            Reason": review of <title>The Journal of John Cardan, Together with The
+                                Quest of the Opal and The Problem of Form</title>, J.V. Cunningham;
+                                <title>To What Strangers, What Welcome</title>, J.V. Cunningham
+                            (1964, pub. 1965)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196501">January
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.12</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Fathoming
+                            Five Poets," reviews of <title>Theodore Roethke: Essays on the
+                                Poetry</title>, ed. Arnold Stein; <title>The Poetry and Prose of
+                                E.E. Cummings</title>, Robert E. Wegner; <title>The Poetic Themes of
+                                Robert Lowell</title>, Jerome Mazzaro; <title>A Colder Fire: The
+                                Poetry of Robert Penn Warren</title>, Victor H. Strandberg;
+                                <title>To Criticize the Critic and Other Writings</title>, T.S.
+                            Eliot</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650109">January
+                            9, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.13</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Man Does, Woman Is</title>, Robert Graves </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650110">January
+                            10, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.14</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>The Lost World</title>, Randall Jarrell</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650214">February
+                            14, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.15</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Dylan Thomas, His Life and Work</title>, John Ackerman;
+                                <title>Dylan Thomas and Poetic Disassociation</title>, David
+                            Holbrook; <title>The Days of Dylan Thomas, a Pictorial
+                            Biography</title>, Bill Read</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650228">February
+                            28, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.16</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>The Orgy</title>, by Muriel Rukeyser</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650307">March 7,
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.17</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Losses,
+                            Engagements, Privacie"s: reviews of <title>The Whitsun Weddings</title>,
+                            Philip Larkin; <title>Selected Poems</title>, Stephen Spender;
+                                <title>Man Does, Woman Is</title>, Robert Graves</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196507">July
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.18</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "The Inner
+                            Legislation": review of <title>Markings</title>, Dag
+                            Hammarskjold</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196508">August
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.19</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Robert Frost: Life and Talks-Walking</title>, Louis Martins </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650815">August
+                            15, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.20</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Weighed and Found
+                            Wanted": reviews eight anthologies including <title>Roofs of
+                                Gold</title>, ed. Padraic Colum; <title>Poems of Doubt and
+                                Belief</title>, ed. Tom F. Driver and Robert Pack; <title>American
+                                Lyric Poems</title>, ed. Elder Olson; <title>Poets of Today</title>,
+                            ed. Walter Lowenfels; <title>American Poems</title>, ed. Jascha Kessler;
+                                <title>New Negro Poets: USA</title>, ed. Langston Hughes;
+                                <title>Dylan Thomas's Choice</title>, ed. Ralph Maud and Aneirin
+                            Talfan Davies; <title>A New Directions Reader</title>, ed. Hayden
+                            Carruth and J. Laughlin.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196509">September
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.21</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: reviews of
+                                <title>Sound and Form in Modern Poetry</title>, Harvey Gross;
+                                <title>A Prosody Handbook</title>, Karl Shapiro and Robert Beum;
+                                <title>The Gist of Poetics</title>, Clyde E. Henson</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650912">September 12, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.22</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Past and
+                            Present in a Mediterranean Paradise," review of <title>Majorca
+                                Observed</title>, Robert Graves and Paul Hogarth</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19650926">September 26, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.23</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "The
+                            Poet's Art in Clear Focus," review of A<title>merican Poetry Since
+                                1945</title>, Stephen Stepanchev (1965)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19651010">October
+                            3, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.24</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Wholesale
+                            Dismissal": Review of <title>The Partial Critics</title>, Lee T.
+                            Lemon</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19651110">October
+                            10, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.25</container>
+            <unittitle encodinganalog="245$a">
+              <title>Capital Times</title>: review of
+                                <title>Country Places</title>, August Derleth</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19651121">November
+                            15, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.26</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "An
+                            Apocalyptic View of History," review of <title>The Old Glory</title>,
+                            Robert Lowell</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19651121">November
+                            21, 1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.27</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>:
+                            "Dispelling Some of the Clouds," review of <title>Ezra Pound:
+                                Perspectives</title>, ed. Noel Stock </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19660102">January
+                            2, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.28</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "The
+                            Artistry of the Actual," review of <title>Selected Poems</title>, Andrey
+                            Voznesensky</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19660424">April
+                            24, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.29</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "There Yet Remains
+                            What Fashion Cannot Kill:" review of <title>Selected Poems of Edwin
+                                Arlington Robinson</title>, ed. Morton Dauwen Zabel
+                            (1966)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196606">June
+                            1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.30</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Selected Poems: New and Old 1923-1966</title>, Robert Penn
+                            Warren</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19661009">October
+                            9, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.31</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "An
+                            American Literary Phenomenon," review of <title>Robert Frost: The Early
+                                Years, 1847-1915</title>, Lawrance Thompson</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19661106">November
+                            6, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.32</container>
+            <unittitle encodinganalog="245$a">Chicago Tribune: "Reminisence and
+                            Appreciation of Eliot": review of <title>T.S. Eliot: The Man and His
+                                Work</title>, ed. Allen Tate </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19661113">November
+                            13, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.33</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "A World
+                            of the Imgination," review of <title>The Letters of Wallace
+                                Stevens</title>, ed. Holly Stevens; <title>Wallace Stevens: The Art
+                                of Uncertainty</title>, Herbert J. Stern </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19661127">November
+                            27, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.34</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Sidesaddle on the
+                            Ocean:" review of <title>Looking Up at Leaves</title>, Barbara
+                            Howes</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196701">January
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.35</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Near the Ocean</title>, Robert Lowell, Chicago Tribune </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19670205">February
+                            5, 1967</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.36</container>
+            <unittitle encodinganalog="245$a">
+              <title>West Coast Review</title>: review
+                            of <title>Toward Montebello</title>, Warren Carrier</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">Spring
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.37</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Aiming
+                            with the Head": review of <title>Poems 1957-1967</title>, James Dickey
+                            and <title>Berryman's Sonnets</title>, John Berryman</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19670514">May 14,
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.38</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: review of
+                                <title>Of Flesh and Bone</title>, John Frederick Nims</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19670611">June 11,
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.39</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Toward
+                            the End of the World," review of <title>Herakles, A Play in
+                                Verse</title>, Archibald MacLeish</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19670625">June 25,
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.40</container>
+            <unittitle encodinganalog="245$a">
+              <title>Chicago Tribune</title>: "Promising
+                            Was Too Strong a Word," review of <title>Poems Written in Early
+                                Youth</title>, T.S. Eliot</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19670813">August
+                            13, 1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.41</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "A Five-Book
+                            Shelf": review of <title>Half Sun Half Sleep</title>, Mary Swenson;
+                                <title>Excusions: New and Selected Poems</title>, Katherine Hoskins;
+                                <title>Buckshee</title>, Ford Madox Ford; <title>This Strangest
+                                Everything</title>, John Ciardi; <title>The Collected Shorter
+                                Poems</title>, Kenneth Rexroth.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196712">December
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">3.42</container>
+            <unittitle encodinganalog="245$a">
+              <title>The American Scholar</title>:
+                            review of <title>The Wind Southerly</title>, Heather Ross
+                            Miller</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967/1968">Winter
+                            1967-1968</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">4</container>
+          <unittitle encodinganalog="245$a">Book Reviews</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1968/1978">1968-1978</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.1</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Whole and
+                            Changing," review of <title>Selected Writings</title> by Charles Olson
+                            ed. Robert Creeley</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196803">March
+                            1968</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.2</container>
+            <unittitle encodinganalog="245$a">
+              <title>The American Scholar</title>:
+                            "Nostalgia, Discovery, a New Kind of Being," review of <title>The Savage
+                                Mind</title>, Claude Levi Strauss; <title>Ishi in Two
+                            Worlds</title>, Theodora Kroeber</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1968">Summer
+                            1968</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.3</container>
+            <unittitle encodinganalog="245$a">
+              <title>Poetry</title>: "Books That Look
+                            Out, Books That Look In": review of <title>Openings</title>, Wendell
+                            Berry; <title>The Unblinding</title>, Laurence Lieberman; <title>Awaken,
+                                Bells Falling</title>, Lewis Turco; <title>In the Mecca</title>,
+                            Gwendolyn Brooks; <title>The Talking Girl</title>, John Thompson;
+                                <title>Selected Poems</title> of Rosemary Thomas.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196903">March
+                            1969</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.4</container>
+            <unittitle encodinganalog="245$a">
+              <title>The New Orleans Review</title>:
+                            Reviews of <title>Summer Love and Surf</title>, Philip Appleman;
+                                <title>Eight Poets of Germany &amp; America</title>, ed. Heiner
+                            Bastian and George Hitchcock; <title>Once Again</title>, Jean-Francois
+                            Bory; <title>Watch Us Pass</title>, Robert Canzoneri; <title>Mr
+                                Menu</title>, Louis Garcia; <title>Selected Poems</title>, Yvan
+                            Goll; <title>Locations</title>, Jim Harrison; <title>Poems,
+                                1933-67</title>, H.R. Hays; <title>The Unblinding</title>, Laurence
+                            Lieberman; <title>The Collected Longer Poems</title>, Kenneth Rexroth;
+                                <title>New Heiroglyphic Tales</title>, Edouard Roditi; <title>What
+                                the Grass Says</title>, Charles Simic; <title>Driving to
+                                Biloxi</title>, Edgar Simmons; <title>Inside the Blood
+                                Factory</title>, Diane Wakoski.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1969">Spring
+                            1969</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.5</container>
+            <unittitle encodinganalog="245$a">
+              <title>Hudson Review</title>: "At Home on
+                            Earth": review essay on <title>Since Silent Spring</title>, Frank
+                            Graham; <title>Terracide</title>, Ron M. Linton; <title>Challenge for
+                                Survival</title>, ed. Pierre Dansereau; <title>The End of the
+                                Twentieth Century</title>, Desmond King-Helle; <title>The Only Earth
+                                We Have</title>, Lawrence Pringle; <title> New Lives, New
+                                Lanscapes</title>, Nan Fairbrother; <title>Biology and the Future of
+                                Man</title>, ed. Philip Handler; <title>America's Changing
+                                Environment</title>, ed. Roger Revella and Hans H. Landsberg;
+                                <title>Reason Awake</title>, Rene Dubos; <title>The Environmental
+                                Revolution</title>, Max Nicholson; <title>The RSVP Cycles</title>,
+                            Lawrence Halprin; <title>Design with Nature</title>, Ian L.
+                            McHarg</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1970">Autumn
+                            1970</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.6</container>
+            <unittitle encodinganalog="245$a">
+              <title>English Language Notes</title>: "At
+                            Home on Earth": unpublished? review of <title>John Greenleaf Whittier's
+                                Poetry: An Appraisal and a Selection</title>, ed. by Robert Penn
+                            Warren</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">1971</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.7</container>
+            <unittitle encodinganalog="245$a">
+              <title>The Sunday Star</title>: Review of
+                                <title>Other Things and the Aardvark</title>, Eugene
+                            McCarthy</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710110">January
+                            10, 1971</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.8</container>
+            <unittitle encodinganalog="245$a">
+              <title>Ararat</title>: "Finding Home":
+                            Review of <title>Homage to Adana</title>, David Kherdian</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">Summer
+                            1971</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.9</container>
+            <unittitle encodinganalog="245$a">
+              <title>PTA Magazine</title>: Review of
+                                <title>Earth, Air, Fire, &amp; Water</title>, Frances Manson
+                            McCullough</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710110">1972</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.10</container>
+            <unittitle encodinganalog="245$a">
+              <title>Criticism</title>: review of
+                                <title>William Carlos Williams: The Later Poems</title>, Jerome
+                            Mazzaro</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974">Spring
+                            1974</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.11</container>
+            <unittitle encodinganalog="245$a">
+              <title>The New York Times Book
+                                Review</title>: review of <title>Local Lives</title>, Millen
+                            Brand</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19750518">May 18,
+                            1975</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.12</container>
+            <unittitle encodinganalog="245$a">
+              <title>American Literature</title>: review
+                            of <title>Poetry and the Common Life</title>, M.L. Rosenthal</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197611">November
+                            1976</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.13</container>
+            <unittitle encodinganalog="245$a">
+              <title>Journal of Ethnic Studies</title>:
+                            unpublished? review of <title>Riding the Earthboy 40</title>, James
+                            Welch</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.14</container>
+            <unittitle encodinganalog="245$a">
+              <title>The New York Times Book
+                                Review</title>: review of <title>Moon-Whales, and Other Moon
+                                Poems</title>, Ted Hughes</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19770109">January
+                            9, 1977</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.15</container>
+            <unittitle encodinganalog="245$a">
+              <title>The Saturday Review</title>: review
+                            of <title>The Names of the Los</title>t, Philip Levine</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19770903">September 3, 1977</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.16</container>
+            <unittitle encodinganalog="245$a">
+              <title>American Literature</title>:
+                            "Swimming Out of a Fish trap": review of <title>Five Temperaments:
+                                Elizabeth Bishop, Robert Lowell, James Merrill, Adrienne Rich, Joshn
+                                Ashbery, David Kalstone</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197805">May
+                            1978</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4.17</container>
+            <unittitle encodinganalog="245$a">
+              <title>Inquiry</title>: "A Poet with
+                            Something to Tell," review of Philip Levine</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19780626">June 26,
+                            1978</unitdate>
+          </did>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">4b</container>
+          <unittitle encodinganalog="245$a">Book Reviews</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1979/1994">1979-1994</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.1</container>
+            <unittitle encodinganalog="245$a">
+              <title>Inquiry</title>: "The Glory and the
+                            Grief": review of <title>The Penguin Book of Women Poets</title>, ed.
+                            Carol Cosman, Joan Keefe, and Kathleen Weaver</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197903">March
+                            1979</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.2</container>
+            <unittitle encodinganalog="245$a">
+              <title>New York Times Book Review</title>:
+                            "The Self-Contained Traveler": review of <title>News from the
+                                Glacier</title>, John Haines</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19821013">October
+                            13, 1982</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.3</container>
+            <unittitle encodinganalog="245$a">
+              <title>Berkeley Poetry Review</title>:
+                            Review of <title>Collected Poems</title>, Josephine Miles</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985/1986">1985-1986</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.4</container>
+            <unittitle encodinganalog="245$a">unpublished?: "A Strange Kind of Stealthy
+                            Torque: Self-Review of <title>An Oregon Message</title>, William
+                            Stafford</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.5</container>
+            <unittitle encodinganalog="245$a">
+              <title>Hungry Mind Review</title>: "Human
+                            Claims": review of <title>The Freedom of History</title>, Jim
+                            Moore</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">Fall
+                            1988</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.6</container>
+            <unittitle encodinganalog="245$a">
+              <title>Hungry Mind Review</title>: Review
+                            of <title>Against Forgetting: Twentieth-Century Poetry of
+                                Witness</title>, ed. Carolyn Forche</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993/1994">Winter
+                            1993-1994</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">4b.7</container>
+            <unittitle encodinganalog="245$a">records for reviews without manuscripts or
+                            print copies</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1970/1977">1970-1977</unitdate>
+          </did>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">5</container>
+          <unittitle encodinganalog="245$a">Stories</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1937/2012">1937-2012</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.1</container>
+            <unittitle encodinganalog="245$a">"Answer, Echoes"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Two drafts and published text.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.2</container>
+            <unittitle encodinganalog="245$a">"The City Behind the Eyes"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.3</container>
+            <unittitle encodinganalog="245$a">"Miss Howard and Beyond Las
+                            Vegas"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at El Dorado, Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.4</container>
+            <unittitle encodinganalog="245$a">"Interview with a Town" later titled
+                            "Three Stories that almost Happened"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Two drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.5</container>
+            <unittitle encodinganalog="245$a">"Moonstone"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.6</container>
+            <unittitle encodinganalog="245$a">"Near is the City of David"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1949</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Three drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.7</container>
+            <unittitle encodinganalog="245$a">"Mr. Right"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.8</container>
+            <unittitle encodinganalog="245$a">"The Osage Orange Tree"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1959">1937-1959</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Two drafts and photocopy of published text.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.9</container>
+            <unittitle encodinganalog="245$a">"Pills Pender"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.10</container>
+            <unittitle encodinganalog="245$a">"A Pint in the Back Booth"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1941">1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in El Dorado, Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.11</container>
+            <unittitle encodinganalog="245$a">"The Shoes"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19371119">November
+                            19, 1937</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.12</container>
+            <unittitle encodinganalog="245$a">"Two Men"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.13</container>
+            <unittitle encodinganalog="245$a">"The Unknown Region"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1948">1937-1948</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Two typed drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.14</container>
+            <unittitle encodinganalog="245$a">"A Visit to the Delmonico"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Lawrence, Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.15</container>
+            <unittitle encodinganalog="245$a">"What Happened at the Lazy
+                            Phil's"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1941">1937-1941</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. One typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.16</container>
+            <unittitle encodinganalog="245$a">"When I Was a Mule"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1952">1937-1952</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Three drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.17</container>
+            <unittitle encodinganalog="245$a">"Wind in the Rigging"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1949">1937-1949</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Kansas. Three drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.18</container>
+            <unittitle encodinganalog="245$a">"An Evening on Earth"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19431017">October
+                            17, 1943</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Los Prietos. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.19</container>
+            <unittitle encodinganalog="245$a">"So Long, Chimes"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1943/1944">1943-1944</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Los Prietos. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.20</container>
+            <unittitle encodinganalog="245$a">"To Remember: Afternoon, 1943"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1943/1944">1943-1944</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Los Prietos. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.21</container>
+            <unittitle encodinganalog="245$a">"Jabo and the Root"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19471013">October
+                            13, 1947</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Berkley. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.22</container>
+            <unittitle encodinganalog="245$a">"The Man Who Turned to Salt"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1947/1948">1947-1948</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Berkley. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.23</container>
+            <unittitle encodinganalog="245$a">"The Name of the Time is Herod." Earlier
+                            versions titled "Our Neighbor, Herod."</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1948">1948</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Lake Grove, Oregon. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.24</container>
+            <unittitle encodinganalog="245$a">"The Littlest Chicken"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1948/1949">1948-1949</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at Lake Grove, Oregon. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.25</container>
+            <unittitle encodinganalog="245$a">"Fried Rabbit"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1952">1950-1952</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at University of Iowa. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.26</container>
+            <unittitle encodinganalog="245$a">"Held Level" later changed to "The Lost
+                            Catfish in the Sandy River"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1951/1952">1951-1954</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at University of Iowa. Five drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.27</container>
+            <unittitle encodinganalog="245$a">"Loyalty Check"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950">1950</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at University of Iowa. Two drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.28</container>
+            <unittitle encodinganalog="245$a">"Mr. Bomb"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1952">1950-1952</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at University of Iowa. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.29</container>
+            <unittitle encodinganalog="245$a">"The Second-Storey Window"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1952">1952</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at University of Iowa. One draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.30</container>
+            <unittitle encodinganalog="245$a">"A Way of Seeing"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1952">1950-1952</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at University of Iowa. Three drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.31</container>
+            <unittitle encodinganalog="245$a">"Sounds Reasonable Enough (Dear Coach
+                            Musselman"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19551008">October
+                            8, 1955</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Portland. Photocopy of published version from <title>Harvard
+                                Yardage</title></p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.32</container>
+            <unittitle encodinganalog="245$a">"Recklessly a Friend"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1956/1957">1956-1957</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written at Yaddo. Two drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.33</container>
+            <unittitle encodinganalog="245$a">"Robinson Jeffers' Groceryman" and
+                            "Joan"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1973">1973</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Written in Portland. Published versions of both stories in
+                                <title>Northwest Review</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">5.34</container>
+            <unittitle encodinganalog="245$a">Research notes about Stafford
+                            stories.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="2012">2012</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Compiled by Paul Merchant</p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">6</container>
+          <unittitle encodinganalog="245$a">Talks</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1957/1991">1957-1991</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.1</container>
+            <unittitle encodinganalog="245$a">Introduce Hideo to Chapel</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19571107">November
+                            7, 1957</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>William Stafford provides an introduction to Hideo Hashimoto speech.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.2</container>
+            <unittitle encodinganalog="245$a">Introduction at Lewis and Clark
+                            College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19580130">January
+                            30, 1958</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.3</container>
+            <unittitle encodinganalog="245$a">Oregon Poetry Day Banquet</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19581015">October
+                            15, 1958</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.4</container>
+            <unittitle encodinganalog="245$a">Scripture of Our Time - A Chapel
+                            Talk</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19620301">March 1,
+                            1962</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.5</container>
+            <unittitle encodinganalog="245$a">Left Foot Hope, Right Foot
+                            Despair</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19630602">June 2,
+                            1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For the commencement at Lewis and Clark College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.6</container>
+            <unittitle encodinganalog="245$a">Stories the Blow Away</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19630911">September 11, 1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Speech for Pacific University.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.7</container>
+            <unittitle encodinganalog="245$a">To the National Honor Society</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640305">March 5,
+                            1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>An introduction speech for the National Honor Society, Lake Oswego High
+                            School.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.8</container>
+            <unittitle encodinganalog="245$a">The Recognition of Discoveries</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640319">March
+                            19, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For the Convocation at Willamette University.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.9</container>
+            <unittitle encodinganalog="245$a">Three Poems</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19640903">September 3, 1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Three poems for the Lake Oswego teachers; Poems include, Hope is the
+                            Thing with Feathers by Emily Dickinson, Anecdote of the Jar by Wallace
+                            Stevenson, and As Kingfishers Catch Fire by Gerarel Mantley Hopkins.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.10</container>
+            <unittitle encodinganalog="245$a">The Recognition of Discoveries
+                            (II)</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196504">April
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Given at the St. Louis CCCC Convention, and Scheduled for publication in
+                            the college Composition and Communications Journal.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.11</container>
+            <unittitle encodinganalog="245$a">A Whole Wheat Valentine</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196506">June
+                            1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For the Commencement at Rippon College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.12</container>
+            <unittitle encodinganalog="245$a">A History of Theory</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196606">June
+                            1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Eastern Oregon College Commencement speech.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.13</container>
+            <unittitle encodinganalog="245$a">Literature Now</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19660602">June 2,
+                            1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A lecture for the Civilizations course at Lewis and Clark College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.14</container>
+            <unittitle encodinganalog="245$a">Coming Toward Today</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196606">June
+                            1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Commencement speech for Catlin Gabel School, Portland Oregon.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.15</container>
+            <unittitle encodinganalog="245$a">It is in the Minds of Men that Peace is
+                            Won</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19661005">October
+                            5, 1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Lake Grove Presbyterian Conference on Viet Nam.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.16</container>
+            <unittitle encodinganalog="245$a">Structure in Poetry</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966/1967">1996-1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Lecture given at Marylhurst University July 1966, University of Nevada,
+                            July 1966, and Bozeman Montana, October 1967.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.17</container>
+            <unittitle encodinganalog="245$a">The Artist in all of Us</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196702">February
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A statement on art for the Lincoln High School "Symposium" on the "Artist
+                            and Society".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.18</container>
+            <unittitle encodinganalog="245$a">Critic, Fact, Fiction</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196711">November
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For NCTE national convention, Honolulu Hawaii.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.19</container>
+            <unittitle encodinganalog="245$a">A Better Art Inside a Lesson</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196710">September
+                            1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For Asilomar seventeenth conference of teachers of English.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.20</container>
+            <unittitle encodinganalog="245$a">Hawaii Council of Teachers of English
+                            Annual Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19680406">April 6,
+                            1968</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A reminder for speakers and presentations.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.21</container>
+            <unittitle encodinganalog="245$a">"Humanities and Un-Humanities"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1969">1969</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Published with title: "Today's Poets and the Language of Everyday Life."
+                            See Stafford Bibliography #F84.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.22</container>
+            <unittitle encodinganalog="245$a">Opening Statement - Conference on Poetry
+                            and the National Conscience</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197004">April
+                            1970</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>University of Maryland.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.23</container>
+            <unittitle encodinganalog="245$a">For Chapel at Gustavus
+                            Adolphus</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19700428">April
+                            28, 1970</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handwritten draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.24</container>
+            <unittitle encodinganalog="245$a">Everytime We Graduate</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19700517">May 17,
+                            1970</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Commencement speech for Linfield College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.25</container>
+            <unittitle encodinganalog="245$a">Introduction for Kurt Vonnegut at Library
+                            of Congress</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710201">February
+                            1, 1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft with handwritten corrections.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.26</container>
+            <unittitle encodinganalog="245$a">Introduction for Eugene McCarthy at
+                            Library of Congress</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19710511">May 11,
+                            1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>2 Typed drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.27</container>
+            <unittitle encodinganalog="245$a">What Happens When You Say or Write a
+                            Word?</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="197107">July
+                            1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handwritten draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.28</container>
+            <unittitle encodinganalog="245$a">Following the Golden String</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971"> ca.
+                            1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft with handwritten corrections. Undated speech given while
+                            Poetry Consultant at Library of Congress.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.29</container>
+            <unittitle encodinganalog="245$a">Poets Speak of the Earth: America the New
+                            Eden</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1972">1972</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>TV script for program at "Man and the Land Conference," Oregon State
+                            University.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.30</container>
+            <unittitle encodinganalog="245$a">The End of a Golden String</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19730317"> March
+                            17, 1973</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft with handwritten corrections. Talk given to NCTE, Dallas.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.31</container>
+            <unittitle encodinganalog="245$a">Leftovers: A Care Package</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1973">
+                            1973</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>1 handwritten draft, 1 typed draft with handwritten corrections, and 1
+                            clean typed copy. Published in a pamplet titled <title>Two Lectures: A
+                                Care Package</title>. See Stafford Bibliography #F220.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.32</container>
+            <unittitle encodinganalog="245$a">Things to Take Along</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1980">1980</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Commencement for Evergreen State College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.33</container>
+            <unittitle encodinganalog="245$a">Opening the Lake Oswego
+                            Library</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19830822">August
+                            22, 1983</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.34</container>
+            <unittitle encodinganalog="245$a">An Excursion of Thoughts on Reading Anne
+                            Sexton</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="198509">September
+                            1985</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>At Reed College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.35</container>
+            <unittitle encodinganalog="245$a">Oregon House Session</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19870413">April
+                            13, 1987</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.36</container>
+            <unittitle encodinganalog="245$a">Fishtrap 89'</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Transcript of a talk by William Stafford given at the Fishtrap writers
+                            conference</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.37</container>
+            <unittitle encodinganalog="245$a">For our Esteemed Companions on the
+                            Way</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19890626">June 26,
+                            1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Transcript of a talk by William Stafford given at the Western Writers'
+                            Conference.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.38</container>
+            <unittitle encodinganalog="245$a">Making Peace Among the Words</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="199003">March
+                            1990</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Keeney Peace Lectureship at Bluffton College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.39</container>
+            <unittitle encodinganalog="245$a">Walt Whitman Birthplace Association
+                            Speech</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="199006">June
+                            1990</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes revisions of "Our Kind", Serving with Gideon", West of Here,
+                            "The Gift", and "Advice". </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.40</container>
+            <unittitle encodinganalog="245$a">Accompanying Students toward
+                            Poetry</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="199006">September
+                            26, 1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Speech delivered in Stuttgart, Germany.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.41</container>
+            <unittitle encodinganalog="245$a">Mt. Angel College</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Announcement for poetry reading at Mt. Angel College by William Stafford
+                            and Ralph Salisbury.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.42</container>
+            <unittitle encodinganalog="245$a">Lecture Notes</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Two undated lecture notes titled; "How Reading is Sustained", and "Why a
+                            Poem or Other Art Works Cannot be Built by Pattern or Rule". </p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">6b</container>
+          <unittitle encodinganalog="245$a">Workshops and Pageants</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1958/1989">1958-1989</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.1</container>
+            <unittitle encodinganalog="245$a">Literature and Language in Service
+                            Course</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1958">1958</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A workshop for the Portland Public Schools.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.2</container>
+            <unittitle encodinganalog="245$a">Poetry Making Considered</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19600626">June 26,
+                            1960</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Workshop session for the Eugene Writers Conference.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.3</container>
+            <unittitle encodinganalog="245$a">Montana Writers Workshop</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964/1965">1964-1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Program (1964), publications, programs, Stafford notes, student works,
+                            and misc papers for the Missoula Montana writers workshop. </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.4</container>
+            <unittitle encodinganalog="245$a">University of Utah Writers
+                            Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Programs, schedules, notes, teaching materials, and misc papers for the
+                            1966 University of Utah Writers Conference. </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.5</container>
+            <unittitle encodinganalog="245$a">Port Townsend Summer School of the
+                            Arts</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Workshop program, schedules, notes and misc papers.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.6</container>
+            <unittitle encodinganalog="245$a">Port Townsend Summer School of the
+                            Arts</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Workshop program, schedules, notes and misc papers.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.7</container>
+            <unittitle encodinganalog="245$a">34th Writers Conference - University of
+                            Colorado</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Program, schedules, correspondence, notes, teaching materials, and misc
+                            papers for the thirty-fourth Writers Conference in the Rocky Mountains,
+                            Boulder Colorado.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.8</container>
+            <unittitle encodinganalog="245$a">Poetry in-Service New York Teachers
+                            Course</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes lecture "Where the Words Come From".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6.9</container>
+            <unittitle encodinganalog="245$a">University of Utah Writers
+                            Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1970">1970</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Notes and teaching materials for the 1970 University of Utah Writers
+                            Conference.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.10</container>
+            <unittitle encodinganalog="245$a">Reporting to Crazy Horse UCSC Workshop
+                            Santa Cruz</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Notes and teaching materials for the UCSC Reporting to Crazy Horse
+                            writing workshop.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.11</container>
+            <unittitle encodinganalog="245$a">Haystack Writers Workshop Summer
+                            1989</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handout guide of poets and writers. Contains W.S. poems "Not Marble nor
+                            the Guild's Monuments", and from one of Jim Heynen's "Ways to Start
+                            Writing".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.12</container>
+            <unittitle encodinganalog="245$a">Miscellaneous programs for conferences and
+                            workshops</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.13</container>
+            <unittitle encodinganalog="245$a">Miscellaneous notes from workshops, talks,
+                            etc.</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="">Undated</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.14</container>
+            <unittitle encodinganalog="245$a">"Towards this Day" CBYF National Youth
+                            Conference</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1954">1954</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Script for the CBYF National Youth Conference pageant.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.15</container>
+            <unittitle encodinganalog="245$a">"Alters of Faith" KATU Christmas
+                            Special</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963">1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Outline and script for the KATU Christmas special pageant.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.16</container>
+            <unittitle encodinganalog="245$a">KGW Christmas Program</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Program materials for KGW Christmas program pageant.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">6b.17</container>
+            <unittitle encodinganalog="245$a">Research notes about Stafford
+                            prose</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="2012">2012</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Compiled by Paul Merchant.</p>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">7</container>
+          <unittitle encodinganalog="245$a">Essays</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1947/1985">1947-1985</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.1</container>
+            <unittitle encodinganalog="245$a">"Are You Sure You Want To
+                            Teach?"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1947">1947</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>
+              <title>California Journal of Secondary Education</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.2</container>
+            <unittitle encodinganalog="245$a">"War Trial"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950">1950</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Three typescripts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.3</container>
+            <unittitle encodinganalog="245$a">"Religious Perspectives in Teaching
+                            English Literature"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950">1950</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A comment on Mr. Hoxie Fairchild's, <title>Hazen</title> pamphlet.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.4</container>
+            <unittitle encodinganalog="245$a">"The Proof and Echo of All Human
+                            Fame"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950">ca.
+                            1950</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed (2-page) essay about Alfred Tennyson with hand-written correction.
+                        </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.5</container>
+            <unittitle encodinganalog="245$a">"Winterward" an Abstract</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1954">1954</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Intro to Ph.D. dissertation <title>Winterward</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.6</container>
+            <unittitle encodinganalog="245$a">"The Spontaneity Theme"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1954">1954</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Subtitled "Mutually Reinforcing Passages in Wordsworth, Newman, and
+                            Arnold"</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.7</container>
+            <unittitle encodinganalog="245$a">"The Negotiable Poem"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1960">1960</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>In <title>Approach</title> journal.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.8</container>
+            <unittitle encodinganalog="245$a">"I am a Pacifist"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1960">1960</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A discussion on war.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.9</container>
+            <unittitle encodinganalog="245$a">"Fiction Versus the Lie"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1961">1961</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A search for identities in Carlyle and Wordsworth - Particularly as
+                            related to The France Revolution and "The Convention of Cintra".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.10</container>
+            <unittitle encodinganalog="245$a">"How to Keep from Being Overwhelmed by
+                            Your Appreciation of Poetry"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="196201">January
+                            1962</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>
+              <title>The Journal</title>, Lewis and Clark College.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.11</container>
+            <unittitle encodinganalog="245$a">"Writing the Australian Crawl"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963">1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Read at NCTE convention 1963, Published in NCTE's CCC journal 1964.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.12</container>
+            <unittitle encodinganalog="245$a">"The Poet on Campus"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963">1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>Writers Digest</title>, Spring 1964.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.13</container>
+            <unittitle encodinganalog="245$a">"No Answer to this Day"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963">1963</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.15</container>
+            <unittitle encodinganalog="245$a">"The Convent Threshold"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.15</container>
+            <unittitle encodinganalog="245$a">"A Send-Off"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For the <title>Grand Ronde Review</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.16</container>
+            <unittitle encodinganalog="245$a">"Composition as Art"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964">February
+                            1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A prose statement for the back cover of <title>College Composition and
+                                Communication</title>. This publication is listed in the Stafford
+                            bibliography #E297, but the entry lacks a description for this
+                            statement.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.17</container>
+            <unittitle encodinganalog="245$a">"The Eve of St. Agnes" and "The Convent
+                            Threshold" </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1964">1964</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For Pocketbook publishers.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.18</container>
+            <unittitle encodinganalog="245$a">"New Perimeters: Poets on the Early
+                            Warning Line"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1965">1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.19</container>
+            <unittitle encodinganalog="245$a">"Scripture: The Boundary of
+                            Literature"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1965">1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.20</container>
+            <unittitle encodinganalog="245$a">"In the Funhouse Mirror"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1965">1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>
+              <title>Satire Newsletter</title>, State University College N.Y.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.21</container>
+            <unittitle encodinganalog="245$a">"A Few Easy Lessons"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1965">1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>An essay including "Seventy Dollars an Hour", "You are on Trial at
+                            School", "Parents and the First Day of School", "What is a Current
+                            Event", and "Soliloquy at a Writing School". </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.22</container>
+            <unittitle encodinganalog="245$a">"A Poets Voice: An Approach Through
+                            Peace"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1965">1965</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>A statement on "How does a poem mean" for the <title>Vanguard</title>,
+                            Portland State University. </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.23</container>
+            <unittitle encodinganalog="245$a">"Om a Statement of Sympathy foe Civil
+                            Rights Workers"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1965">1965</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.24</container>
+            <unittitle encodinganalog="245$a">"A Statement About Fifteen"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Poems for young readers, 56th Annual NCTE Convention.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.25</container>
+            <unittitle encodinganalog="245$a">"What Roethke Gave" and "Roethke's
+                            Way"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.26</container>
+            <unittitle encodinganalog="245$a">"Start with the Little Things"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>Camp Fire Girl</title> magazine.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.27</container>
+            <unittitle encodinganalog="245$a">"Where the Words Come From"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.28</container>
+            <unittitle encodinganalog="245$a">
+              <title>Tennessee Poetry Journal</title>
+                            Statement</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.29</container>
+            <unittitle encodinganalog="245$a">"Poetry and Music: Some Reflections on the
+                            Muse"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For Music Teacher at Corvallis, Oregon.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.30</container>
+            <unittitle encodinganalog="245$a">"Finding the Language"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Submitted for Steins book on Fall reads.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.31</container>
+            <unittitle encodinganalog="245$a">"Every Syllable Can Vote"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Essay following "Finding the Language".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.32</container>
+            <unittitle encodinganalog="245$a">"A Little Statement About Art: The
+                            Importance of the Trivial"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Prose statement with copy of correspondence to David Green.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.33</container>
+            <unittitle encodinganalog="245$a">"Poems, Traditional and
+                            Modern"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1967">1967</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.34</container>
+            <unittitle encodinganalog="245$a">"These Poems"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1968">1968</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Introduction by William Stafford for Earle Birney's "Memory No Servants:
+                            Poems 1947-1967". </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.35</container>
+            <unittitle encodinganalog="245$a">"Lit Instructor: Why it
+                            Matters'</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1968">1968</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.36</container>
+            <unittitle encodinganalog="245$a">"Today's Poets and Everyday
+                            language"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1968">1968</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.37</container>
+            <unittitle encodinganalog="245$a">"Poems and a Statement" about "Traveling
+                            through the Dark"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1968">1968</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Published. See Stafford bibliography #s F76 and A75.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.38</container>
+            <unittitle encodinganalog="245$a">"Brother Antoninus, (William O.
+                            Everson)"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1969">1969</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For St. James Press, "Contemporary Poets of the English Language".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.39</container>
+            <unittitle encodinganalog="245$a">"On May Swenson"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1969">1969</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For St. James Press.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.40</container>
+            <unittitle encodinganalog="245$a">"A Way of Writing"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1969">1969</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>Field: Contemporary Poetry and Politics</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.41</container>
+            <unittitle encodinganalog="245$a">"The College Bookman"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1970">1970</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For Harper &amp; Row Publishers.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.42</container>
+            <unittitle encodinganalog="245$a">"A Witness for Robert Penn
+                            Warren"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1970">1970</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.43</container>
+            <unittitle encodinganalog="245$a">Drafts of official Library of Congress
+                            Consultant's reports</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1971">circa
+                            1971</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes notes on guests and readers at LOC.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.44</container>
+            <unittitle encodinganalog="245$a">"Getting Our Language Back"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974/1975">circa
+                            1974</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.45</container>
+            <unittitle encodinganalog="245$a">"The Terror in Robert Frost"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1974">1974</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>New York Times magazine</title>, August 18, 1974</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.46</container>
+            <unittitle encodinganalog="245$a">"Assumptions About Literature
+                            Classes"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Seattle NCTE</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.47</container>
+            <unittitle encodinganalog="245$a">"A Report on a College Party: 5 November
+                            1976"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19761105">November
+                            5, 1976</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Unpublished typed copy with handwritten notes.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.48</container>
+            <unittitle encodinganalog="245$a">"Ten Little Questions"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft of essay sent to <title>Agenda</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.49</container>
+            <unittitle encodinganalog="245$a">"The Minuet: Sidling Around Student
+                            Poems"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976">1976</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft and correspondence for essay published by
+                                <title>Field</title>. See Stafford bibliography items #s E989 and
+                            F370.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.50</container>
+            <unittitle encodinganalog="245$a">"A Way of Writing"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1977/1978">circa
+                            1977</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Early draft with handwritten notes.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.51</container>
+            <unittitle encodinganalog="245$a">"Whose Tradition"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1978">circa
+                            1978</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>One clean typed copy and two typed versions with handwritten edits. First
+                            published in <title>Writing the Australian Crawl</title>. See Stafford
+                            bibliography #s A30 and F346.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.52</container>
+            <unittitle encodinganalog="245$a">"The Kids Dance"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1979">1979</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft and copy of letter to Gary Young. Published in <title>The
+                                Heart of Knowing</title> (F352).</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.53</container>
+            <unittitle encodinganalog="245$a">"Staying Carefully Ignorant"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1982">1982</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For The Writer Feb. 1982. Essay includes "The Writers Vocation" using
+                            selections from "Writing the Australian Crawl".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.54</container>
+            <unittitle encodinganalog="245$a">"In Memorium of Richard Hugo"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1982">1982</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>The Weekly Seattle</title>, Nov. 10, 1982</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.55</container>
+            <unittitle encodinganalog="245$a">"A New Portfolio of Poems"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1983">1983</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Introduced and selected by William Stafford for <title>World
+                                Order</title> quarterly, Vol. 17, no. 4.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.56</container>
+            <unittitle encodinganalog="245$a">"A Priest of the Imagination"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1983">1983</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For the <title>ADE Bulletin</title> no. 76, Winter 1983.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.57</container>
+            <unittitle encodinganalog="245$a">"A Side Glance at History"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For The Bench Press.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.58</container>
+            <unittitle encodinganalog="245$a">How to Eat Loaches, by Yorifum
+                            Yaguchi</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Book and manuscript. Note by William Stafford.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.59</container>
+            <unittitle encodinganalog="245$a">"The World and Yellow Cars"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985">1985</unitdate>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.60</container>
+            <unittitle encodinganalog="245$a">"Exploring the Wild, Surprising World of
+                            Poetry"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985">1985</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>Learning Magazine</title>, Jan. 1985.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">7.61</container>
+            <unittitle encodinganalog="245$a">"Some Qualms about Excellence"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1985">1985</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+      </c01>
+      <c01 level="recordgrp">
+        <did>
+          <container type="box">8</container>
+          <unittitle encodinganalog="245$a">Essays</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1986/1993">1986-1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1 box</extent>
+          </physdesc>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.1</container>
+            <unittitle encodinganalog="245$a">Russ Roberts' Book -
+                            Introduction</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1986">1986</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Introduction by William Stafford.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.2</container>
+            <unittitle encodinganalog="245$a">"William Stafford, 1914-"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1986">1986</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Autobiographical essay. Correspondence and drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.3</container>
+            <unittitle encodinganalog="245$a">"Inner Journeys, Outer
+                            Balances"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1986">1986</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Afterword to James DePreist's <title>This Precipice Garden</title>.
+                            Drafts.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.4</container>
+            <unittitle encodinganalog="245$a">"Jumping Into the Daylight"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="198604">April
+                            1986</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.5</container>
+            <unittitle encodinganalog="245$a">"How it Feels to Write Poetry
+                            Today"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1986/1987">circa
+                            1986</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Including the poem "Waiting for the Poem to Come".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.6</container>
+            <unittitle encodinganalog="245$a">"Hitchhiking Toward Jeffers"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1986">1986</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>American Poetry</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.7</container>
+            <unittitle encodinganalog="245$a">"Soul Food"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Essay published with title, "The Writers Compass" for <title>The
+                                Writer</title>, Sept. 1987. Drafts and correspondence.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.8</container>
+            <unittitle encodinganalog="245$a">"Hunting for Gold in a
+                            Manuscript"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1987">1987</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>The Phoenix</title> magazine, Clark College, WA.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.9</container>
+            <unittitle encodinganalog="245$a">"Iowa, Snodgrass, Heart's
+                            Needle"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For Ford-Brown and Co. Publishers. On the Poet W.D. Snodgrass.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.10</container>
+            <unittitle encodinganalog="245$a">"Larger than the World"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Introduction for Fr. Jeremy's book of poems.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.11</container>
+            <unittitle encodinganalog="245$a">"What Happened at Port
+                            Angeles"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>On Raymond Carver for Washington Magazine, Published as "Suddenly
+                            Everything Became Clear to Him: Writer Raymond Carver Turned College
+                            Life into Art".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.12</container>
+            <unittitle encodinganalog="245$a">"Making Best Use of a
+                            Workshop"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>The Writer</title>, April 1988</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.13</container>
+            <unittitle encodinganalog="245$a">"Learning One's Place in the
+                            Family"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1988">1988</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.14</container>
+            <unittitle encodinganalog="245$a">"An Artist's Anguish"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989/1990">circa
+                            1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>In response to "Piss Christ" by Andres Serrano and the NEA/ACLU
+                            conflict.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.15</container>
+            <unittitle encodinganalog="245$a">"Of All Forms of Literature Poetry Suffers
+                            First from Pollution"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1989">1989</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Published without title in <title>Hungry Mind Review</title> (E1583).
+                            Correspondence and typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.16</container>
+            <unittitle encodinganalog="245$a">"Eighth Grade Art"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1990">1990</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>The Hungry Mind Review</title>, July 1990.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.17</container>
+            <unittitle encodinganalog="245$a">"Months with R's in them"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1990">1990</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>New York Times Magazine</title>, Oct. 21, 1990. Published in
+                            the article "The Oyster at its Best".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.18</container>
+            <unittitle encodinganalog="245$a">"Reaching Into the Well"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1990">1990</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes the poem "Why the Sun Comes Up".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.19</container>
+            <unittitle encodinganalog="245$a">"Being Tough, Being Gentle"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For <title>The Writer,</title> May 1991.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.20</container>
+            <unittitle encodinganalog="245$a">"A Guide for Modern Teachers of Creative
+                            Writing"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Open letter in response to Stephen Minot's critique of Stafford's
+                            comments in an interview with Claire Cooperstein. Published in
+                                <title>Poets &amp; Writers</title> Sept/Oct. 1991. See E1637, E1678,
+                            and H310.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.21</container>
+            <unittitle encodinganalog="245$a">"Just a Good Read"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Essay for <title>Miller Williams and the Poetry of the Particular</title>. See F555.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.22</container>
+            <unittitle encodinganalog="245$a">"Robert Bly's Working-with-Things
+                            Project"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>In response to the Bly's Fest event</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.23</container>
+            <unittitle encodinganalog="245$a">"Available to the World"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Correspondence and drafts. Published; see F586.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.24</container>
+            <unittitle encodinganalog="245$a">Introduction to <title>Some Other Morning</title> by Jeremy Driscoll</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1992">1992</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.25</container>
+            <unittitle encodinganalog="245$a">"The Writing of Bess"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1992">1992</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft and correspondence. Published in <title>Writer's Digest</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.26</container>
+            <unittitle encodinganalog="245$a">"Approach with Caution"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft and correspondence. See A57b.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.27</container>
+            <unittitle encodinganalog="245$a">"Sometimes, Reading"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typed draft. Submitted to <title>Ohio Review</title>. See A75 and F681.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.28</container>
+            <unittitle encodinganalog="245$a">"Listening, Sniffing, Inhaling a Student's Work"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Unpublished? essay sent to University of Texas at San Antonio.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.29</container>
+            <unittitle encodinganalog="245$a">"Not a Speech"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Essay including the poem "With Kit, Age 7, at the Beach" published in
+                                <title>Sponsa Regis</title>, later called <title>Women
+                            Today</title>, and the poem "Lit Instructor".</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.30</container>
+            <unittitle encodinganalog="245$a">"Improving Your Dreams"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>For a poem and essay labeled "A Course in Creative Writing, from <title>A
+                                Glass Face in the Rain</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.31</container>
+            <unittitle encodinganalog="245$a">"A Sign from one of the
+                            Islands"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>To Washburn Press.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.32</container>
+            <unittitle encodinganalog="245$a">"A Gesture Towards an Unfound
+                            Renaissance"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.33</container>
+            <unittitle encodinganalog="245$a">"The Writer and His Beliefs - An
+                            Excursion"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.34</container>
+            <unittitle encodinganalog="245$a">"Teaching 'Edited English'"</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>unpublished? essay. Typed drafts with handwritten corrections</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="folder">8.35</container>
+            <unittitle encodinganalog="245$a">Untitled prose, "Think of the writers who broke into individuality..."</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>unidentified fragment.</p>
+          </scopecontent>
+        </c02>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

@@ -1,0 +1,659 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv87835" mainagencycode="orpl" identifier="80444/xv87835">OLPb113STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+					Series 5, Sub-Series 3: Musical Settings to William Stafford Poetry <date encodinganalog="date" normal="1950/2012">1950-2012</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives
+					Series 5, Sub-Series 3: Musical Settings to William Stafford
+					Poetry</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb113STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf" normal="1914/1993">Stafford, William, 1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 5, Sub-Series
+				3: Musical Settings to William Stafford Poetry</unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1950/2012">1950-2012</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">1.5 cubic feet</extent>
+        <extent encodinganalog="300$a">3 boxes</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes sheet music, reel to reel, and compact
+				discs of settings to Stafford's poetry. The Index to the entire Stafford Archives
+				can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>Includes sheet music, reel to reel, and compact discs.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in chronologically by date of creation.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.1</container>
+          <unittitle encodinganalog="245$a"> Robert Stoltz. Scores for: “Breath,”
+						“Vacation,” “Juke Joint,” and “Home.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1960">ca.
+						1950-1960</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>manuscript score</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.2</container>
+          <unittitle encodinganalog="245$a">Bernice Ford. Score for: “Then.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1952">1952</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>manuscript score</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.3</container>
+          <unittitle encodinganalog="245$a">Robert Graham. Hammond organ recording of
+						setting for “Fall Wind.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1966">1966</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>reel to reel audio recording</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.4</container>
+          <unittitle encodinganalog="245$a">Peter Michaelides. “Lamentations,” Recording
+						of a performance of a setting to “Lamentations at University of Northern
+						Iowa. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19680509">May 9,
+						1968</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>reel to reel audio recording; printed program; and 10 sheets of
+						correspondence relating to the recording. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.5</container>
+          <unittitle encodinganalog="245$a">Rogre Briggs. “Passing Chimes: Two Songs on
+						Death for Voice and Piano,” including “Father and Son.” South Bend,
+						Indiana.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="19800704">July 4
+						1980</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>manuscript score and cassette recording from March 1982 </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.6</container>
+          <unittitle encodinganalog="245$a">Documentation for an item not in the
+						collection</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Rodney Rogers, Rodney. May 1983. “Traveling Through the Dark,” for tenor,
+						oboe, cello, and piano four-hands. Manuscript score.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.7</container>
+          <unittitle encodinganalog="245$a">Charles Berry. “Stafford Suite.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1984">1984</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Correspondence relating to composition of chorus and orchestra.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.8</container>
+          <unittitle encodinganalog="245$a">Walter Winslow. “Six Songs on Poems of William
+						Stafford,” including “Those Leaves,” “Where We Live,” “Charged by
+						Moonlight,” “Friends, Farewell,” “Sleeping on the Sisters Land,” and
+						“Receiver,” for soprano voice and piano.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1986">1986</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and cassette recording: Daune Mahy, soprano, and Robert
+						Spano, piano, 1986. Additional cassette recording, Della Surratt, soprano,
+						and Walter Winslow, piano.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.9</container>
+          <unittitle encodinganalog="245$a">Samuel Adler. “Ask Me,” for medium voice and
+						guitar. San Antonio, Texas: Southern Music Company.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score. File includes from Adler. “A Round Again for ’86,”
+						Christmas card to William Stafford. Two songs by Adler, settings of “Song
+						Now” and “Ask Me” for guitar and soprano were performed by guitarist
+						Nicholas Goluses and soprano Suzanne Stevens at a memorial tribute to
+						William Stafford March 16, 1994 in the Plutzik Memorial Poetry Series of the
+						University of Rochester.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.10</container>
+          <unittitle encodinganalog="245$a">Sondra Clark. “Seasons of Love: Five Songs to
+						Poems by American Poets,” for medium voice, violin, cello, and piano,
+						including “Fall Wind” by Stafford. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1991">1991</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score, two copies, and two cassette recordings. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">1</container>
+          <container type="item">1.11</container>
+          <unittitle encodinganalog="245$a">Glenn Spring. “Hold In Your Memory the Land…”,
+						including “The Animal that Drank Up Sound,” for soprano, horn, and string
+						orchestra. Commissioned by the Walla Walla Symphony. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="199101">January
+						1991</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and printed program.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.12</container>
+          <unittitle encodinganalog="245$a">Documentation for an item not in the
+						collection</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Matthew J. Doudt. 1991. “Traveling Through the Dark: a song cycle for piano
+						and tenor on five poems by William Stafford.” Manuscript score, housed at
+						Manchester College, Indiana.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.13</container>
+          <unittitle encodinganalog="245$a">Matthew Smith. “The Animal That Drank Up
+						Sound.” San Diego: Harcourt Brace and Co. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1992">1992</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Cassette. Accompanying five cassettes including unfinished versions.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.14</container>
+          <unittitle encodinganalog="245$a">Todd Barton. “The Dream of Now,” for string
+						quartet and reader. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1996">1996</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and four cassettes performed by Cavani String Quartet in
+						unfinished and final versions. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.15</container>
+          <unittitle encodinganalog="245$a">Linda Hathaway. “There is Something Still
+						Floating,” Beaverton, OR. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="199812">December
+						1998</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Cassette.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.16</container>
+          <unittitle encodinganalog="245$a">Mary Kadderly. “I Go Zoom,” including “You
+						Opened Up My Heart,” inspired by Stafford. Mary Margaret Music. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1998">1998</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Compact disc.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.17</container>
+          <unittitle encodinganalog="245$a">Earl Pillsbury. “Three Poems by William
+						Stafford,” including “Being A Person,” “Ask Me,” and “I Am Any Old Tree,”
+						for tenor voice and piano, Boston, MA. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1999">March-April
+						1999</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.18</container>
+          <unittitle encodinganalog="245$a">Denise Broadhurst. “Looking Up At Night,” for
+						soprano, mezzo soprano, and piano. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2000">2000</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score, performance program, and cassette recording.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.19</container>
+          <unittitle encodinganalog="245$a">Forrest David Pierce. “Monument,” including
+						““At the Un-National Monument Along the Canadian Border,” for unaccompanied
+						11-part divisi chorus. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2000">2000</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.20</container>
+          <unittitle encodinganalog="245$a">Monica Houghton. “The Un-National Monument,”
+						for mixed chamber choir a capella. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2002">2002</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">2</container>
+          <container type="item">2.21</container>
+          <unittitle encodinganalog="245$a">Paula Sinclair and Uncle Tumbleweed. “The Good
+						Horse,” including “Song Now” and “The Good Horse.” Opal Studio: Portland,
+						OR. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="July 2003">July
+						2003</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Two CD recordings and postcard.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.22</container>
+          <unittitle encodinganalog="245$a">Jerry Gerber. “In Praise of Poets,” including
+						“A Ritual to Read to Each Other,” performed by Dale Tracy, Katy Stephan, and
+						Janet Campbell. Ottava Records.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2004">2004</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Compact disc.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.22.1</container>
+          <unittitle encodinganalog="245$a">Documentation for an item not in the
+						collection</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>“I’d Like to Sing With You Tonight,” performed by Julie Hanify, David Mahler,
+						and Larry Polansky. Sound Sound, Seattle, WA: Frog Peak Music. CD. Housed at
+						Dartmouth College Library, NH; Princeton University, NJ; Bringham Young
+						University, UT.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.23</container>
+          <unittitle encodinganalog="245$a">Lynette Westendorf. “River of Memory,”
+						including “Cascade Rapids with Fisherman” by Kim Stafford, and “Ask Me” by
+						William Stafford. Salamander Music.</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2006">2006</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Compact disc.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.24</container>
+          <unittitle encodinganalog="245$a">Gavin Duffy. “Infinite Waters,” including “Ask
+						Me,” for soprano, clarinet, violoncello, and piano, composed for Sixth
+						Annual William Stafford Symposium, Portland, OR. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2007">2007</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score, printed program, and CD recording.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.25</container>
+          <unittitle encodinganalog="245$a">Carolyn McDade. “Meditation on a Poem by
+						William Stafford,” composed by Carolyn McDade, including “You Reading This:
+						Stop.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2008">2008</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and accompanying recording sung by women from Nova Scotia,
+						May 2010. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.26</container>
+          <unittitle encodinganalog="245$a">Laura Hyland. “Winterlands,” including “A
+						Ritual to Read to Each Other.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2009">2009</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and CD recording.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.27</container>
+          <unittitle encodinganalog="245$a">Michael Johanson. “Modern Choral Masterpieces:
+						Oregon Repertory Singers fall concert performance,” including “Earth
+						Dweller.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2009">2009</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>CD recording, and programs. Also sheet music of the setting.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.28</container>
+          <unittitle encodinganalog="245$a">Sarah Dougher. “Strangers Together: Poems by
+						William Stafford,” performed by Flash Choir. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="20100122">January 22,
+						2010</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Poster and program.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.29</container>
+          <unittitle encodinganalog="245$a">Carolyn McDade and Friends. “Widening
+						Embrace,” including “You Reading This: Stop.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2011">2011</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and two copies of CD recording. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.29.1</container>
+          <unittitle encodinganalog="245$a">Alex Koehler. “The Well Rising,” for piano and
+						voice, performed 20 April 2012 in Evans Auditorium, Lewis &amp; Clark College by
+						Danielle Fenske, piano, and Amy Waters, voice. </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="2012">2012</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Printed score and recital program.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.30</container>
+          <unittitle encodinganalog="245$a">Documentation for an item not in the
+						collection</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Boury, Robert. Circa 1970s. “42 Songs,” including “Traveling Through the
+						Dark.” Manuscript score, housed at Columbus State University, Georgia.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.31</container>
+          <unittitle encodinganalog="245$a">Carolyn Ann Lucas. “Lucas Sings Setting of
+						‘Assurance,’”</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1975/1990">After
+						10/26/1975</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Cassette recording.</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.32</container>
+          <unittitle encodinganalog="245$a">Don Walker. “From Stories That Could Be True,”
+						including “Walking West,” “Small Item,” “Crossing the Desert,” and
+						“Freedom.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="">After
+						1977</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Manuscript score and CD recording. </p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.33</container>
+          <unittitle encodinganalog="245$a">Lazlo Slomovits and Sandor Slomovits,
+						(Gemini). “Poetry Settings,” including “Some Days of Its Gift,” “A Bird
+						Inside a Box,” “Passing Remark,” “Vespers,” and “Little Rooms.” </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Cassette recording with a CD recording of “Poems by Naomi Shihab Nye.”</p>
+        </scopecontent>
+      </c01>
+      <c01 level="item">
+        <did>
+          <container type="box">3</container>
+          <container type="item">3.34</container>
+          <unittitle encodinganalog="245$a">Poems and songs by Kim Stafford and William
+						Stafford, includes sung settings to guitar of “Song Now” (Guitar string is…)
+						and “Our Story” (Remind me again…), tracks 1 and 3 respectively. Kim
+						Stafford poems on tracks 2 and 4, track 5 is a spoken reminiscence by Kim
+						Stafford about his father, headed “Poems to a Listener.”</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>CD recording</p>
+        </scopecontent>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

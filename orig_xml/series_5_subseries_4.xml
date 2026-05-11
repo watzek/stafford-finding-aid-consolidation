@@ -1,0 +1,1127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv83782" mainagencycode="orpl" identifier="80444/xv83782">OLPb037STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives <date encodinganalog="date" normal="1930/1912" type="">1930-2012</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.)
+					Archives</titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date" normal="2012">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation> Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language>.</langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb037STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf">Stafford, William,
+					1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives</unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1930/2012">1930-2012</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">130 linear feet (approx.)</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This collection includes all of Stafford's personal materials relating to his
+				writing and teaching career.</abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>The Stafford Archives includes personal manuscripts, typescripts, correspondence,
+				photographic negatives and prints, audio and video recordings, publications,
+				teaching materials, artifacts, calendars, and materials relating to Stafford's life
+				as a pacifist.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>This collection is arranged into 11 series: 1) Drafts; 2) Professional Engagements;
+				3) Correspondence; 4) Photographs; 5) Audio/Video; 6) Teaching Materials; 7)
+				Ephemera; 8) Publications; 9) Pacifism Materials; 10) Artifacts; 11) Stafford
+				Archives Administrative Files.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>This collection has no restrictions and is open for research.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <custodhist encodinganalog="561">
+      <p>Donated to Lewis &amp; Clark College by the Estate of William Stafford.</p>
+    </custodhist>
+    <processinfo encodinganalog="583">
+      <p>Processing of this collection began in 1995, and is ongoing. The collection has been
+				housed in acid-free enclosures, and arrangement details can be found with each
+				series description.</p>
+    </processinfo>
+    <bibliography encodinganalog="581">
+      <p>The primary biography of William Stafford is <title render="italic">Early Morning:
+					Remembering My Father, William Stafford.</title>St. Paul: Graywolf Press, 2002. </p>
+      <p>The best current bibliography of Stafford's writings can be found in <title render="italic">William Stafford: A Bibliography.</title> by James Pirie (Oak
+				Knoll Press, 2013).</p>
+    </bibliography>
+    <relatedmaterial encodinganalog="5441_">
+      <p>Lewis and Clark College Special Collections also owns the papers of some of
+				Stafford's colleagues including Vi Gale, Vern Rutsala, and Paulann Petersen. The
+				College also holds the following collections related to William Stafford: the
+				Wixon/Markee Video collection featuring extensive footage of Stafford reading
+				poetry; a Stafford Memorabilia collection assembled by Dorothy Stafford; a
+				collection of correspondence between Kenneth Johnson and William Stafford; and a
+				number of collections related to pacifism and World War II Civilian Public Service
+				camps.</p>
+    </relatedmaterial>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+				collection.</p>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 1: Drafts</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1993">1937-1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">67 boxes</extent>
+            <extent encodinganalog="300$a">32 cubic feet</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes handwritten and typed drafts.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in 6 sub-series: 1) Daily Writings; 2) Travel Journals; 3)
+						Documentary Copies; 4) Prose; 5) Writings for Public Presentations; 6)
+						Stafford's Translations of Other Authors.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv29632">Sub-Series 1: Daily Writings (view detailed finding
+							aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1993">1950-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">35 boxes (15 cubic feet)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes Stafford's daily handwritten creative writings drafts, as well
+							as his typed intermediary drafts, many of which were revised to become
+							documentary copies of poems. </p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv92858">Sub-Series 2: Travel Journals (view detailed finding
+							aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1952/1992">1952-1992</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">2 boxes (1 cubic foot)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes Stafford's handwritten journals that served as Stafford's daily
+							writings while he was traveling. Many of the drafts in this collection
+							were revised as documentary copies.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv38864">Sub-Series 3: Documentary Copies (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/1993">1937-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">17 boxes (5 cubic feet)</extent>
+              <physfacet encodinganalog="300$b">
+                <?xm-replace_text {Appearance, materials, or techniques if applicable}?>
+              </physfacet>
+              <dimensions encodinganalog="300$c">
+                <?xm-replace_text {Dimensions if applicable}?>
+              </dimensions>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes Stafford's typed revisions of his poems that were used to track
+							publication submissions, rejections, and acceptances for
+							publication.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in Stafford's original order, which varied depended on time
+							period and type of poetry. See detailed finding aid for more
+							information.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv96258">Sub-Series 4: Prose (view detailed finding
+							aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1937/2000">1937-2000</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">8 boxes (4 cubic feet)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes drafts of: interviews and questionnaires; book reviews; stories;
+							public presentations; and essays.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged by prose type and chronologically within each grouping.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv45950">Sub-Series 5: Writings for Public Readings and Workshops (view
+								detailed finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1960/1993">1960-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">3 cubic feet</extent>
+              <extent encodinganalog="300$a">6 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes Stafford's typed texts for readings and workshops.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in boxes by type of material: 1) Copies of Poems for Readings;
+							2) Lecture Notes; 3) Notes for Workshops, Lectures, &amp; Readings; 4-6)
+							Possible Poems for Publication, Abandoned Poems, Submission Lists, and
+							Workshop Materials. Arranged in Stafford's original order within boxes.
+						</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv88116">Sub-Series 6: Stafford's Translations of Other Authors (view
+								detailed finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1962/1992">1962-1992</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">2 boxes (1 cubic foot)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handwritten, typed, and published versions of translations of poems by
+							other authors, along with with correspondence about the projects.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 2: Professional Engagements</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1959/1993">1959-1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">7 boxes</extent>
+            <extent encodinganalog="300$a">3 cubic feet</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes materials documenting Stafford's professional engagements related to
+						poetry.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in 2 sub-series: 1) Appointment Books; 2) Promotional Materials and
+						Conference Programs.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv45779">Sub-Series 1: Appointment Books (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1959/1993">1959-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1.5 cubic feet</extent>
+              <extent encodinganalog="300$a">4 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes Stafford's annual appointment books with his handwritten notes
+							detailing daily activities and travels.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv72360">Sub-Series 2: Promotional Materials and Conference Programs (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1950-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">3 boxes</extent>
+              <extent encodinganalog="300$a">1.5 cubic feet</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes printed leaflets, handbills, posters, and brochures documenting
+							Stafford's engagements as a reader and workshop instructor.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 3: Correspondence</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1958/1993">1958-1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">106 Boxes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes all of Stafford's incoming correspondence and some carbon copies of
+						outgoing correspondence.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in 3 sub-series: 1) General Correspondence; 2) Correspondence with
+						Publishers; 3) Civilian Public Service Correspondence; 4) Manuscripts Sent to William Stafford by Other Authors; 5) Condolence Letters.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv88964">Sub-Series 1: General Correspondence (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1958-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">80 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes incoming correspondence and some carbon copies of outgoing
+							correspondence.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in rough chronological with some subject groupings as organized
+							by Stafford.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv51730">Sub-Series 2: Correspondence with Publishers (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1958-2010</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">25 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes incoming correspondence and some carbon copies of outgoing
+							correspondence. Includes correspondence from the Estate of William
+							Stafford relating to posthumous publications.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Grouped by publication and arranged in chronological order by
+							publication.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv27371">Sub-Series 3: Civilian Public Service Correspondence (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1930/1947">1930s-1947</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1 box</extent>
+              <extent encodinganalog="300$a">.3 cubic feet</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Photocopies of incoming and outgoing letters.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in topical and date order.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv61788">Sub-Series 4: Manuscripts Sent to William Stafford by Other Authors (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1968/1992">1968-1992</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1 box</extent>
+              <extent encodinganalog="300$a">1.5 cubic feet</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typescripts of manuscripts by other authors sent to Stafford in the solictation of reviews or publicity statements.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in alphabetical order by author's last name.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda.orbiscascade.org/ark:/80444/xv07644">Sub-Series 5: Condolence Letters (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1993">1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">6 box</extent>
+              <extent encodinganalog="300$a">3 cubic feet</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Typescripts of manuscripts by other authors sent to Stafford in the solictation of reviews or publicity statements.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in alphabetical order by author's last name.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 4: Photographs</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1880/1993">1880-1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">13 boxes</extent>
+            <extent encodinganalog="300$a">8 cubic feet</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes negatives and photographic prints.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in 4 sub-series: 1) Negatives of Photographs by William Stafford; 2)
+						Prints of Photographs by William Stafford; 3) Stafford Family Photographs;
+						4) Photographs of William Stafford.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv21301">Sub-Series 1: Negatives of Photographs by William Stafford (view
+								detailed finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966/1993">1966-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">16,000 negatives (approx.)</extent>
+              <extent encodinganalog="300$a">4 three-ring binders</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes negatives created by Stafford in his darkroom for photographs of
+							family, friends, colleagues, and poets encountered during his
+							travels.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in chronological order by year and by film roll number and
+							individual frame number within each year.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv15338">Sub-Series 2: Prints of Photographs by William Stafford (view
+								detailed finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1960-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">7 boxes (4 cubic feet)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes the prints made by Stafford in his darkroom. Stafford usually
+							sent the best prints to the image subjects. This sub-series includes the
+							copies Stafford kept for himself.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged alphebetically by photograph subject.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv18041">Sub-Series 3: Stafford Family Photographs (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1880/1993">1880-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">3 boxes (1.5 cubic feet)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes historic photographs of Stafford's ancestors, some in tin-type,
+							images relating to Stafford's years as a conscientious objector, prints
+							of images taken by Stafford of his wife, children, and other family
+							members, and photos taken during his travels.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in mixed chronological order and by subject order.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv24951">Sub-Series 4: Photographs of William Stafford (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1920/1993">1920-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">2 boxes (1 cubic foot)</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Photographs of Stafford, some self-portraits, but most taken by other
+							photographers.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in rough chronological order.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 5: Audio / Video</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950/2012">1950-2012</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">7.3 cubic feet</extent>
+            <extent encodinganalog="300$a">14 boxes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes video recordings, audio recordings, and musical settings.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in 4 sub-series: 1) Video Footage of William Stafford; 2) Audio
+						Recordings of William Stafford; 3) Musical Settings to William Stafford
+						Poetry; 4) Audio and Video Recordings of Others Reading Stafford's
+						Poems.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv42868">Sub-Series 1: Video Footage of William Stafford (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966/2011">1966-2011</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">4 cubic feet</extent>
+              <extent encodinganalog="300$a">3 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes film reels, VHS recordings, BETA recordings, and digital footage
+							of Stafford reading his poetry.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in chronological order.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv44949">Sub-Series 2: Audio Recordings of William Stafford (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1963/1993">1963-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">2.5 cubic feet</extent>
+              <extent encodinganalog="300$a">7 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes casette, DAT, and CD recordings.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged by format, place of recording, and date.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv87835">Sub-Series 3: Musical Settings to William Stafford Poetry (view
+								detailed finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/2012">1950-2012</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1.5 cubic feet</extent>
+              <extent encodinganalog="300$a">3 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes sheet music, reel to reel, and compact discs.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in chronologically by date of creation.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple">Sub-Series 4: Audio Recordings of Others
+								Reading Stafford's Poems (view detailed finding
+							aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1976/2009">1976-2009</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">.3 cubic feet</extent>
+              <extent encodinganalog="300$a">1 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes casette, DAT, and CD recordings.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in chronologically by date of creation.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 6: Teaching Materials</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1993">1950-1993</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">3 boxes</extent>
+            <extent encodinganalog="300$a">1.5 cubic feet</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes course syllabi and teaching notecards.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in 2 sub-series: 1) Syllabi and Handouts; 2) Teaching Notecards.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv11172">Sub-Series 1: Syllabi and Handouts (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1978">1950-1978</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">2 boxes</extent>
+              <extent encodinganalog="300$a">1 cubic foot</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes syllabi and handouts for courses at Lewis &amp; Clark College
+							and workshops across the world.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in chronological order.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv19683">Sub-Series 2: Teaching Notecards (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/1993">1950-1993</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1 boxes</extent>
+              <extent encodinganalog="300$a">.5 cubic feet</extent>
+              <extent encodinganalog="300$a">904 cards</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Handwritten and typed notecards.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged in Stofford's original subject order.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 7: Artifacts</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">19??-199?</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">
+              <?xm-replace_text {Quantity of component material}?>
+            </extent>
+            <physfacet encodinganalog="300$b">
+              <?xm-replace_text {Appearance, materials, or techniques if applicable}?>
+            </physfacet>
+            <dimensions encodinganalog="300$c">
+              <?xm-replace_text {Dimensions if applicable}?>
+            </dimensions>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p/>
+        </scopecontent>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv89321">Sub-Series 1: Artifacts Owned by Stafford (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">196?-19??</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a"/>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p/>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged by object type.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 8: Publications</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f">1938/2012</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">3,100 items (approx.)</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes books, periodicals, and broadsides featuring Stafford's writings and
+						criticism about Stafford. The James Pirie Bibliography of Stafford serves as
+						an itemized index to the materials in this series.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in the following sub-series: 1) Books by Stafford in English; 2)
+						Books with Contributions by Stafford; 3) Serial Publications Featuring
+						Stafford; 4) Broadsides Featuring Stafford; 5) Translations of Stafford's
+						Writings; 6) Criticism of Stafford; 7) One-of-a-Kind Art Books.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv69702">Sub-Series 1: Books by Stafford in English (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1946/2010">1946-2012</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">12 linear feet</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes books with Stafford as a primary author published in
+							English.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>All of the books listed in this finding aid are listed chronologically
+							and shelved according to Library of Congress classification numbers.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv56744">Sub-Series 2: Books with Contributions by Stafford (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1947/2012">1947-2012</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">825 books</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes Stafford's contributions to serial publications.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>All of the books in this sub-series are described in detail in section F
+							of <title>William Stafford: An Annotated Bibliography</title> (2012) by
+							James Pirie. The books are also catalogued in the Watzek Library online
+							catalog. The books are shelved according to call number order.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv60607">Sub-Series 3: Periodicals with contributions by Stafford in English
+								(view detailed finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1938/2012">1938-2012</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1,900 items</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes .</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>All of the periodicals in this sub-series are described in detail in
+							section E of <title>William Stafford: An Annotated Bibliography</title>
+							(2012) by James Pirie. They are housed alphabetically by serial
+							title.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv36929">Sub-Series 4: Broadsides Featuring Stafford (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1959/2012">1959-2012</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">220 items</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes broadsides, bookmarks, and leaflets printed on a single
+							sheet.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Housed and arranged by size, title, and date. All of the published
+							translations in this sub-series are described in detail (with poem
+							titles and pagination) in the translations appendix of <title>William
+								Stafford: An Annotated Bibliography</title> (2012) by James
+							Pirie.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv83508">Sub-Series 5: Translations of Stafford (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1970/2011">1970-2011</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1.5 cubic feet </extent>
+              <extent encodinganalog="300$a">3 boxes </extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes published translations of Stafford's writings in serial and book
+							form.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Items in this subseries are arranged alphabetically by language and
+							chronologically with language. All of the published translations in this
+							sub-series are described in detail (with poem titles and pagination) in
+							the translations appendix of <title>William Stafford: An Annotated
+								Bibliography</title> (2012) by James Pirie.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv61160">Sub-Series 6: Criticism of Stafford (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1957/2011">1957-1911</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">500 items (approx.) </extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes theses, serial publications, and books.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>All of the published translations in this sub-series are described in
+							detail in Section H of <title>William Stafford: An Annotated
+								Bibliography</title> (2012) by James Pirie. The items are listed and
+							housed chronologically by publication date.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv61160">Sub-Series 7: One-of-a-Kind Art Books (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="2011">2011</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1 item</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Art books.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 9: Pacifism</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1939/2006">1939-2006</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">1.5 cubic feet</extent>
+            <extent encodinganalog="300$a">3 boxes</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes serial publications and books collected by Stafford related to
+						Pacifism, and subject files assembled by the William Stafford Archives that
+						inclues research materials related to the Civilian Public Service program
+						and Stafford's experiences as a conscientious objector.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in the following sub-series: 1) Pacifism Publications; 2) Civilian
+						Public Service Subject Files.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv46139">Sub-Series 1: Pacifism Publications (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1939/1968">1939-1968</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">1 cubic foot</extent>
+              <extent encodinganalog="300$a">2 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes books and serials relating to pacifism collected by Stafford,
+							most during World War II.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>All of the books listed in this finding aid are listed chronologically by
+							publication date.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv66592">Sub-Series 2: Civilian Public Service Subject Files (view detailed
+								finding aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1942/2006">1942-2006</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">.5 cubic feet</extent>
+              <extent encodinganalog="300$a">1 boxes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes subject files assembled by the William Stafford archivist
+							including correspondence, copies, and documents.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Grouped by subject.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">Series 10: William Stafford
+						Biographical</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1950/2012">1950-2012</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">2 boxes</extent>
+            <extent encodinganalog="300$a">1 cubic foot</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes biographical materials about William Stafford</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in two sub-series: 1) Clippings; 2) General Biographical.</p>
+        </arrangement>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv18905">Sub-Series 1: Biographical Clippings (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/2011">1950-2011</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">.5 cubic feet</extent>
+              <extent encodinganalog="300$a">1 box</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes news clippings with biographical content about William
+							Stafford.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+        <c02 level="subseries">
+          <did>
+            <unittitle encodinganalog="245$a">
+              <extref linktype="simple" href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv59829">Sub-Series 2: General Biographical (view detailed finding
+								aid)</extref>
+            </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950/2012">1950-2012</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">.5 cubic feet</extent>
+              <extent encodinganalog="300$a">1 box</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Includes copies, correspondence, and other assembled biographical content
+							about William Stafford.</p>
+          </scopecontent>
+          <arrangement encodinganalog="351">
+            <p>Arranged chronologically.</p>
+          </arrangement>
+        </c02>
+      </c01>
+      <c01 level="series">
+        <did>
+          <unittitle encodinganalog="245$a">
+            <extref href="http://nwda-db.orbiscascade.org/findaid/ark:/80444/xv82003">Series
+							11: Stafford Archives Administrative Files (view detailed finding
+							aid)</extref>
+          </unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1998/2012">1998-2012</unitdate>
+          <physdesc>
+            <extent encodinganalog="300$a">10 cubic feet</extent>
+          </physdesc>
+        </did>
+        <scopecontent encodinganalog="5202_">
+          <p>Includes subject files about William Stafford and the William Stafford
+						Archives assembled by the Stafford archivist.</p>
+        </scopecontent>
+        <arrangement encodinganalog="351">
+          <p>Arranged in a single topical series.</p>
+        </arrangement>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+

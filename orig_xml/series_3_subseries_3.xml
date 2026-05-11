@@ -1,0 +1,1758 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE ead PUBLIC "+//ISBN 1-931666-00-8//DTD ead.dtd (Encoded Archival Description (EAD) Version 2002)//EN" "ead.dtd">
+<ead>
+  <!--The following section is header information that describes the finding aid-->
+  <eadheader langencoding="iso639-2b" scriptencoding="iso15924" relatedencoding="dc" repositoryencoding="iso15511" countryencoding="iso3166-1" dateencoding="iso8601">
+    <eadid countrycode="us" encodinganalog="identifier" url="http://archiveswest.orbiscascade.org/ark:/80444/xv27371" mainagencycode="orpl" identifier="80444/xv27371">OLPb121STA.xml</eadid>
+    <filedesc>
+      <titlestmt>
+        <titleproper encodinganalog="title">Guide to the William E. Stafford Archives,
+					Series 3, Sub-Series 3: Civilian Public Service Correspondence <date encodinganalog="date" normal="1930/1947">1930s-1947</date></titleproper>
+        <titleproper type="filing" altrender="nodisplay">Stafford (William E.) Archives
+					Series 3, Sub-Series 3: Civilian Public Service Correspondence </titleproper>
+        <author encodinganalog="creator">Special Collections Staff</author>
+      </titlestmt>
+      <publicationstmt>
+        <!--To link to your logo, click on the diamond in the <extptr> tag below and enter the fullURL of the digital logo file in the HREF attribute. Describe image in TITLE attribute, eg., University of Oregon logo-->
+        <publisher encodinganalog="publisher">Lewis &amp; Clark College Special Collections
+					and Archives<extptr actuate="onload" show="embed" role="image/gif" href="http://library.lclark.edu/images/eadlogo.gif" title="Lewis &amp; Clark College Special Collections"/></publisher>
+        <date encodinganalog="date">© 2012</date>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </publicationstmt>
+    </filedesc>
+    <profiledesc>
+      <creation>Jeremy Skinner <date normal="2012">2012</date></creation>
+      <langusage>Finding aid written in <language langcode="eng" encodinganalog="language" scriptcode="latn">English</language></langusage>
+      <descrules>Finding aid based on DACS ( <title render="italic">Describing Archives: A
+					Content Standard</title>).</descrules>
+    </profiledesc>
+  </eadheader>
+  <archdesc level="collection" type="inventory" relatedencoding="marc21">
+    <did>
+      <repository>
+        <corpname encodinganalog="852$a">Lewis &amp; Clark College, Special Collections and Archives</corpname>
+        <address>
+          <addressline>Lewis &amp; Clark College Special Collections and
+				Archives</addressline>
+          <addressline>Aubrey R. Watzek Library</addressline>
+          <addressline>0615 SW Palatine Hill Rd.</addressline>
+          <addressline>Portland, OR 97219</addressline>
+          <addressline>archives@lclark.edu</addressline>
+          <addressline>503-768-7254</addressline>
+        </address>
+      </repository>
+      <unitid encodinganalog="099" countrycode="us" repositorycode="orpl">OLPb121STA</unitid>
+      <origination>
+        <persname encodinganalog="100" role="creator" source="lcnaf">Stafford, William,
+					1914-1993</persname>
+      </origination>
+      <unittitle encodinganalog="245$a">The William E. Stafford Archives, Series 3, Sub-Series
+				3: Civilian Public Service Correspondence </unittitle>
+      <unitdate type="inclusive" encodinganalog="245$f" normal="1930/1947">1930s-1947</unitdate>
+      <physdesc>
+        <extent encodinganalog="300$a">1 cubic foot</extent>
+        <extent encodinganalog="300$a">3 boxes</extent>
+      </physdesc>
+      <abstract encodinganalog="5203_">William Stafford (1914-1993) was one of the most
+				prolific and important American poets of the last half of the twentieth century.
+				This subseries of the collection includes surviving correspondence relating to
+				Stafford's time as a conscientious objector in the CPS system during World War II.
+				The Index to the entire Stafford Archives can be found at: <extref href="http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782" linktype="simple">http://nwda-db.wsulibs.wsu.edu/findaid/ark:/80444/xv83782</extref></abstract>
+      <physloc>
+        Special Collections
+      </physloc>
+      <langmaterial>
+        <language encodinganalog="546" langcode="eng">English</language>
+      </langmaterial>
+    </did>
+    <bioghist encodinganalog="5450">
+      <!--Enter ENCODINGANALOG value of 5450_ for biog. or 5451_ for historical note, or use <head> element-->
+      <head>Biographical Note</head>
+      <p> William Stafford (1914-1993) was one of the most prolific and important American
+				poets of the last half of the twentieth century. Among his many credentials,
+				Stafford served as consultant in poetry at the Library of Congress, and received the
+				National Book Award for his poetry collection <title>Traveling through the
+					Dark</title> (1963). During his lifetime, Stafford wrote over sixty books of
+				poetry that still resonate with both scholars and general readers. Stafford’s
+				perspectives on peace, the environment, and education serve as some of the most
+				articulate and engaging dialogues by a modern American writer about three of the
+				most important issues of the second half of the twentieth century with lasting
+				impacts on future generations. Howard Zinn, one America’s most iconic modern
+				historians, was keenly aware of Stafford’s insight into modern American culture.
+				Zinn claimed, “William Stafford’s prose and poetry, wise and eloquent, speak
+				directly to the violence of our time, and to our hope for a different world” (from
+				cover of <title>Every War Has Two Losers</title>).</p>
+      <p>The William Stafford Archives, donated to Lewis &amp; Clark College by the Stafford
+				family in 2008, contain the private papers, publications, photographs, recordings,
+				and teaching materials of the poet William Stafford. The Lewis &amp; Clark College
+				Special Collections actively add to this collection by acquiring unique Stafford
+				related materials. </p>
+      <p>Stafford wrote every day of his life from 1950 to 1993. These 20,000 pages of daily
+				writings form a complete record of the poet’s mostly early morning meditations,
+				including poem drafts, dream records, aphorisms, and other visits to the
+				unconscious, recorded on separate sheets of yellow or white paper or when traveling,
+				often in spiral-bound reporters’ steno pads. The archive also includes typescripts
+				of poems submitted for publication and for use in readings. Stafford listed where he
+				submitted each poem, and whether it was accepted for publication on the typescript.
+				Each of his published collections, large and small, is represented by its gathering
+				of documentary copies (typescripts), called by Stafford a “put-together.”
+				Unpublished poems, poems published in journals, and reading copies of published
+				poems were also gathered, in a virtually complete record from 1937 to 1993, totaling
+				about 7,000 items. The collection also includes copies of all known Stafford books
+				and translations. Stafford saved correspondence received, with an indication of the
+				date of reply, and sometimes a copy of the reply, from the early 1960s to August
+				1993. Estimated at 100,000 sheets, the collected correspondence contains some full
+				exchanges of correspondence initiated by WS. One such exchange is the correspondence
+				with Marvin Bell on their sequence <title>Segues</title>. In addition to many
+				photographs of and relating to William Stafford, the archive includes an estimated
+				20,000 photographs and negatives taken and developed by Stafford of fellow poets,
+				family, friends, and Lewis &amp; Clark College faculty. The archive provides
+				documentation of Stafford's teaching career, including more than one thousand index
+				cards, some dating from research at Iowa, others from later. These were much used in
+				preparing for classes, workshops, and lectures. The files also contain scattered
+				notes for workshops and lectures. The archive also includes course syllabi, and
+				faculty documents relating to Stafford's teaching years at Lewis &amp; Clark
+				College.</p>
+    </bioghist>
+    <scopecontent encodinganalog="5202_">
+      <p>A mix of originals and photocopies of incoming and outgoing letters.</p>
+    </scopecontent>
+    <arrangement encodinganalog="351">
+      <p>Arranged in topical and date order.</p>
+    </arrangement>
+    <accessrestrict encodinganalog="506">
+      <p>Permission from the Head of Special Collections is required to view this
+				collection.</p>
+    </accessrestrict>
+    <userestrict encodinganalog="540">
+      <p>Permission to publish, exhibit, broadcast, or quote from materials in the Watzek
+				Library Archives &amp; Special Collections requires written permission of the Head
+				of Archives &amp; Special Collections.</p>
+    </userestrict>
+    <prefercite encodinganalog="524">
+      <p>The William Stafford Archives, Lewis &amp; Clark College Aubrey Watzek Library
+				Archives &amp; Special Collections, Portland, Oregon.</p>
+    </prefercite>
+    <controlaccess>
+      <p>This collection is indexed under the following headings in the online catalog.
+				Researchers desiring materials about related topics, persons, or places should
+				search the catalog using these headings.</p>
+      <controlaccess>
+        <persname encodinganalog="600" role="subject" source="lcnaf">Stafford, William,
+					1914-1993--Archives</persname>
+        <persname role="subject" encodinganalog="600" rules="aacr2">Stafford,
+					Dorothy</persname>
+        <persname role="creator" encodinganalog="700" source="lcnaf">Stafford,
+					Kim</persname>
+      </controlaccess>
+      <controlaccess>
+        <corpname role="subject" encodinganalog="610" source="lcsh"> Lewis &amp; Clark
+					College (Portland, Or.)</corpname>
+      </controlaccess>
+      <controlaccess>
+        <geogname role="subject" encodinganalog="651" source="lcsh">Kansas.</geogname>
+        <geogname source="lcsh" role="subject" encodinganalog="651">Oregon.</geogname>
+      </controlaccess>
+      <controlaccess>
+        <subject encodinganalog="650" source="lcsh"> Poets, American--20th
+					century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry--20th century.</subject>
+        <subject encodinganalog="650" source="lcsh"> Poetry -- Study and teaching.</subject>
+        <subject source="lcsh" encodinganalog="650"> Poetry -- Authorship.</subject>
+        <subject source="lcsh" encodinganalog="650">World War, 1939-1945 -- Conscientious
+					objectors -- United States.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--Poetry.</subject>
+        <subject source="lcsh" encodinganalog="650"> Pacifism--United States.</subject>
+      </controlaccess>
+      <controlaccess>
+        <subject source="archiveswest" altrender="nodisplay" encodinganalog="690">Literature.</subject>
+      </controlaccess>
+    </controlaccess>
+    <dsc type="combined">
+      <p>The following section contains a detailed listing of the materials in the
+				collection.</p>
+      <c01 level="file">
+        <did>
+          <container type="box" label="Box">1</container>
+          <unittitle encodinganalog="245$a">Collected CPS-era Letters</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1930/1947">1930-1947</unitdate>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.1</container>
+            <unittitle encodinganalog="245$a">Correspondence with William Everson and
+							Illiterati</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1943/1947">1943-1947</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Photocopies from Bancroft Library. 23
+								items. Photocopies from UC Los Angeles Clark Library. 2
+								items.</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Correspondence includes: WS with Kemper Nomland, Kermit Sheets, Tom Polk
+							Miller; Kermit Sheets with Morris Keaton (copies to Ken Morgan, Bill
+							Everson, Mark Schrock, Bill Stafford, Jay Barris, and Harry Prochaska),
+							Vladimir Dupre with Charlie Davis, Adrian Wilson with Kemper Nomland and
+							William Eshelman, and a Bill Eshelman poem. </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.2</container>
+            <unittitle encodinganalog="245$a">Publication files for
+								<title>Illiterati</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1942/1947">1942-1947</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>This file is a photocopy to the official publication file of the
+								<title>Illiterati</title> magazine as compiled and maintained by
+							Kermit Sheets. Includes seven typed pages of poems by William Stafford,
+							evidently submitted to <title>Illiterati</title> in or soon after late
+							May 1945, and if so, from Elgin, Illinois. The poems are “Speech from
+							the Big Play” (11/44), “Then” (1/22/44), “We called it the chaparral . .
+							.” (3/43), “Listen, you whistles and gongs . . .” (3/2/45), “Just at
+							sundown, this is the heart . . .” (9/43), “Breath” (11/42), “Stranger in
+							Town” (6/8/42), “One step after another . . .” (4/43), “Friend Sky”
+							(4/8/42), “Event” (3/42), “Current Interest” (c. 1940), “Report from the
+							Provinces” (2/2/45), “Discovery” (8/42), “If any ask, say yes . . .”
+							(5/24/44), “Tired that day we were” (5/15/45), “Buzzards over Arkansas”
+							(3/42), “Explorers” (11/9/43), “Happy Journey!” (5/31/44),
+							“Communication” (4/42). None of these poems was accepted for <title>Illiterati</title>.
+							Two of the poems had already been published: “Event” in the University
+							of Kansas journal <title>Feoh</title> (Spring 1942), and “Breath” in motive (May 1944).
+							Three of the poems (“We called it the chaparral . . . ,” “Breath,” and
+							“Buzzards over Arkansas”) were later included in <title>Down in My Heart</title>
+							(thesis 1946, Brethren Press publication 1947), “Then” appeared in
+							<title>Ladies Home Journal</title> in 1951, and “Tired that day we were . . .” in <title>Ladies
+							Home Journal</title> (1958) and the collection Weather (Perishable Press, 1969).
+							Also includes five typed poems, three by William Stafford (CO’s Work on
+							Mountain Road,” “Face,” and “Search”) written on 12/23/42, 12/27/42, and
+							2/18/43 respectively) and two by Tom Polk Miller (“Last Words” and
+							“Stranger in This Town”). All five were typed by William Stafford and
+							submitted by him to Kermit Sheets for <title>Illiterati</title> at Wyeth camp on May
+							24, 1943. Two of the Stafford poems (CO’s Work on Mountain Road” and
+							“Search”) and Miller’s poem “Last Words” were printed in Illiterati 2
+							(Wyeth, Summer 1943)’ Stafford’s poem “Face” and Miller’s poem “Stranger
+							in This Town” both appeared in <title>Illiterati</title> 3 (Waldport, Summer 1944).</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.3</container>
+            <unittitle encodinganalog="245$a">Correspondence with <title>Illiterati</title></unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1942/1947">1942-1947</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Copies of items in 5.1 and 5.2 along with copies of Staffords personal
+							documentary copies of the poems submitted to <title>Illiterati</title>.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.4</container>
+            <unittitle encodinganalog="245$a">Poems related to CPS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1942/1947">1942-1947</unitdate>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Photocopies of poems by fellow CPS campers William Eshelman, Jim Harmon,
+							Ercell Lynn (five poems), Tom Polk Miller, Bill Read (eight poems, with
+							a comment on a “Rondel” by Bill Read, probably the Charles d’Orleans
+							translation, printed in the San Dimas Rattler), and Chuck Worley
+							(“George” from Down in My Heart), probably the poem mentioned in the
+							William Stafford letters of September 8 and October 18, 1942 [5.1] </p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.5</container>
+            <unittitle encodinganalog="245$a">General Wartime Correspondence</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1930/1947">1930s-1947</unitdate>
+          </did>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.1</container>
+              <unittitle encodinganalog="245$a">WS at University of Kansas to his
+								parents</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">October 22,
+								late 1930s</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.2</container>
+              <unittitle encodinganalog="245$a">WS at UK to parents</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">winter, late
+								1930s</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.3</container>
+              <unittitle encodinganalog="245$a">WS poem, “Slow Vengeance,” </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c.
+								1940?</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.4</container>
+              <unittitle encodinganalog="245$a">WS poem, “Mary,” </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c.
+								1940?</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.5</container>
+              <unittitle encodinganalog="245$a">WS poem, “Why,” </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c.
+								1940?</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.6</container>
+              <unittitle encodinganalog="245$a">WS from El Dorado to (aunt)
+								Madge</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19400321">3/21/40</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.7</container>
+              <unittitle encodinganalog="245$a">WS from El Dorado to (aunt)
+								Madge</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19410910">9/10/41</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.8</container>
+              <unittitle encodinganalog="245$a">K. Allen in San Francisco to WS in
+								Magnolia (Empty envelope)</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19420224">2/24/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.9</container>
+              <unittitle encodinganalog="245$a">(Brother) Bob Stafford to parents,
+								from Florida </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c. June 1942
+							</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.10</container>
+              <unittitle encodinganalog="245$a">(Brother) Bob Stafford to parents,
+								from Florida </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c. June 1942
+							</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.11</container>
+              <unittitle encodinganalog="245$a">(Father) Earl Ingersoll Stafford to WS
+								from Kansas</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19420618">6/18/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.12</container>
+              <unittitle encodinganalog="245$a">WS to Madge soon after arriving at Los
+								Prietos camp</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c.
+								6/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.13</container>
+              <unittitle encodinganalog="245$a">(Mother) Ruby to WS from Kansas after
+								Bob’s wedding</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c.
+								8/31/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.14</container>
+              <unittitle encodinganalog="245$a">WS to Bob and new wife Margaret in San
+								Antonio from Los Prietos</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19420903">9/3/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.15</container>
+              <unittitle encodinganalog="245$a">Ruby and Earl from El Dorado to WS in
+								Los Prietos</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19421016">10/16/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.16</container>
+              <unittitle encodinganalog="245$a">Earl from Kansas to WS after Bob’s
+								call-up</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">late October
+								1942 </unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.17</container>
+              <unittitle encodinganalog="245$a">Earl to family from the
+								road</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">late 1942?
+							</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.18</container>
+              <unittitle encodinganalog="245$a">Ruby to her mother-in-law
+								Stafford</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">late
+								1942?</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.19</container>
+              <unittitle encodinganalog="245$a">Earl from Kansas to WS</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19421210">12/10/42</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.20</container>
+              <unittitle encodinganalog="245$a">Ruby from Kansas to WS </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">c. 12/15/42
+							</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.21</container>
+              <unittitle encodinganalog="245$a">Bob from Shreveport to
+								family</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">late
+								1942</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.22</container>
+              <unittitle encodinganalog="245$a">Envelopes, Earl to WS at Los Prietos
+								with short note</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">2/5/43 and
+								2/8/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.23</container>
+              <unittitle encodinganalog="245$a">Envelope, Harry Faulconer (at Los
+								Prietos?) to WS at Manchester College, Indiana, forwarded to Los
+								Prietos</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430616">6/16/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.24</container>
+              <unittitle encodinganalog="245$a">C. Ernest Davis from Brethren Central
+								Office, Elgin, Illinois, to camp director Rev. D. C. Gnagy at Los
+								Prietos</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430616">6/16/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.25</container>
+              <unittitle encodinganalog="245$a">Envelope from Los Prietos to WS at
+								Manchester College</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430617">6/17/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.26</container>
+              <unittitle encodinganalog="245$a">Letter from Harry Maiden at Los
+								Prietos to WS and others, “Learned Gentlemen of Los Prietos,” at
+								Manchester College</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430618">6/18/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.27</container>
+              <unittitle encodinganalog="245$a">Letter from Dorothy at 616 N. Pacific,
+								Glendale, CA to WS at Los Prietos (one sheet), together with a copy
+								of a poem by Robert Tristram Coffin.</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430823">8/23/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.28</container>
+              <unittitle encodinganalog="245$a">Postcard, Dorothy to WS</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430823">8/23/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.29</container>
+              <unittitle encodinganalog="245$a">Letter from Edgar H. Graber, briefly
+								at Elgin, to WS at Los Prietos</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430901">9/1/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.30</container>
+              <unittitle encodinganalog="245$a">Letter from WS as camp librarian at
+								Los Prietos to editors of Illiterati at Wyeth camp, Cascade
+								Locks</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430908">9/8/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.31</container>
+              <unittitle encodinganalog="245$a">WS in Los Prietos to family in Kansas
+								(one page, apparently incomplete)</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430919">9/19/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.32</container>
+              <unittitle encodinganalog="245$a">WS in Los Prietos to Bob in Tuscaloosa
+								with envelope franked the following day. One page, enclosing an
+								account of fire-fighting (“The Santa Ynez Fire”) later worked up for
+								a chapter in Down in My Heart.</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19430923">9/23/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.33</container>
+              <unittitle encodinganalog="245$a">WS from Los Prietos to
+								Illiterati</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431004">10/4/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.34</container>
+              <unittitle encodinganalog="245$a">Kermit Sheets at Government Camp,
+								Oregon to Morris Keaton in Elgin concerning a Fine Arts Camp. Copies
+								sent to (among others) William Everson at Waldport, Mark Schrock at
+								Wyeth, WS at Los Prietos, and Harry Prochaska at Larch Mountain, the
+								Wyeth side camp</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431005">10/5/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.35</container>
+              <unittitle encodinganalog="245$a">WS at Los Prietos to Kermit Sheets and
+								Illiterati at Wyeth (Cascade Locks) enclosing “Tragedy” and “Today”
+								(both rejected) and the prose piece “So Long, Chimes” printed in
+								Illiterati 3 (Summer 1944 at Waldport).</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431008">10/8/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.36</container>
+              <unittitle encodinganalog="245$a">One-page WS memoir, “An Evening on
+								Earth,” written at Los Prietos </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431017">10/17/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.37</container>
+              <unittitle encodinganalog="245$a">WS at Los Prietos to Kermit Sheets at
+								Wyeth</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431018">10/18/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.38</container>
+              <unittitle encodinganalog="245$a">note in the handwriting of Kermit
+								Sheets, seeking agents for Illiterati at Los Prietos (WS) and twelve
+								other camps</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.39</container>
+              <unittitle encodinganalog="245$a">Postcard from WS to Illiterati
+								agreeing to be agent for the journal, and discussing retitling of
+								his poem “Our Men” as “Easy” (published under that title in
+								Illiterati 3).</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431101">11/1/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.40</container>
+              <unittitle encodinganalog="245$a">Ruby to WS after his and Dorothy’s
+								engagement. enclosing aunt Klara Swarthout’s letter to her from Los
+								Angeles. </unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431203">12/3/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.41</container>
+              <unittitle encodinganalog="245$a">Dorothy in Glendale to
+								Ruby</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431205">12/5/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.42</container>
+              <unittitle encodinganalog="245$a">(Sister) Peg to WS</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431206">12/6/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.43</container>
+              <unittitle encodinganalog="245$a">Ruby to WS</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19431207">12/7/43</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.44</container>
+              <unittitle encodinganalog="245$a">WS to Dorothy</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440111">1/11/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.45</container>
+              <unittitle encodinganalog="245$a">Ruby to Dorothy</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440115">1/15/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.46</container>
+              <unittitle encodinganalog="245$a">Ruby to WS</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440228">2/28/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.47</container>
+              <unittitle encodinganalog="245$a">Two envelopes, from “Barnard” at
+								Belden, and unsigned from Los Prietos, to [Paul?] Mallett, Stafford,
+								and [Dan] Force at Fredonyer Spike Camp, where WS wrote poems in May
+								and June of 1944</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="">undated</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.48</container>
+              <unittitle encodinganalog="245$a">WS at Los Prietos to Harry Faulconer
+								at Belden</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440630">6/30/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.49</container>
+              <unittitle encodinganalog="245$a">WS at Belden to Untide Press at
+								Waldport</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440801">8/1/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.50</container>
+              <unittitle encodinganalog="245$a">WS at Belden to Peg and family in
+								Kansas</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440913">9/13/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.51</container>
+              <unittitle encodinganalog="245$a">WS to Bob</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19440920">c.
+								9/20/44</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.52</container>
+              <unittitle encodinganalog="245$a">WS in Elgin to family in
+								Kansas</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19450511">5/11/45</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.53</container>
+              <unittitle encodinganalog="245$a">WS in Elgin to William Everson at
+								Waldport</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19450831">8/31/45</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.54</container>
+              <unittitle encodinganalog="245$a">WS in Elgin to Kermit Sheets at
+								Waldport</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19451017">10/17/45</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.55</container>
+              <unittitle encodinganalog="245$a">WS in Elgin to Bill [Everson] at
+								Waldport</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19451106">11/6/45</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.56</container>
+              <unittitle encodinganalog="245$a">Bill Read in Nantucket to WS at
+								Chaffey High School, Ontario, CA</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19460822">8/22/46</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.57</container>
+              <unittitle encodinganalog="245$a">WS in Claremont, California to Tom
+								[Polk Miller] in ?Pasadena</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19470728">7/28/47</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.58</container>
+              <unittitle encodinganalog="245$a">WS in Claremont to Kemper [Nomland] in
+								Pasadena</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19470825">8/25/47</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item" label="Item">1.5.59</container>
+              <unittitle encodinganalog="245$a">WS poem, “Faith,” written and sent to
+								Illiterati in Pasadena, but not accepted</unittitle>
+              <unitdate type="inclusive" encodinganalog="245$f" normal="19471010">10/10/47</unitdate>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item"/>
+              <unittitle encodinganalog="245$a"/>
+              <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item"/>
+              <unittitle encodinganalog="245$a"/>
+              <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item"/>
+              <unittitle encodinganalog="245$a"/>
+              <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item"/>
+              <unittitle encodinganalog="245$a"/>
+              <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item"/>
+              <unittitle encodinganalog="245$a"/>
+              <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+            </did>
+          </c03>
+          <c03 level="item">
+            <did>
+              <container type="item"/>
+              <unittitle encodinganalog="245$a"/>
+              <unitdate type="inclusive" encodinganalog="245$f" normal=""/>
+            </did>
+          </c03>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.6</container>
+            <unittitle encodinganalog="245$a">“Trial: The World Versus Everybody” and
+							“War Trial: 1950” </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1950">1950</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Three drafts of the same mock trial
+								notes</extent>
+            </physdesc>
+          </did>
+          <scopecontent encodinganalog="5202_">
+            <p>Three drafts of the same mock trial notes written in Elgin, IL.</p>
+          </scopecontent>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.7</container>
+            <unittitle encodinganalog="245$a">Stafford's Marriage certificate and
+							announcement</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="19440408">April 8,
+							1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">photocopies</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">1.8</container>
+            <unittitle encodinganalog="245$a">General correspondence relating to
+							pacifism</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f" normal="1966/1979">1966-1979</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">2 photocopied letters</extent>
+            </physdesc>
+          </did>
+        </c02>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box" label="Box">2</container>
+          <unittitle encodinganalog="245$a">CPS-era Letters Collected by Dorothy
+						Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1942/1943">1942-1943</unitdate>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.1</container>
+            <unittitle encodinganalog="245$a">Mom [Ruby Stafford] to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Winter 1942</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.2</container>
+            <unittitle encodinganalog="245$a">Bob Stafford [WS's brother] to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Jun./Jul. 1942</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.3</container>
+            <unittitle encodinganalog="245$a">Earl Stafford (The El Dorado Refining
+							Company) to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">10 Dec. 1942</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.4</container>
+            <unittitle encodinganalog="245$a">Unsigned [D.C. Gnagy] (Church of the
+							Brethren) to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">16 Jun. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Copy of TL to D.C. Gnagy, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.5</container>
+            <unittitle encodinganalog="245$a">Earl Stafford to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">18 Jun. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.6</container>
+            <unittitle encodinganalog="245$a">Harry Maiden (Church of the Brethren) to
+							WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">18 Jun. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 4
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.7</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">30 Aug. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.8</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">23 Aug. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.9</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">23 Aug. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; handwritten note, 1 sheet;
+								typed poem, 1 sheet; photocopy, 4 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.10</container>
+            <unittitle encodinganalog="245$a">Edgar H. Grater (Church of the Brethren)
+							to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1 Sep. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">TLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.11</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">2 Sep. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Telegram, 1 sheet; photocopy, 1
+								sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.12</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">3 Sep. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; handwritten note, 1 sheet;
+								photocopy, 4 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.13</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">11 Sep. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.14</container>
+            <unittitle encodinganalog="245$a">Penelope Smythe (Ladies' Seminary) to
+							WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">18 Sep. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">TLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.15</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">20 Sep. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.16</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">2 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.17</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">11 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.18</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">13 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.19</container>
+            <unittitle encodinganalog="245$a">DS to WS </unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">19 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.20</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">21 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.21</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">27 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Handwritten notes on leaves, 2 sheets;
+								photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.22</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">31 Oct. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.23</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">6 Nov. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.24</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">23 Nov. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 5 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.25</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">25 Nov. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.26</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; handwritten note, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.27</container>
+            <unittitle encodinganalog="245$a">Illegible [Klara?] to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">3 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.28</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">6 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; typed note, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.29</container>
+            <unittitle encodinganalog="245$a">Peg to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">6 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.30</container>
+            <unittitle encodinganalog="245$a">DS to Ruby Stafford</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">6 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.31</container>
+            <unittitle encodinganalog="245$a">R.S. [Robert Stafford] to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">7 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.32</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">14 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.33</container>
+            <unittitle encodinganalog="245$a">Mom [Ruby Stafford] to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.34</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">22 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.35</container>
+            <unittitle encodinganalog="245$a">Bill Reed to DS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">29 Dec. 1943</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Handwritten note, 1 sheet; photocopy, 1
+								sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">2.36</container>
+            <unittitle encodinganalog="245$a">Poem from Retort</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Undated</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Clipping of WS poem; 1 sheet; photocopy,
+								2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+      </c01>
+      <c01 level="file">
+        <did>
+          <container type="box" label="Box">2</container>
+          <unittitle encodinganalog="245$a">CPS-era Letters Collected by Dorothy
+						Stafford</unittitle>
+          <unitdate type="inclusive" encodinganalog="245$f" normal="1944/1946">1944-1946</unitdate>
+        </did>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.1</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">3 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; newsclipping, 1 sheet;
+								photocopy, 3 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.2</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">3 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Empty envelope, 1 sheet; photocopy, 1
+								sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.3</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">6 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Handwritten note, 1 sheet; photocopy, 1
+								sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.4</container>
+            <unittitle encodinganalog="245$a">WS to DS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">12 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; newsclipping, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.5</container>
+            <unittitle encodinganalog="245$a">Ruby Stafford to DS; WS to DS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">15 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; handwritten note on
+								envelope, 1 sheet; photocopy, 4 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.6</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">18 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; typed note, 1 sheet;
+								photocopy, 3 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.7</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">23 Jan. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.8</container>
+            <unittitle encodinganalog="245$a">Earl Stafford to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">5 Feb. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.9</container>
+            <unittitle encodinganalog="245$a">Earl Stafford to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">8 Feb. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Newsclipping, 1 sheet; HLS, 1 sheet;
+								photocopy, 3 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.10</container>
+            <unittitle encodinganalog="245$a">Mom [Ruby Stafford] to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">28 Feb. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 5 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.11</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">1 Mar. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photograph, 1 sheet; 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.12</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">15 Mar. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; invitation, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.13</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">21 Mar. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.14</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">29 Mar. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.15</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">30 Mar. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.16</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">31 Mar. 1944 </unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Handwritten card, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.17</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">18 Apr. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; typed note, 1 sheet;
+								handwritten note, 1 sheet; photocopy, 4 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.18</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">20 Apr. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; personalized napkin, 1
+								sheet, photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.19</container>
+            <unittitle encodinganalog="245$a">Unsigned</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">Apr. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Church program, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.20</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">April/May 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.21</container>
+            <unittitle encodinganalog="245$a">Unsigned to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">Envelope, 1 sheet; photocopy, 1
+								sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.22</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">2 May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 6 sheets; photocopy, 4
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.23</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">9 May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photograph, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.24</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">15 May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.25</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">19 May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.26</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">27 May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 1 sheet</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.27</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">31 May. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.28</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">9 Jun. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.29</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">12 Jun. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; handwritten note, 1 sheet;
+								photograph, 1 sheet; photocopy, 3 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.3</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">14 Jun. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.31</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">20 Jun. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 5 sheets; miniature booklet, 1
+								sheet; photocopy, 4 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.32</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">8 Sep. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.33</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">11 Sep. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.34</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">16 Sep. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; photocopy, 4
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.35</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">25 Sep. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.36</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">2 Oct. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; photocopy, 4
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.37</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">11 Oct. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; magazine clipping, 1
+								sheet; photocopy, 4 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.38</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">26 Jun. 1944</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; program, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.39</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">2 Jan. 1945</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 3
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.40</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">9 Jan. 1945</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.41</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">16 Jan. 1945</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 3 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.42</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">18 Jan. 1945</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 1 sheet; handwritten card, 1 sheet;
+								photocopy, 2 sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.43</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">24 Jan. 1945</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 2
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.44</container>
+            <unittitle encodinganalog="245$a">DS to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">29 Jan. 1945</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 5 sheets; photocopy, 7
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+        <c02 level="file">
+          <did>
+            <container type="box-folder" label="Box/Folder">3.45</container>
+            <unittitle encodinganalog="245$a">Bill Reed to WS</unittitle>
+            <unitdate type="inclusive" encodinganalog="245$f">22 Aug. 1946</unitdate>
+            <physdesc>
+              <extent encodinganalog="300$a">HLS, 2 sheets; photocopy, 5
+								sheets</extent>
+            </physdesc>
+          </did>
+        </c02>
+      </c01>
+    </dsc>
+  </archdesc>
+</ead>
+
